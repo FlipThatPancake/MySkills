@@ -138,9 +138,9 @@ In the records you read this changes little, but these things are new:
   messages from other surfaces have `context: None`. Use `refs` and `tags` to know what the user pointed at, but the text and
   `get_context(n)` stay the source for what you change.
 - **`@name` in the text** means that object, collection, material or the world, picked from the chat area's `@` menu.
-- **Send mode (the user's choice).** *Queued* (default): messages wait until you check (`read_unread`); *Send each message*:
-  each message is pushed to you at once when Local MCP is on and an agent chat can receive it. Either way, behave the same:
-  answer every unread message. The user sees "Not picked up yet" on a message until you read it.
+- **Send mode (the user's choice).** *Wait for agent* (default): messages stay in Blender until you check (`read_unread`);
+  *Send right away*: each message is pushed to you at once when Local MCP is on and an agent chat can receive it. Either way,
+  behave the same: answer every unread message. The user sees "Not read yet" on a message until you read it.
 - **The disc, the text box and the dock are the user's side.** You do not need to describe them. If the user says the chat
   area is missing, they open it from the dock or the header button; it has no keyboard shortcut.
 
@@ -165,11 +165,30 @@ describe it and understand what they say:
   chat area keeps working; "Show in viewport" turns the mode on and frames the objects.
 - **The dock button** is a round icon-only disc (no word, no count); its icon is filled while the chat area is open.
 - **The Send button is a small toggle** (text box in the chat area and in the viewport window): hovering Send slides a second
-  circle out from behind it. Arrow = Queue in Blender, star = Send each message (greyed with the hint "Needs Local MCP" when Local
+  circle out from behind it. Arrow = Wait for agent, star = Send right away (greyed with the hint "Needs Local MCP" when Local
   MCP is off). The filled circle is the current mode and sends on a click; clicking the other one only switches the mode. It is
   the same Send mode as in Settings, so nothing changes for you.
 - **The Colours setting has two options, Mono (default) and Per conversation.** The old "Stage (old)" option is gone; a saved
   Stage value shows as the default look.
+
+## What changed for the user in v1.8 (version 1.8.0)
+
+No tool, argument or record changed in 1.8. What the user sees, so you can describe it and understand what they say:
+
+- **Plain words for sending:** the two send modes are "Wait for agent" and "Send right away" (formerly "Queued" and "Send each
+  message"). The hint in an empty message box says what Enter does there: "Write" or "Reply" (Reply when you spoke last) before the
+  user clicks in, "Send" while the cursor is in.
+- **A status line under the last message**, right-aligned to the message box, in the chat area and the viewport windows: "Not read
+  yet" (you have not read it), "Agent read it", "Agent replied", "Agent finished", "Couldn't send", "Sending…", "Resolved". These
+  replace "Not picked up yet", "Your turn" and "Check it" in what the user sees.
+- **The chat area's conversation list:** a click selects a row and its objects but keeps the viewport window shut; a second click, the
+  arrow or Enter opens it. Ctrl, Cmd or Shift+click selects several; one bar then acts on all of them (delete, resolve, reopen).
+  Scene chat and object conversations both have trash (only while you have not read the message), tick (Reopen when resolved) and Send
+  beside the message box.
+- **Selected speech bubbles** are a little bigger with a white ring, in the viewport. Shift, Ctrl or Cmd+click on bubbles selects
+  several conversations at once, shared with the list's selection.
+- **The dock button** only switches Talkback mode; hovering it slides out a column of three groups (chat area and Scene chat; Drop
+  note and Note on surface; Copy prompt). Copy prompt gives the user a short instruction to paste to you.
 
 ## What the user sees (v1.3), so you can describe it
 
