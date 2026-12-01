@@ -7,6 +7,10 @@ description: "Use when the user asks to add, import, install or update a skill i
 
 Skill = folder with `SKILL.md` plus resources. Copy it whole, then do its setup.
 
+## From the web
+- A skill named without a source: find it in `references/` (one file per group) and use its command. Default: `npx skills add <repo> --skill <name> -a claude-code -a codex -y`, then match Place below.
+- A new skill may load only next session: read its `SKILL.md` now.
+
 ## Place
 - Use the project's existing skill layout.
 - No layout yet: real folder `skills/<name>/`, relative links from `.claude/skills/<name>` and `.agents/skills/<name>`. Can't link: say so; never keep two copies.
