@@ -1,6 +1,6 @@
 ---
 name: design-direction
-description: "Use when building, redesigning, critiquing, scoring or polishing a website, web app or screen, or improving one aspect of a page or part (type, colour, layout, copy), to suggest a design skill and the command for that step: awwwards, jury, design-taste-frontend (taste) or impeccable."
+description: "Use when building, redesigning, critiquing, scoring or polishing a website, web app or screen, or improving one aspect of a page or part (type, colour, layout, copy), to suggest a design skill and the command for that step."
 ---
 
 # Design direction

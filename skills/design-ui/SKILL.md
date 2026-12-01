@@ -1,6 +1,6 @@
 ---
 name: design-ui
-description: "Use when adding or animating a piece of a web page or app (a component, section, background or effect; hover, scroll, drag or a transition), to suggest a ready-made source or animation skill and the part to use: 21st.dev, React Bits, UI SDK, GSAP skills or Motion (framer-motion)."
+description: "Use when adding or animating a piece of a web page or app (a component, section, background or effect; hover, scroll, drag or a transition), to suggest a ready-made source or animation skill and the part to use."
 ---
 
 # Design UI
