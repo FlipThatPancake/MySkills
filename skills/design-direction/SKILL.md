@@ -6,12 +6,10 @@ description: "Use when building, redesigning, critiquing or polishing a website,
 # Design direction
 
 ## Use
-- User names an entry, command or part (naming counts as the yes): if missing, install it with design-install, then read its `SKILL.md` and follow it. A request only to install ends after the install.
-- User asks for suggestions: offer 1–3 entries, each with the command or part to use and one line on why. Install on the user's yes, with design-install.
-- While working, offer where an entry changes the result: a new page or app, a redesign, a review, a final polish, a tweak to one part. For one small element, add a single line naming the fitting command and carry on.
-- An entry the user declined stays out for the rest of the task.
-- One builder per page: awwwards, design-taste-frontend and an impeccable build each run a whole build and write their own `DESIGN.md`. jury and impeccable's other commands pair with any builder.
-- One part or aspect: impeccable `<command> <target>` changes only that target. One section: offer a builder's parts, not its full run.
+- Offer the entry that fits the step in one line, with its command or part; 1–3 when the user asks for suggestions. Install only on the user's yes.
+- A declined entry stays out for the task.
+- One builder per page: awwwards, design-taste-frontend or an impeccable build. jury and impeccable's other commands pair with any.
+- One part or aspect: impeccable `<command> <target>`. One section: a builder's parts, not its full run.
 
 ## Entries
 

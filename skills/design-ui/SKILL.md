@@ -6,11 +6,9 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 # Design UI
 
 ## Use
-- User names an entry, component or part (naming counts as the yes): if missing, install it with design-install, then read its `SKILL.md` and follow it. A request only to install ends after the install.
-- User asks for suggestions: offer 1–3 entries, each with the component or part to use and one line on why. Install on the user's yes, with design-install.
-- While working, offer where an entry changes the result: a page section, a hard widget, an animated or WebGL effect, a scroll sequence, a drag or gesture, a transition. For one small element, add a single line naming the fitting component or part and carry on.
-- An entry the user declined stays out for the rest of the task.
-- 21st.dev, React Bits and UI SDK supply finished pieces; GSAP and Motion build custom motion and interactions. GSAP fits timelines, scroll pinning and scrub, drag, SVG and text in any framework; Motion fits React or Vue component state, layout and exit animations. Use the one the project already has.
+- Offer the entry that fits in one line, with its component or part; 1–3 when the user asks for suggestions. Install only on the user's yes.
+- A declined entry stays out for the task.
+- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP (timelines, scroll, drag, SVG, text; any framework) or Motion (React or Vue state, layout, exit). Use the one the project already has.
 
 ## Entries
 
