@@ -1,6 +1,0 @@
-interface:
-  display_name: "Design Install"
-  short_description: "Install a design skill into this project"
-  default_prompt: "Use $design-install to install a design skill into this project."
-policy:
-  allow_implicit_invocation: false

@@ -14,7 +14,7 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 
 **21st-components** — 12,000+ React and Tailwind components from 21st.dev, through its MCP: page sections (hero, pricing, navbar, footer, forms), cards, buttons, themes, shaders, backgrounds, text animations, and animated libraries such as Aceternity UI and Magic UI. 2 free code retrievals a day.
 
-**React Bits** · reactbits.dev — 215+ animated React components, not a skill: text animations, cursor and hover effects, cards, galleries, micro-interactions (buttons, toggles, loaders), backgrounds. Names and descriptions: `https://reactbits.dev/llms.txt`. Add one: `npx shadcn@latest add @react-bits/<Name>-<JS|TS>-<CSS|TW>`; the shadcn MCP finds them too. Ports: vue-bits.dev, sveltebits.xyz, solid-bits.dev. Free style skill for developer-tool landing pages: pro.reactbits.dev/docs/agent-kit/skills/terminal-dark (Download).
+**React Bits** · reactbits.dev — 215+ animated React components, not a skill: text animations, cursor and hover effects, cards, galleries, micro-interactions (buttons, toggles, loaders), backgrounds. Finding and adding one: [references/react-bits.md](references/react-bits.md).
 
 **ui-sdk-setup** — accessible hard widgets with UI SDK: combobox, date picker, menus, command palette, tree, resizable panels, drag-to-reorder, long lists.
 
