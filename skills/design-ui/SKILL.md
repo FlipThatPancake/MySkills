@@ -8,7 +8,7 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 ## Use
 - Offer the entry that fits in one line, with its component or part; 1–3 when the user asks for suggestions. Install only on the user's yes.
 - A declined entry stays out for the task.
-- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP (timelines, scroll, drag, SVG, text; any framework) or Motion (React or Vue state, layout, exit). Use the one the project already has.
+- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP or Motion. Use the one the project already has.
 
 ## Entries
 
@@ -18,6 +18,6 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 
 **ui-sdk-setup** — accessible hard widgets with UI SDK: combobox, date picker, menus, command palette, tree, resizable panels, drag-to-reorder, long lists.
 
-**gsap-skills** — official GSAP skills: `gsap-core` (tweens, easing, matchMedia, reduced motion), `gsap-timeline` (sequencing), `gsap-scrolltrigger` (scroll-linked, pin, scrub, parallax), `gsap-plugins` (Flip layout changes, Draggable and Inertia, Observer gestures, ScrollSmoother, SplitText, MorphSVG, DrawSVG, CustomEase), `gsap-utils`, `gsap-react` (useGSAP, cleanup), `gsap-frameworks` (Vue, Svelte), `gsap-performance` (jank, FPS). Every plugin is free in the `gsap` npm package.
+**gsap-skills** — official GSAP skills, one per area: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-react`, `gsap-frameworks`, `gsap-performance`. Every plugin, SplitText and MorphSVG included, is free in `gsap`.
 
-**Motion** — official kit for Motion (`motion/react`, `motion-v`, formerly framer-motion): a `/motion` skill and the free MCP server `mcp.motion.dev`, which serves animate, docs search, CSS springs, add-component, upgrade.
+**Motion** — official AI kit for Motion (formerly framer-motion): a `/motion` skill and the MCP server `mcp.motion.dev` (docs search, springs, add-component, upgrade).
