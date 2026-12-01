@@ -8,7 +8,7 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 ## Use
 - Offer the entry that fits in one line, with its component or part; 1–3 when the user asks for suggestions. Install only on the user's yes.
 - A declined entry stays out for the task.
-- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP or Motion. Use the one the project already has.
+- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP or Motion.
 
 ## Entries
 
