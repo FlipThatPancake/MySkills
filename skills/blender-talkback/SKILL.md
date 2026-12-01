@@ -139,7 +139,7 @@ In the records you read this changes little, but these things are new:
   `get_context(n)` stay the source for what you change.
 - **`@name` in the text** means that object, collection, material or the world, picked from the chat area's `@` menu.
 - **Send mode (the user's choice).** *Wait for agent* (default): messages stay in Blender until you check (`read_unread`);
-  *Send right away*: each message is pushed to you at once when Local MCP is on and an agent chat can receive it. Either way,
+  *Send every message*: each message is pushed to you at once when Local MCP is on and an agent chat can receive it. Either way,
   behave the same: answer every unread message. The user sees "Not read yet" on a message until you read it.
 - **The disc, the text box and the dock are the user's side.** You do not need to describe them. If the user says the chat
   area is missing, they open it from the dock or the header button; it has no keyboard shortcut.
@@ -165,7 +165,7 @@ describe it and understand what they say:
   chat area keeps working; "Show in viewport" turns the mode on and frames the objects.
 - **The dock button** is a round icon-only disc (no word, no count); its icon is filled while the chat area is open.
 - **The Send button is a small toggle** (text box in the chat area and in the viewport window): hovering Send slides a second
-  circle out from behind it. Arrow = Wait for agent, star = Send right away (greyed with the hint "Needs Local MCP" when Local
+  circle out from behind it. Arrow = Wait for agent, star = Send every message (greyed with the hint "Needs Local MCP" when Local
   MCP is off). The filled circle is the current mode and sends on a click; clicking the other one only switches the mode. It is
   the same Send mode as in Settings, so nothing changes for you.
 - **The Colours setting has two options, Mono (default) and Per conversation.** The old "Stage (old)" option is gone; a saved
@@ -175,7 +175,7 @@ describe it and understand what they say:
 
 No tool, argument or record changed in 1.8. What the user sees, so you can describe it and understand what they say:
 
-- **Plain words for sending:** the two send modes are "Wait for agent" and "Send right away" (formerly "Queued" and "Send each
+- **Plain words for sending:** the two send modes are "Wait for agent" and "Send every message" (formerly "Queued" and "Send each
   message"). The hint in an empty message box says what Enter does there: "Write" or "Reply" (Reply when you spoke last) before the
   user clicks in, "Send" while the cursor is in.
 - **A status line under the last message**, right-aligned to the message box, in the chat area and the viewport windows: "Not read
@@ -189,6 +189,37 @@ No tool, argument or record changed in 1.8. What the user sees, so you can descr
   several conversations at once, shared with the list's selection.
 - **The dock button** only switches Talkback mode; hovering it slides out a column of three groups (chat area and Scene chat; Drop
   note and Note on surface; Copy prompt). Copy prompt gives the user a short instruction to paste to you.
+
+## What changed for the user in v1.9 (version 1.9.0)
+
+No tool or argument changed in 1.9 (one new optional field, `group_changes`, see the point 20 bullet). What the user sees, so you can describe it and understand what they say:
+
+- **Selecting objects in the Outliner** switches the chat area to All Conversations, scrolls to and selects the conversations those objects
+  are in, and selects their speech bubbles. It does not open a conversation. Opening one in the chat area opens it only there; clicking a
+  bubble in the viewport opens it only in the viewport.
+- **Search** in All Conversations lists three titled groups: Conversations (by name), Selections (by object name; a click selects the whole group), Messages (by text); each result
+  shows what matched, with the matching letters brighter.
+- **Hidden objects:** a conversation whose objects are not shown in the viewport (collection unticked in the Outliner, eye closed, monitor
+  icon off) is dimmed and shows Blender's own Outliner icon for why instead of a word (closed eye, dimmed monitor, empty tick box; a group with only some hidden objects reads "3 objects · [icon]"). The tooltip names the object and why; no speech bubble is drawn for it. The user's scene is never
+  changed for this. If the user says "that conversation highlights nothing", ask whether its object is hidden.
+- **Type words:** list rows that are not a single object say "3 objects", "Collection" or "Scene chat" in grey under the title. The old type icon is gone.
+- **Scroll bar:** a thin grey line at the right of the chat area while scrolling, draggable.
+- **Status dots:** none at the top-right corner of the last message, none on the dock icon. The status line under the last message stays.
+- **Message time** shows only while the pointer is on the message. The bin and the tick of a conversation are in its title row (also on the Scene chat page once it has messages).
+- **Esc** deselects a selected speech bubble.
+- **Send every message** has a tooltip that says what it does; clicking it while Local MCP is off opens the setting (chat area: Settings page; viewport: the sidebar) and blinks it twice. Tell a user whose agent does not receive messages at once to turn Local MCP on.
+- **Tooltips look like Blender's own** (title, the current state or setting after a colon in highlight blue, shortcut keys in dark grey, description lines a step greyer; the theme's colours). Hovering the icon in a conversation box lists its objects.
+- **Hover lights:** the message field (placeholder and Enter), tag chips, search field, Settings rows and the @ menu's fold arrows light up quietly under the pointer.
+- **Objects of a conversation (point 20):** clicking the title of a conversation in the chat area (or the group icon on its box in the viewport window) opens a panel that lists
+  its objects in the Outliner's order. An x on a line removes that object at once (a conversation with one object has no x). The last line, "Change objects…", starts a state in which the user
+  clicks objects in the viewport or the Outliner to add or take away (Ctrl/Shift click and box select too), then presses Done (Enter) or Cancel (Esc). A set of objects that already has its own open
+  conversation is refused with a note and "Open it". "Added ... / Removed ..." appear as quiet lines in the conversation. A collection chat shows a read-only list ("Follows the collection '...'"). If a user asks
+  why a conversation's objects changed, this panel is how; the agent's own move_conversation tool is unchanged (it also leaves an "Added ... / Removed ..." line, except for collection or note moves).
+  Each Done and each x is one undo step for the user ("Talkback: conversation objects #n"). A resolved conversation is reopened first when the user edits it. Two open conversations never share the same set of objects.
+  **For the agent:** these changes are NOT messages (they do not change status, unread counts or the user's pickup). They arrive as records `{"kind": "group_changed", "added": [names], "removed": [names], "text": "Added a, b +2 · Removed c", "created": time}` in `group_changes`: `history(n)` lists all of them; `read_unread` lists the unseen ones once and marks them seen, and it lists a conversation that has only a group change and no new message (empty `messages`, `new` []). Nothing to answer: just use `objects` as the current group, and do not treat an empty `new` as an error.
+- **No Talkback mode switch in the chat area (point 21):** the switch that used to sit in the chat area's tab row is gone on every page; the mode is switched from the dock, the
+  sidebar and the shortcut. The chat area works either way. Do not tell a user to look for it there.
+- **Narrow chat area:** on a list row the type word ("3 objects", "Hidden") is shortened only when it alone does not fit; the grey snippet after it shows only when there is room.
 
 ## What the user sees (v1.3), so you can describe it
 
