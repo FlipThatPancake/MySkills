@@ -8,11 +8,13 @@ description: "Use when adding or animating a piece of a web page or app (a compo
 ## Use
 - Offer the entry that fits in one line, with its component or part; 1–3 when the user asks for suggestions. Install only on the user's yes.
 - A declined entry stays out for the task.
-- Finished pieces: 21st.dev, React Bits, UI SDK. Custom motion: GSAP or Motion.
+- Finished pieces: 21st.dev, Aceternity UI, React Bits, UI SDK. Custom motion: GSAP or Motion.
 
 ## Entries
 
 **21st-components** — 12,000+ React and Tailwind components from 21st.dev, through its MCP: page sections (hero, pricing, navbar, footer, forms), cards, buttons, themes, shaders, backgrounds, text animations, and animated libraries such as Aceternity UI and Magic UI. 2 free code retrievals a day.
+
+**Aceternity UI** · ui.aceternity.com — animated React components: spotlight, 3D card, background beams, bento grid, moving border, text and hover effects. Setup and install: [references/aceternity.md](references/aceternity.md).
 
 **React Bits** · reactbits.dev — 215+ animated React components, not a skill: text animations, cursor and hover effects, cards, galleries, micro-interactions (buttons, toggles, loaders), backgrounds. Finding and adding one: [references/react-bits.md](references/react-bits.md).
 
