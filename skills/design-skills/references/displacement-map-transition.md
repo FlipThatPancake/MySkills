@@ -1,9 +1,8 @@
----
-name: displacement-map-transition
-description: Use when building a WebGL image-to-image transition where a grayscale displacement map warps the pictures like water as one replaces the other, such as hover image cards, gallery or slide swaps, and Codrops-style "watery" or "liquid" transitions.
----
+# displacement-map-transition
 
-# Displacement map transition
+WebGL image-to-image transition where a grayscale displacement map warps the pictures like water as one replaces the other: hover image cards, gallery or slide swaps, Codrops-style "watery" or "liquid" transitions.
+
+Contents: The user's defaults · Shader · Wiring · Maps and starting values · Traps · Done when · Maps
 
 The effect: one image turns into another through a watery warp, driven by a single
 `progress` value from 0 (image A) to 1 (image B). A grayscale displacement map, never
@@ -151,6 +150,6 @@ enough. Use a procedural map (see Maps) or one with a clear licence.
 ## Maps
 
 Use the map the user supplies. If there is none, run
-`python3 scripts/make-maps.py OUT_DIR` (needs numpy and Pillow) with OUT_DIR set to
-the page's asset folder. It writes `liquid.png`, `marble.png` and `ripple.png`, which
+`python3 scripts/make-displacement-maps.py OUT_DIR` from the design-skills folder (needs
+numpy and Pillow) with OUT_DIR set to the page's asset folder. It writes `liquid.png`, `marble.png` and `ripple.png`, which
 are procedural, so they carry no licence restrictions.
