@@ -1,5 +1,5 @@
 """Generate grayscale displacement maps for the displacement-map transition.
-Run: python3 make-maps.py [OUT_DIR]  (needs numpy + Pillow). Default OUT_DIR: ./maps
+Run: python3 make-displacement-maps.py [OUT_DIR]  (needs numpy + Pillow). Default OUT_DIR: ./maps
 All maps are procedural, so there is no licence question."""
 import numpy as np
 from PIL import Image
