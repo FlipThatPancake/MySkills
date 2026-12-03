@@ -1,3 +1,6 @@
+---
+description: "Use when scroll, drag or pointer should drive an animation in which the subject itself changes, or when the user names Oil Motion."
+---
 # oil-motion
 
 Scroll, drag, pointer or touch controlled animation where the subject itself changes: a product coming apart, a character turning to follow the cursor, a camera flying through scenes. AI makes key frames and video, which are trimmed into assets wired to the input. Interface transitions, hover and layout motion are built in code instead.

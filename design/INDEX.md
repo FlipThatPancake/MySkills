@@ -11,26 +11,27 @@ Install one when the project needs several of its entries: copy `skills/<router>
 - `web-build`: custom motion and effects
 - `design-workflows`: whole processes with outside tools
 
-## One entry on its own
+## One skill on its own
+Copy `design/skills/<name>/` whole. Every entry of every router has a folder there.
 
-### Ours: copy `design/skills/<name>/` whole
+### Ours
 - `displacement-map-transition`: watery WebGL swap between two images
 - `21st-components`: React sections, cards and themes from 21st.dev
 - `aceternity`: animated React pieces (spotlight, 3D card, beams)
 - `react-bits`: animated React text, cursor, hover and background effects
 - `ui-sdk-setup`: accessible hard widgets (combobox, date picker, menus)
-- `transitions-dev`: ready-made CSS transitions (dropdown, modal, toast, tabs, toggle)
+
+### Third party, stored here
+The folder holds the skill itself. Sources and commits: `skills/web-build/third-party.json`. Read `skills/web-build/references/gsap-skills.md` or `motion.md` first for limits.
 - `transitions-polish`: tune existing animation timing, easing and stagger to one scale
+- GSAP: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-react`, `gsap-frameworks`, `gsap-performance`
+- Motion: `animate`, `css-spring`, `performance-audit`, `transition-preview`, `add-component`, `upgrade`, `docs`
 
-### Third party, stored here: copy the folder whole
-Read `skills/web-build/references/gsap-skills.md` or `motion.md` first for limits.
-Source repos and commits: `skills/web-build/third-party.json`.
-- `skills/web-build/vendor/gsap-skills/<name>/`: gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance
-- `skills/web-build/vendor/motion/<name>/`: animate, css-spring, performance-audit, transition-preview, add-component, upgrade, docs
-
-### Third party, on demand: open the reference, which holds the install command and setup
-- `awwwards` (and its companion `anatomy`): `skills/web-design-taste/references/awwwards.md`
-- `jury`: `skills/web-design-taste/references/jury.md`
-- `design-taste-frontend`: `skills/web-design-taste/references/design-taste-frontend.md`
-- `impeccable`: `skills/web-design-taste/references/impeccable.md`
-- `oil-motion`: `skills/design-workflows/references/oil-motion.md` (the user installs it)
+### Third party, on demand
+The folder holds the install command and setup; the skill itself comes from its source.
+- `transitions-dev`: ready-made CSS transitions (dropdown, modal, toast, tabs, toggle)
+- `awwwards` (companion `anatomy`): award-style showcase site
+- `jury`: Awwwards-style critique with a ranked fix list
+- `design-taste-frontend`: company, product, shop or SaaS site with real photos
+- `impeccable`: commands to shape, review, steer or polish any target
+- `oil-motion`: AI-made frames and video wired to scroll, drag or pointer (the user installs it)

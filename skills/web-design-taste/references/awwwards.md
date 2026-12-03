@@ -1,3 +1,6 @@
+---
+description: "Use when building an award-style showcase site (portfolio, studio, launch), or when the user names Awwwards."
+---
 # awwwards
 
 Award-level showcase site (portfolio, studio, launch) from one line, Next.js or Astro with GSAP and WebGL. `/awwwards <brief>`.
