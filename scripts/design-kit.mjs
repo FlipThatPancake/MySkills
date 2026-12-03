@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Writes design/skills/<entry>/ for every router reference that has a `description:` header,
-// so one reference is the only place to edit. Then checks that design/INDEX.md names every router entry.
+// so one reference is the only place to edit. A stored skill of the same name in the router's vendor/ is copied whole instead. Then checks that design/INDEX.md names every router entry.
 //   node scripts/design-kit.mjs
-import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync, copyFileSync, rmSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync, copyFileSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,6 +21,8 @@ for (const router of ROUTERS) {
     const name = file.replace(/\.md$/, '');
     const dir = join(OUT, name);
     mkdirSync(dir, { recursive: true });
+    const stored = join(ROOT, 'skills', router, 'vendor', name);
+    if (existsSync(stored)) { cpSync(stored, dir, { recursive: true }); made.push(name); continue; }
     writeFileSync(join(dir, 'SKILL.md'), `---\nname: ${name}\n${m[1]}\n---\n\n${m[2].replace(/^\s+/, '')}`);
     for (const [, link] of m[2].matchAll(/\]\(([\w.-]+\.md)\)/g))
       copyFileSync(join(ROOT, refs, link), join(dir, link));
