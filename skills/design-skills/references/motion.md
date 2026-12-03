@@ -1,3 +1,3 @@
 # motion
 
-Official AI kit for Motion (formerly framer-motion): a `/motion` skill and the MCP server `mcp.motion.dev` (docs search, springs, add-component, upgrade).
+Motion (formerly framer-motion) skills in `vendor/motion/`: `animate` is the entry; also `css-spring`, `performance-audit`, `transition-preview`, `add-component`, `upgrade`, `docs`. A snapshot: the MCP server `mcp.motion.dev` (installed by `npx motion-ai`, blocked in cloud sessions) serves the current versions, and `docs` and `add-component` need it.
