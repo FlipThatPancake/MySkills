@@ -1,3 +1,6 @@
+---
+description: "Use when building or restyling a company, product, shop or SaaS site with real photos, or when the user names design-taste-frontend."
+---
 # design-taste-frontend
 
 Company, product, shop, café, studio or SaaS site with real photos and product UI; also restyles an existing page.
