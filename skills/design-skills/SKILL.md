@@ -5,7 +5,7 @@ description: "Use when building, redesigning, critiquing or polishing a website,
 
 # Design skills
 
-Open the entry that fits and follow its reference. Offer it in one line with its command or part; 1–3 entries when the user asks for suggestions. Install on the user's yes; a declined entry stays out for the task.
+Open the entry that fits and follow its reference. Offer it in one line with its command or part; 1–3 entries when the user asks for suggestions. Stored skills (`vendor/`, listed in `third-party.json` beside this file) open from there with no install; install the rest on the user's yes. A declined entry stays out for the task.
 
 A new entry is one line here plus `references/<name>.md`.
 
