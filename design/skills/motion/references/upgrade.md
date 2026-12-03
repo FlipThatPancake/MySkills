@@ -1,8 +1,3 @@
----
-name: upgrade
-description: "Upgrade Motion or migrate to it: framer-motion to motion, one Motion version to the next, or GSAP to Motion. Use when the user asks to upgrade, migrate or move between animation library versions."
----
-
 # Upgrade Motion
 
 "Upgrade Motion", "migrate from framer-motion", "upgrade to Motion 12" and

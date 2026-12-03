@@ -1,8 +1,3 @@
----
-name: add-component
-description: "Add a ready-made animated component or section from Motion's library: carousel, accordion, tabs, marquee, ticker, pricing, hero, testimonials, navigation and more. Use when the user asks to add, insert, make or build one of these. For modals and dialogs use the modal skill instead."
----
-
 # Insert panel: adding a Motion component
 
 When the user asks to add, insert, make or build something animated, open

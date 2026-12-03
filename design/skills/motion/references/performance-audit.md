@@ -1,8 +1,3 @@
----
-name: performance-audit
-description: "Audit the animation performance of a component, page or URL, grade it with MotionScore (Performance Doctor) and fix what it finds. Use when asked to performance audit, profile or speed up animations, or to find jank, dropped frames or layout thrash. Needs Motion+."
----
-
 # MotionScore performance audit
 
 MotionScore grades every animation by its render-pipeline cost, from S

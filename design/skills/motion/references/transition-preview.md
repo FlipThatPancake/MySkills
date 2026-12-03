@@ -1,8 +1,3 @@
----
-name: transition-preview
-description: "Show or tune how a transition feels: preview an easing curve or a spring and adjust it with sliders. Use when the user wants to see, visualise, compare or tweak an easing, spring or transition timing."
----
-
 # Transition preview
 
 Numbers are a poor way to describe how something feels. When the user is

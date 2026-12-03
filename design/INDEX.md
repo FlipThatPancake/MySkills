@@ -22,10 +22,10 @@ Copy `design/skills/<name>/` whole. Every entry of every router has a folder the
 - `ui-sdk-setup`: accessible hard widgets (combobox, date picker, menus)
 
 ### Third party, stored here
-The folder holds the skill itself. Sources and commits: `skills/web-build/third-party.json`. Read `skills/web-build/references/gsap-skills.md` or `motion.md` first for limits.
+The folder holds the skill itself. Sources and commits: `skills/web-build/third-party.json`. Limits are in each skill's SKILL.md.
 - `transitions-polish`: tune existing animation timing, easing and stagger to one scale
-- GSAP: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-react`, `gsap-frameworks`, `gsap-performance`
-- Motion: `animate`, `css-spring`, `performance-audit`, `transition-preview`, `add-component`, `upgrade`, `docs`
+- `gsap-skills`: GSAP in one skill; one reference each for core, timeline, scrolltrigger, plugins, utils, react, frameworks, performance
+- `motion`: Motion (framer-motion) in one skill; one reference each for animate, css-spring, performance-audit, transition-preview, add-component, upgrade, docs
 
 ### Third party, on demand
 The folder holds the install command and setup; the skill itself comes from its source.

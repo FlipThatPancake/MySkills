@@ -1,8 +1,3 @@
----
-name: docs
-description: "Look up Motion's API, options and working examples, and find example or Motion UI source to build from. Use when the user asks how a Motion feature works, what options it has, or for an example of an effect, and before writing a non-trivial animation (drag, scroll, gestures, layout, useTransform) from memory."
----
-
 # Codex: Documentation, examples & Motion UI search
 
 The Motion Codex finds the official Motion API documentation, working code examples, and Motion UI components and sections.
