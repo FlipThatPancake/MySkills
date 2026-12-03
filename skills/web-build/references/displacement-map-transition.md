@@ -1,3 +1,6 @@
+---
+description: "Use when one image should turn into another through a watery WebGL warp (hover card, gallery or slide swap), or when the user names a displacement or liquid transition."
+---
 # displacement-map-transition
 
 WebGL image-to-image transition where a grayscale displacement map warps the pictures like water as one replaces the other: hover image cards, gallery or slide swaps, Codrops-style "watery" or "liquid" transitions.
