@@ -1,3 +1,6 @@
+---
+description: "Use when a React page needs an animated text, cursor, hover, card or background effect, or when the user names React Bits."
+---
 # React Bits
 
 215+ animated React components, not a skill: text animations, cursor and hover effects, cards, galleries, micro-interactions (buttons, toggles, loaders), backgrounds.

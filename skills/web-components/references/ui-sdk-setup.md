@@ -1,3 +1,6 @@
+---
+description: "Use when a page needs a hard accessible widget (combobox, date picker, menus, tree, drag-to-reorder), or when the user names UI SDK."
+---
 # UI SDK setup
 
 UI SDK (ui-sdk.dev, Vercel, beta) = unstyled widgets with tested keyboard, focus and ARIA, for web components, React, Vue, Svelte, Solid. Its official skill `ui-sdk` teaches the build.

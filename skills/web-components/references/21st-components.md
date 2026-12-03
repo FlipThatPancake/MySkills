@@ -1,3 +1,6 @@
+---
+description: "Use when a React page needs a ready-made section, card or theme from 21st.dev, or when the user names 21st.dev."
+---
 # 21st.dev components
 
 12,000+ React and Tailwind components from 21st.dev through its MCP: page sections (hero, pricing, navbar, footer, forms), cards, buttons, themes, shaders, backgrounds, text animations, and animated libraries such as Aceternity UI and Magic UI.

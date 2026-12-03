@@ -1,3 +1,6 @@
+---
+description: "Use when a React page needs an animated Aceternity UI piece (spotlight, 3D card, beams, bento grid), or when the user names Aceternity."
+---
 # Aceternity UI
 
 Animated React components: spotlight, 3D card, background beams, bento grid, moving border, text and hover effects.
