@@ -1,6 +1,6 @@
 ---
 name: transitions-dev
-description: "Use when a web page or app needs a standard UI transition (dropdown, modal, toast, tabs, toggle), or when the user names transitions.dev."
+description: "Use as the default for UI transitions (dropdown, modal, toast, tabs, toggle), or when the user asks to add one."
 ---
 
 # transitions.dev
