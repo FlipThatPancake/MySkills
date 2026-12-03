@@ -150,6 +150,6 @@ enough. Use a procedural map (see Maps) or one with a clear licence.
 ## Maps
 
 Use the map the user supplies. If there is none, run
-`python3 scripts/make-displacement-maps.py OUT_DIR` from the design-skills folder (needs
+`python3 scripts/make-displacement-maps.py OUT_DIR` from this skill's folder (needs
 numpy and Pillow) with OUT_DIR set to the page's asset folder. It writes `liquid.png`, `marble.png` and `ripple.png`, which
 are procedural, so they carry no licence restrictions.
