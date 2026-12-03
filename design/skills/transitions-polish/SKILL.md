@@ -1,6 +1,6 @@
 ---
 name: transitions-polish
-description: "Use when existing animation feels off, too slow, janky or inconsistent, or when the user names transitions-polish."
+description: "Use as the default for animations, or when the user asks to improve animations."
 ---
 
 # transitions-polish
