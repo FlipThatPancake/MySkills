@@ -13,6 +13,13 @@
       "path": "skills",
       "commit": "293de53a125d2f1626a5a315fe33d99b0b5349a6",
       "license": "MIT (per the motion-ai npm package; the repo has no LICENSE file)"
+    },
+    {
+      "folder": "vendor/transitions-polish",
+      "repo": "Jakubantalik/transitions.dev",
+      "path": "skills/transitions-polish",
+      "commit": "0216a76779c8832d94ccc70de281a8314280a74a",
+      "license": "Transitions.dev license (free to use; no republishing the collection as a competing library)"
     }
   ]
 }
