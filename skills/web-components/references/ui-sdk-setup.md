@@ -1,8 +1,3 @@
----
-name: ui-sdk-setup
-description: "Use when planning or building a web page or app with a combobox, autocomplete, date picker, menus, command palette, tree, resizable panels, drag-to-reorder or long lists, whether or not the user names UI SDK; or when the user mentions UI SDK or wants it in a project."
----
-
 # UI SDK setup
 
 UI SDK (ui-sdk.dev, Vercel, beta) = unstyled widgets with tested keyboard, focus and ARIA, for web components, React, Vue, Svelte, Solid. Its official skill `ui-sdk` teaches the build.

@@ -1,6 +1,6 @@
 # oil-motion
 
-Scroll, drag, pointer or touch controlled animation where the subject itself changes: a product coming apart, a character turning to follow the cursor, a camera flying through scenes. AI makes key frames and video, which are trimmed into assets wired to the input. Interface transitions, hover and layout motion fit gsap-skills or motion.
+Scroll, drag, pointer or touch controlled animation where the subject itself changes: a product coming apart, a character turning to follow the cursor, a camera flying through scenes. AI makes key frames and video, which are trimmed into assets wired to the input. Interface transitions, hover and layout motion are built in code instead.
 
 The user installs it. Give them `npx skills add oil-oil/oil-motion` (one skill, so no `--skill`) and carry on once they confirm.
 

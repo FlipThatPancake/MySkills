@@ -1,9 +1,6 @@
----
-name: 21st-components
-description: "Use when the user asks for a React component, block or theme from 21st.dev (21dev), or for a polished React piece such as a pricing card, hero or navbar that 21st.dev could supply."
----
-
 # 21st.dev components
+
+12,000+ React and Tailwind components from 21st.dev through its MCP: page sections (hero, pricing, navbar, footer, forms), cards, buttons, themes, shaders, backgrounds, text animations, and animated libraries such as Aceternity UI and Magic UI.
 
 MCP `https://21st.dev/api/mcp`, http transport, header `x-api-key` from env `API_KEY_21ST`; the key never goes in a repo file. The sandbox must reach `21st.dev` (cloud environments: allowed hosts).
 
