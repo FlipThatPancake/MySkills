@@ -41,6 +41,7 @@ Format: name folder.
 - anatomy design/anatomy (wheresryan22/anatomy)
 - awwwards design/awwwards (juliobsz/skills)
 - design-taste-frontend design/design-taste-frontend (Leonxlnx/taste-skill)
+- heritage-blueprint design/heritage-blueprint (tanglele110-hash/heritage-blueprint-skill)
 - impeccable design/impeccable (pbakaus/impeccable)
 - jury design/jury (juliobsz/skills)
 - motion-prompt design/motion-prompt (showheyohtaki/motion-prompt)
