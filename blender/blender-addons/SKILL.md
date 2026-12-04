@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, untiling textures, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
 ---
 
 # Blender add-ons
@@ -19,11 +19,14 @@ open that card before writing your own script for it: these add-ons bring measur
 | fog, mist, god rays, smoke or cloud volumes | Easy Fog 2 | [easy-fog](cards/easy-fog.md) |
 | a light that matches a real bulb, lamp, candle, sun or moon | Extra Lights | [extra-lights](cards/extra-lights.md) |
 | liquid simulation, water pouring, splashes, viscous liquids | FLIP Fluids | [flip-fluids](cards/flip-fluids.md) |
+| scatter rocks, grass, plants, trees or any objects over a surface; forests, meadows, rubble, crowds of props | Geo-Scatter | [geo-scatter](cards/geo-scatter.md) |
 | keep an object sitting on the ground | Ground Modifier | [ground-modifier](cards/ground-modifier.md) |
 | hard-surface booleans, sharpening and smoothing, quick bevel, mirror and array setups | Hard Ops | [hard-ops](cards/hard-ops.md) |
 | ivy, creepers or flowering vines growing over a wall, ruin, tree or any mesh | Ivy Generator | [ivy-generator](cards/ivy-generator.md) |
+| hide the visible repeating pattern of a tiled texture (floors, grass, walls) | Lazy Untile | [lazy-untile](cards/lazy-untile.md) |
 | real camera lens look, lens distortion, bokeh, chromatic aberration | Lens Sim | [lens-sim](cards/lens-sim.md) |
 | make a loop circular, relax or evenly space vertices, flatten, bridge loops | LoopTools | [looptools](cards/looptools.md) |
+| blend where one object meets another (a rock into the ground, a wall into terrain) so the seam disappears | PermaBlend | [permablend](cards/permablend.md) |
 | physically based sky, sun position, atmosphere, stars, clouds | Physical Starlight and Atmosphere (PSA) | [physical-starlight-atmosphere](cards/physical-starlight-atmosphere.md) |
 | pack UV islands tightly, for texturing or baking | UVPackmaster 3 | [uvpackmaster](cards/uvpackmaster.md) |
 | studio lights with IES, gobo or HDRI textures, scrims | Light Wrangler | [light-wrangler](cards/light-wrangler.md) |
@@ -43,6 +46,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | drop objects onto a surface with rigid-body or cloth physics, earthquake shake, bake to keyframes | Physics Dropper | [physics-dropper](cards/physics-dropper.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
+| depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
 <!-- INDEX:END -->
 
 For ready-made models, materials and HDRIs from BlenderKit, Poliigon, Poly Haven or ABO, use the asset sources of the
@@ -57,7 +61,7 @@ which cards are ready, which add-on versions changed since the card was verified
 
 ## Using an add-on command
 
-- Call commands with `'EXEC_DEFAULT'` and set the mode, selection and active object the card asks for first.
+- Call commands with `'EXEC_DEFAULT'` unless the card says otherwise, and set the mode, selection and active object the card asks for first.
 - A command that works may still error at its end because it wants the mouse (the card says so). Catch the error, keep what
   it made, and finish by script.
 - Many add-ons add a geometry-nodes modifier and set its inputs with `mod["Socket_N"]`, which fails in Blender 5.3.
