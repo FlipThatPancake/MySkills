@@ -9,7 +9,7 @@ Install one when the project needs several of its entries: copy `design/routers/
 - `web-design-taste`: how a site looks (build, critique, polish)
 - `web-components`: ready-made components and widgets
 - `web-build`: custom motion and effects
-- `design-workflows`: whole processes with outside tools
+- `design-assets`: made-to-order visuals (isometric figures, scroll-driven frames)
 
 ## One skill on its own
 Copy `design/skills/<name>/` whole. Every entry of every router has a folder there.
@@ -30,8 +30,9 @@ The folder holds the skill itself. Sources and commits: `design/routers/web-buil
 ### Third party, on demand
 The folder holds the install command and setup; the skill itself comes from its source.
 - `transitions-dev`: ready-made CSS transitions (dropdown, modal, toast, tabs, toggle)
-- `awwwards` (companion `anatomy`): award-style showcase site
+- `awwwards`: award-style showcase site
 - `jury`: Awwwards-style critique with a ranked fix list
 - `design-taste-frontend`: company, product, shop or SaaS site with real photos
 - `impeccable`: commands to shape, review, steer or polish any target
 - `oil-motion`: AI-made frames and video wired to scroll, drag or pointer (the user installs it)
+- `anatomy`: interactive isometric figure of a machine or system
