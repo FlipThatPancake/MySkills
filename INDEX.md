@@ -29,7 +29,7 @@ Format: name folder.
 ## Routers (entries in brackets): copy the folder to add them all, or add one entry from the lists below
 - design-assets design/routers/design-assets (oil-motion, anatomy)
 - web-build design/routers/web-build (gsap-skills, motion, transitions-polish, displacement-map-transition)
-- web-components design/routers/web-components (21st-components, aceternity, react-bits, ui-sdk-setup, transitions-dev)
+- web-components design/routers/web-components (21st-components, aceternity, react-bits, ui-sdk-setup, transitions-dev, orev-kit)
 - web-design-taste design/routers/web-design-taste (awwwards, jury, design-taste-frontend, impeccable)
 
 ## Router entries: copy the folder
@@ -38,6 +38,7 @@ Format: name folder.
 - displacement-map-transition design/skills/displacement-map-transition
 - gsap-skills design/skills/gsap-skills
 - motion design/skills/motion
+- orev-kit design/skills/orev-kit
 - react-bits design/skills/react-bits
 - transitions-polish design/skills/transitions-polish
 - ui-sdk-setup design/skills/ui-sdk-setup
