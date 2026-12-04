@@ -37,13 +37,15 @@ Format: name folder.
 - transitions-polish design/transitions-polish
 - ui-sdk-setup design/ui-sdk-setup
 
-## Design skills from another source (in brackets): do not copy; the folder holds the install command
-- anatomy design/anatomy (wheresryan22/anatomy)
-- awwwards design/awwwards (juliobsz/skills)
-- design-taste-frontend design/design-taste-frontend (Leonxlnx/taste-skill)
-- heritage-blueprint design/heritage-blueprint (tanglele110-hash/heritage-blueprint-skill)
+## Design skills installed from their source: run the command
+- anatomy npx skills add wheresryan22/anatomy -a claude-code -a codex -y
+- awwwards npx skills add juliobsz/skills --skill awwwards -a claude-code -a codex -y
+- design-taste-frontend npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -a claude-code -a codex -y
+- heritage-blueprint npx skills add tanglele110-hash/heritage-blueprint-skill -a claude-code -a codex -y
+- jury npx skills add juliobsz/skills --skill jury -a claude-code -a codex -y
+- motion-prompt npx skills add showheyohtaki/motion-prompt -a claude-code -a codex -y
+- transitions-dev npx skills add Jakubantalik/transitions.dev -a claude-code -a codex -y
+
+## Design skills from another source (in brackets): do not copy; the folder holds the install steps
 - impeccable design/impeccable (pbakaus/impeccable)
-- jury design/jury (juliobsz/skills)
-- motion-prompt design/motion-prompt (showheyohtaki/motion-prompt)
 - oil-motion design/oil-motion (oil-oil/oil-motion)
-- transitions-dev design/transitions-dev (Jakubantalik/transitions.dev)
