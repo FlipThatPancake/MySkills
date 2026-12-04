@@ -26,6 +26,9 @@ Format: name folder.
 - wait-what skills/wait-what
 - writing-skills skills/writing-skills
 
+## Blender skills: copy the folder
+- procedural-blender-nodes blender/procedural-blender-nodes
+
 ## Design skills: copy the folder
 - 21st-components design/21st-components
 - aceternity design/aceternity
