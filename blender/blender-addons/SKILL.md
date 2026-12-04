@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, untiling textures, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
 ---
 
 # Blender add-ons
@@ -28,6 +28,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | make a loop circular, relax or evenly space vertices, flatten, bridge loops | LoopTools | [looptools](cards/looptools.md) |
 | blend where one object meets another (a rock into the ground, a wall into terrain) so the seam disappears | PermaBlend | [permablend](cards/permablend.md) |
 | physically based sky, sun position, atmosphere, stars, clouds | Physical Starlight and Atmosphere (PSA) | [physical-starlight-atmosphere](cards/physical-starlight-atmosphere.md) |
+| damage or destroy a mesh (cracked concrete with rebar, bullet holes, a breached brick wall, chipped edges, rust, glass hits, fabric tears, fractures for physics) | Project Damage | [project-damage](cards/project-damage.md) |
 | pack UV islands tightly, for texturing or baking | UVPackmaster 3 | [uvpackmaster](cards/uvpackmaster.md) |
 | studio lights with IES, gobo or HDRI textures, scrims | Light Wrangler | [light-wrangler](cards/light-wrangler.md) |
 | turn a mirror modifier into real mirrored geometry | MESHmachine | [meshmachine](cards/meshmachine.md) |
