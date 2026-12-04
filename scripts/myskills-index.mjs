@@ -3,6 +3,7 @@
 // add-skill reads it, so a new skill or on-demand source needs no other edit.
 //   skills/<name>   a skill: copy the folder
 //   design/<name>   a design skill: copy the folder, or, when its SKILL.md header has `source:`, follow the install steps in it
+//   blender/<name>  a Blender skill: copy the folder
 //   design/<name>/install.md   no SKILL.md: a skill installed from its source; the line in install.md goes into the index as the command
 //   node scripts/myskills-index.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
@@ -28,6 +29,8 @@ const out = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs
   'Format: name folder.', '',
   '## Skills: copy the folder',
   ...folders('skills').map(n => line(n, join('skills', n))), '',
+  '## Blender skills: copy the folder',
+  ...folders('blender').map(n => line(n, join('blender', n))), '',
   '## Design skills: copy the folder',
   ...designs.filter(n => !sources.has(n)).map(n => line(n, join('design', n))), '',
   '## Design skills installed from their source: run the command',
@@ -35,4 +38,4 @@ const out = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs
   '## Design skills from another source (in brackets): do not copy; the folder holds the install steps',
   ...designs.filter(n => sources.has(n)).map(n => line(n, join('design', n), ` (${sources.get(n)})`)), ''];
 writeFileSync(join(ROOT, 'INDEX.md'), out.join('\n'));
-console.log(`myskills-index: wrote INDEX.md (${folders('skills').length} skills, ${designs.length + commands.length} design skills)`);
+console.log(`myskills-index: wrote INDEX.md (${folders('skills').length} skills, ${folders('blender').length} Blender skills, ${designs.length + commands.length} design skills)`);

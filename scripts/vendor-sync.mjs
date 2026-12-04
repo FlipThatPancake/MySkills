@@ -1,18 +1,19 @@
 #!/usr/bin/env node
-// Refreshes the design skills built from stored third-party copies (design/vendor/, listed in design/third-party.json).
-// Run after update-skills swaps a vendor folder. Every other design skill is edited by hand in design/<name>/.
-//   a vendor folder with its own SKILL.md is copied whole to design/<name>;
-//   a vendor folder holding several skills keeps its hand-written design/<name>/SKILL.md, and its references/ is rebuilt (one file per member).
+// Refreshes the skills built from stored third-party copies (design/vendor/ and blender/vendor/, listed in each folder's third-party.json).
+// Run after update-skills swaps a vendor folder. Every other design or blender skill is edited by hand in its own folder.
+//   a vendor folder with its own SKILL.md is copied whole to <top>/<name>;
+//   a vendor folder holding several skills keeps its hand-written <top>/<name>/SKILL.md, and its references/ is rebuilt (one file per member).
 //   node scripts/vendor-sync.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync, copyFileSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const VENDOR = join(ROOT, 'design', 'vendor');
 const done = [];
-for (const name of readdirSync(VENDOR)) {
-  const src = join(VENDOR, name), out = join(ROOT, 'design', name);
+const pairs = ['design', 'blender'].filter(t => existsSync(join(ROOT, t, 'vendor')))
+  .flatMap(t => readdirSync(join(ROOT, t, 'vendor')).map(name => [t, name]));
+for (const [top, name] of pairs) {
+  const src = join(ROOT, top, 'vendor', name), out = join(ROOT, top, name);
   if (existsSync(join(src, 'SKILL.md'))) { cpSync(src, out, { recursive: true }); done.push(name); continue; }
   const rdir = join(out, 'references');
   rmSync(rdir, { recursive: true, force: true });
