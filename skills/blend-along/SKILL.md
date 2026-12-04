@@ -32,7 +32,7 @@ Prepare inputs and check results with [Generated props](references/generated-pro
 | Revising an existing lighting setup or comparing lighting variants | [Revise lighting](references/lighting-revisions.md). |
 | Planning a multi-stage deliverable or choosing how to perform a production technique | [EL4CTEO recipe catalog](references/el4cteo.md). Look for a matching playbook during planning, or open the specialist guide when choosing the technique. |
 | A library model, material, light, or preset could fit | [Asset sources](references/asset-sources.md). Offer a search when useful. Search directly when asked. |
-| An installed tool could build or edit the required scene data | [Add-on workflows](references/addon-workflows.md). Check availability in the target Blender installation. |
+| An installed add-on could do the job | Use the `blender-addons` skill (one card per add-on, with tested commands). |
 | Considering image-to-3D, or checking a generated prop | [Generated props](references/generated-props.md). |
 | Writing or debugging Blender Python | [Blender Python](references/blender-python.md). |
 | Discovering an API, checking exact usage, reading the manual, diagnosing file dependencies, or showing the user a location in Blender's interface | [Blender Lab](references/blender-lab.md). |
