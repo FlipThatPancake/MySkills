@@ -16,18 +16,18 @@ Use these when Iconify has no fit. Where a license is limited (credit required, 
 | Nucleo free families | glass, arcade, isometric, flags, cursors, social-media, credit-cards | `npx @nucleoicons/skills setup --free --target react --tools claude` (installs MCP and skills) | free families only |
 | Noto Emoji, Fluent Emoji, Twemoji, OpenMoji | colour emoji | Iconify `noto`, `fluent-emoji`, `twemoji`, `openmoji`; or GitHub | OpenMoji CC BY-SA; Twemoji CC BY 4.0 |
 
-## Needs the user to sign in or create a key
+## Icon MCP servers (the user connects them once)
 
-| Source | What the user does |
-|-|-|
-| Brandfetch Logo API (any company's logo by domain) | free key at developers.brandfetch.com/register, stored as `BRANDFETCH_API_KEY` |
-| allsvgicons MCP (`i.allsvgicons.com/mcp`) | sign in with Google or GitHub; free plan is 20 tool calls a day |
+If the client already lists one of these, use its tools; otherwise say which one to add and read its setup page, which has the steps for each client.
 
-Paid tiers (Nucleo full library, Lordicon PRO) are out of scope.
+| Server | URL | Adds | Setup page |
+|-|-|-|-|
+| allsvgicons | `https://i.allsvgicons.com/mcp` | 280 open sets, brand logos with official colours (`find_brand_logo`), avatars (`find_avatar`), backgrounds (`find_background`) | allsvgicons.com/mcp.md |
+| Brandfetch | `https://mcp.brandfetch.io/mcp` | logos, colours, fonts for any company (`brand_search`, `get_brand_data`) | brandfetch.com/mcp-quickstart.md |
 
-## Icon MCP servers
-
-Community Iconify MCP servers (`npx -y iconify-mcp-server@latest`) and Nuxt UI MCP (`ui.nuxt.com/mcp`) wrap the same Iconify search. Use one only if the user already has it installed; the URLs in SKILL.md do the same job.
+- allsvgicons: free plan is 20 counted calls a day after a Google or GitHub sign-in; `list_collections` is free. Fetch with `search_icons`, then `get_icon("prefix:name")`.
+- Brandfetch: the user signs in with a developer account (free plan: 100 brand fetches); only the brandfetch.com lookup is free, so test with it. Code that ships logos uses `BRANDFETCH_CLIENT_ID` (browser-safe, Logo API `?c=`) and `BRANDFETCH_API_KEY` (server-side only).
+- Keys and tokens live in environment variables or the client's secret store.
 
 ## When api.iconify.design is blocked
 
