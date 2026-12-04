@@ -13,6 +13,7 @@ Format: name folder.
 - grill-me skills/grill-me
 - icon-box-spacing skills/icon-box-spacing
 - install-core-skills skills/install-core-skills
+- install-design-core-skills skills/install-design-core-skills
 - propose-changes skills/propose-changes
 - ship skills/ship
 - talkback skills/talkback
