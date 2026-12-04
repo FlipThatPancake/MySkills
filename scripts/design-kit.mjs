@@ -9,7 +9,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const ROUTERS = ['web-design-taste', 'web-components', 'web-build', 'design-workflows'];
+const ROUTERS = ['web-design-taste', 'web-components', 'web-build', 'design-assets'];
 const ROUTERS_DIR = join('design', 'routers');
 const OUT = join(ROOT, 'design', 'skills');
 const read = p => readFileSync(join(ROOT, p), 'utf8');

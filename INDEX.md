@@ -27,7 +27,7 @@ Format: name folder.
 - writing-skills skills/writing-skills
 
 ## Routers (entries in brackets): copy the folder to add them all, or add one entry from the lists below
-- design-workflows design/routers/design-workflows (oil-motion)
+- design-assets design/routers/design-assets (oil-motion, anatomy)
 - web-build design/routers/web-build (gsap-skills, motion, transitions-polish, displacement-map-transition)
 - web-components design/routers/web-components (21st-components, aceternity, react-bits, ui-sdk-setup, transitions-dev)
 - web-design-taste design/routers/web-design-taste (awwwards, jury, design-taste-frontend, impeccable)
@@ -43,6 +43,7 @@ Format: name folder.
 - ui-sdk-setup design/skills/ui-sdk-setup
 
 ## Router entries from another source (in brackets): do not copy; the folder holds the install command
+- anatomy design/skills/anatomy (wheresryan22/anatomy)
 - awwwards design/skills/awwwards (juliobsz/skills)
 - design-taste-frontend design/skills/design-taste-frontend (Leonxlnx/taste-skill)
 - impeccable design/skills/impeccable (pbakaus/impeccable)
