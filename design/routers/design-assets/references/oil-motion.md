@@ -1,5 +1,6 @@
 ---
 description: "Use when scroll, drag or pointer should drive an animation in which the subject itself changes, or when the user names Oil Motion."
+source: oil-oil/oil-motion
 ---
 # oil-motion
 

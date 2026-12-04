@@ -1,21 +1,23 @@
 ---
 name: add-skill
-description: "Use when the user asks to add, import, install or update a skill in a project."
+description: "Use when the user asks to add or update a skill by name, such as one from MySkills, or to import or install a skill in a project."
 ---
 
 # Add a skill
 
 Skill = folder with `SKILL.md` plus resources. Copy it whole, then do its setup.
 
-## From the web
-- A skill named without a source: find it in `references/` (one file per group) and use its command. Default: `npx skills add <repo> --skill <name> -a claude-code -a codex -y`, then match Place below.
-- A new skill may load only next session: read its `SKILL.md` now.
+## Find it
+- Named without a source: grep `INDEX.md` (names and folders) in `FlipThatPancake/MySkills`, `main`. For a described need, read it, pick by name, confirm with the candidate's description.
+- Not in the index: `npx skills add <repo> --skill <name> -a claude-code -a codex -y`.
+- Fetch only the skill's folder, from one commit (sparse checkout). Listed with a source in brackets: run the install command in `<folder>/SKILL.md` instead of copying.
 
 ## Place
 - Use the project's existing skill layout.
 - No layout yet: real folder `skills/<name>/`, relative links from `.claude/skills/<name>` and `.agents/skills/<name>`. Can't link: say so; never keep two copies.
 - Copy all files from one revision, unchanged; folder name = `name:`.
-- Same name exists: diff, keep project edits, show the user.
+- Same name exists: diff against the recorded revision, keep project edits, show the user.
+- A new skill may load only next session: read its `SKILL.md` now.
 
 ## Connect
 - Run the skill's own setup (hooks, setup files, `bootstrap/`) with installed paths.

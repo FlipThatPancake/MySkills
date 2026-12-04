@@ -2,7 +2,7 @@
 // Writes design/skills/<skill>/ for every entry of the design routers, so one router reference is the only place to edit.
 //   a stored skill in the router's vendor/ is copied whole; a stored group of skills becomes one skill with one reference per member;
 //   any other entry becomes SKILL.md from its reference (`description:` header plus body) with the files it links.
-// Then fails if an entry has no folder or design/INDEX.md does not name every folder.
+// A reference header may also carry `source:` (where an on-demand skill comes from); the folder omits it and myskills-index.mjs reads it.
 //   node scripts/design-kit.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync, copyFileSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -28,7 +28,7 @@ for (const router of ROUTERS) {
       if (existsSync(join(stored, 'SKILL.md'))) { cpSync(stored, join(OUT, name), { recursive: true }); made.push(name); continue; }
       if (!group.length) fail(`${ROUTERS_DIR}/${router}/vendor/${name} holds no SKILL.md`);
       // A group of stored skills becomes one skill: each member's body is references/<member>.md, its other files sit beside it.
-      const gm = read(join(refs, file)).match(/^---\r?\n(description:.*)\r?\n---\r?\n([\s\S]*)$/);
+      const gm = read(join(refs, file)).match(/^---\r?\n(description:.*)\r?\n(?:source:.*\r?\n)?---\r?\n([\s\S]*)$/);
       if (!gm) fail(`${refs}/${file} has no description header`);
       const dir = join(OUT, name), rdir = join(dir, 'references');
       mkdirSync(rdir, { recursive: true });
@@ -47,7 +47,7 @@ for (const router of ROUTERS) {
       made.push(name);
       continue;
     }
-    const m = read(join(refs, file)).match(/^---\r?\n(description:.*)\r?\n---\r?\n([\s\S]*)$/);
+    const m = read(join(refs, file)).match(/^---\r?\n(description:.*)\r?\n(?:source:.*\r?\n)?---\r?\n([\s\S]*)$/);
     if (!m) fail(`${refs}/${file} has no description header and no vendor/${name}`);
     const dir = join(OUT, name);
     mkdirSync(dir, { recursive: true });
@@ -63,7 +63,4 @@ for (const router of ROUTERS) {
   }
 }
 
-const index = read('design/INDEX.md');
-const unnamed = made.filter(n => !index.includes(`\`${n}\``));
-if (unnamed.length) fail(`design/INDEX.md does not name: ${unnamed.join(', ')}`);
 console.log(`design-kit: wrote design/skills (${made.length} skills: ${made.join(', ')})`);
