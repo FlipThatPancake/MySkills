@@ -26,29 +26,23 @@ Format: name folder.
 - wait-what skills/wait-what
 - writing-skills skills/writing-skills
 
-## Routers (entries in brackets): copy the folder to add them all, or add one entry from the lists below
-- design-assets design/routers/design-assets (oil-motion, anatomy)
-- web-build design/routers/web-build (gsap-skills, motion, transitions-polish, motion-prompt, displacement-map-transition)
-- web-components design/routers/web-components (21st-components, aceternity, react-bits, ui-sdk-setup, transitions-dev, orev-kit)
-- web-design-taste design/routers/web-design-taste (awwwards, jury, design-taste-frontend, impeccable)
+## Design skills: copy the folder
+- 21st-components design/21st-components
+- aceternity design/aceternity
+- displacement-map-transition design/displacement-map-transition
+- gsap-skills design/gsap-skills
+- motion design/motion
+- orev-kit design/orev-kit
+- react-bits design/react-bits
+- transitions-polish design/transitions-polish
+- ui-sdk-setup design/ui-sdk-setup
 
-## Router entries: copy the folder
-- 21st-components design/skills/21st-components
-- aceternity design/skills/aceternity
-- displacement-map-transition design/skills/displacement-map-transition
-- gsap-skills design/skills/gsap-skills
-- motion design/skills/motion
-- orev-kit design/skills/orev-kit
-- react-bits design/skills/react-bits
-- transitions-polish design/skills/transitions-polish
-- ui-sdk-setup design/skills/ui-sdk-setup
-
-## Router entries from another source (in brackets): do not copy; the folder holds the install command
-- anatomy design/skills/anatomy (wheresryan22/anatomy)
-- awwwards design/skills/awwwards (juliobsz/skills)
-- design-taste-frontend design/skills/design-taste-frontend (Leonxlnx/taste-skill)
-- impeccable design/skills/impeccable (pbakaus/impeccable)
-- jury design/skills/jury (juliobsz/skills)
-- motion-prompt design/skills/motion-prompt (showheyohtaki/motion-prompt)
-- oil-motion design/skills/oil-motion (oil-oil/oil-motion)
-- transitions-dev design/skills/transitions-dev (Jakubantalik/transitions.dev)
+## Design skills from another source (in brackets): do not copy; the folder holds the install command
+- anatomy design/anatomy (wheresryan22/anatomy)
+- awwwards design/awwwards (juliobsz/skills)
+- design-taste-frontend design/design-taste-frontend (Leonxlnx/taste-skill)
+- impeccable design/impeccable (pbakaus/impeccable)
+- jury design/jury (juliobsz/skills)
+- motion-prompt design/motion-prompt (showheyohtaki/motion-prompt)
+- oil-motion design/oil-motion (oil-oil/oil-motion)
+- transitions-dev design/transitions-dev (Jakubantalik/transitions.dev)

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes .agents/skills/index.md: one line per skill in skills/ and design/routers/ (name, description, SKILL.md path).
+// Writes .agents/skills/index.md: one line per skill in skills/ (name, description, SKILL.md path).
 // CLAUDE.md imports it so sessions and threads that load no skills themselves still see them.
 //   node scripts/skill-index.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
@@ -7,7 +7,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SRCS = ['skills', 'design/routers'], SHARED = '.agents/skills';
+const SRCS = ['skills'], SHARED = '.agents/skills';
 
 const field = (text, key) => {
   const fm = (text.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
