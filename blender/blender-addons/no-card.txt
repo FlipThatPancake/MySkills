@@ -1,0 +1,37 @@
+# Enabled add-ons judged not useful for an agent (2026-12-04). One module per line, then a reason. check_addons.py skips these.
+io_anim_bvh  built-in importer; call it directly
+io_curve_svg  built-in importer; call it directly
+io_mesh_uv_layout  built-in exporter
+io_scene_fbx  built-in importer/exporter
+io_scene_gltf2  built-in importer/exporter
+cycles  render engine, not a tool
+pose_library  asset-browser poses, interface
+bl_pkg  extension manager
+node_wrangler  node-editor comfort for people
+blender_mcp  the agent's own connection
+bl_ext.astra_local.talkback  Talkback has its own skill
+bl_ext.user_default.colorist_pro  command names carry no meaning
+renderbeamer Blender  sends files to an outside render farm; never from an agent
+N-Panel Orchestrator  interface
+bl_ext.blender_org.Coloraide  colour picker interface
+bl_ext.blender_org.font_selector  interface
+bl_ext.user_default.Auto_Highlight_in_Outliner  interface, mouse only
+bl_ext.blender_org.align_tools  native transforms do the same
+bl_ext.blender_org.copy_attributes_menu  native data copy does the same
+bl_ext.blender_org.grease_pencil_tools  mostly mouse tools
+TORigUI  only for TOAnimate rigs
+bl_ext.user_default.graphkit  Graph Editor helpers; set keyframes directly
+bl_ext.user_default.animcopy  Graph Editor helpers
+bl_ext.user_default.keys  Graph Editor helpers
+bl_ext.user_default.delete_static_channels  Graph Editor helper
+bl_ext.user_default.key_selected_objects  native keyframe_insert does the same
+bl_ext.user_default.NGonLoopSelect  mouse-started select tool
+Realtime_Materials_Free  needs a material picked in its panel
+bl_ext.user_default.lazy_decals  needs a node material and panel setup
+bl_ext.user_default.RanTools  exposes no commands
+bl_ext.user_default.physics_dropper  exposes no commands
+wd-blender-tools-main  exposes no commands
+bl_ext.user_default.blenderkit  asset library: see blend-along asset sources
+poliigon-addon-blender  asset library: see blend-along asset sources
+polyhavenassets-main  asset library: see blend-along asset sources
+bl_ext.user_default.abo_connect  asset library: see blend-along asset sources

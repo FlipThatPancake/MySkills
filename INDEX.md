@@ -27,6 +27,7 @@ Format: name folder.
 - writing-skills skills/writing-skills
 
 ## Blender skills: copy the folder
+- blender-addons blender/blender-addons
 - blender-talkback blender/blender-talkback
 - procedural-blender-nodes blender/procedural-blender-nodes
 
