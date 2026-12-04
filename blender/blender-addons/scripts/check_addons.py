@@ -1,16 +1,16 @@
 """Run inside Blender (for example through the Blender MCP). Read-only.
 
 Set CARDS to the cards folder path before running. Prints, for each card, whether its add-on is enabled and whether the
-installed version differs from the version the card was verified with; then lists enabled add-ons that have
+installed version differs from the version the card was verified with; then lists enabled add-ons that Blender did not load, and enabled add-ons that have
 neither a card nor a line in no-card.txt (new add-ons worth testing).
 """
-import os, sys, bpy
+import os, sys, bpy, addon_utils
 
 CARDS = globals().get("CARDS") or os.path.join(os.path.dirname(__file__), "..", "cards")
 
 
 def installed_version(module):
-    mod = sys.modules.get(module)
+    mod = sys.modules.get(module) or next((m for m in addon_utils.modules() if m.__name__ == module), None)
     folder = os.path.dirname(getattr(mod, "__file__", "") or "")
     manifest = os.path.join(folder, "blender_manifest.toml")
     if os.path.exists(manifest):
@@ -48,5 +48,8 @@ for name in sorted(os.listdir(CARDS)):
     tested = head.get("verified", "").rsplit("add-on", 1)[-1].strip()
     note = "" if ver == tested else f"  VERSION CHANGED: card {tested}, installed {ver}: test once in a scratch scene"
     print(f"{name}: ready ({head.get('status')}){note}")
+not_loaded = sorted(m for m in enabled if m not in sys.modules)
+print("enabled but not loaded (Blender skipped them, often a version limit; their commands do not exist):",
+      ", ".join(not_loaded) if not_loaded else "none")
 missing = sorted(m for m in enabled - covered)
 print("enabled add-ons with no card:", ", ".join(missing) if missing else "none")

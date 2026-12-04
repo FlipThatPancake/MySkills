@@ -40,6 +40,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | camera path from an existing camera move | AutoCam | [autocam](cards/autocam.md) |
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
+| drop objects onto a surface with rigid-body or cloth physics, earthquake shake, bake to keyframes | Physics Dropper | [physics-dropper](cards/physics-dropper.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
 <!-- INDEX:END -->

@@ -29,7 +29,6 @@ bl_ext.user_default.NGonLoopSelect  mouse-started select tool
 Realtime_Materials_Free  needs a material picked in its panel
 bl_ext.user_default.lazy_decals  needs a node material and panel setup
 bl_ext.user_default.RanTools  exposes no commands
-bl_ext.user_default.physics_dropper  exposes no commands
 wd-blender-tools-main  exposes no commands
 bl_ext.user_default.blenderkit  asset library: see blend-along asset sources
 poliigon-addon-blender  asset library: see blend-along asset sources
