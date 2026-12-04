@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
 ---
 
 # Blender add-ons
@@ -21,14 +21,17 @@ open that card before writing your own script for it: these add-ons bring measur
 | liquid simulation, water pouring, splashes, viscous liquids | FLIP Fluids | [flip-fluids](cards/flip-fluids.md) |
 | keep an object sitting on the ground | Ground Modifier | [ground-modifier](cards/ground-modifier.md) |
 | hard-surface booleans, sharpening and smoothing, quick bevel, mirror and array setups | Hard Ops | [hard-ops](cards/hard-ops.md) |
+| ivy, creepers or flowering vines growing over a wall, ruin, tree or any mesh | Ivy Generator | [ivy-generator](cards/ivy-generator.md) |
 | real camera lens look, lens distortion, bokeh, chromatic aberration | Lens Sim | [lens-sim](cards/lens-sim.md) |
 | make a loop circular, relax or evenly space vertices, flatten, bridge loops | LoopTools | [looptools](cards/looptools.md) |
 | physically based sky, sun position, atmosphere, stars, clouds | Physical Starlight and Atmosphere (PSA) | [physical-starlight-atmosphere](cards/physical-starlight-atmosphere.md) |
+| pack UV islands tightly, for texturing or baking | UVPackmaster 3 | [uvpackmaster](cards/uvpackmaster.md) |
 | studio lights with IES, gobo or HDRI textures, scrims | Light Wrangler | [light-wrangler](cards/light-wrangler.md) |
 | turn a mirror modifier into real mirrored geometry | MESHmachine | [meshmachine](cards/meshmachine.md) |
 | ocean, sea surface, underwater look, waterline | Physical Open Waters (POW) | [physical-open-waters](cards/physical-open-waters.md) |
 | planar remesh of flat parts | Quick Physics | [quick-physics](cards/quick-physics.md) |
 | quick instanced straight or circular arrays | Secret Paint | [secret-paint](cards/secret-paint.md) |
+| wrap or project a mesh (a decal, label, strip or patch) onto another object's surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
 
 **Do not drive** (tell the user and use the alternative in the card):
 
@@ -38,9 +41,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
-| effects that follow a mesh surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
-| UV packing | UVPackmaster 3 | [uvpackmaster](cards/uvpackmaster.md) |
 <!-- INDEX:END -->
 
 For ready-made models, materials and HDRIs from BlenderKit, Poliigon, Poly Haven or ABO, use the asset sources of the
@@ -58,6 +59,8 @@ which cards are ready, which add-on versions changed since the card was verified
 - Call commands with `'EXEC_DEFAULT'` and set the mode, selection and active object the card asks for first.
 - A command that works may still error at its end because it wants the mouse (the card says so). Catch the error, keep what
   it made, and finish by script.
+- Many add-ons add a geometry-nodes modifier and set its inputs with `mod["Socket_N"]`, which fails in Blender 5.3.
+  Set them with `mod.properties.inputs.Socket_N.value = ...` instead.
 - After the command, check what it created against the card's "check" line, and name the add-on and command in your reply.
 - When a card says a tool is mouse-only, or its status is "do not drive", tell the user and either hand them the step (menu
   name, mode, what to select) or do the job natively. Say which you did.
