@@ -9,7 +9,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const ROUTERS = ['web-design-taste', 'web-components', 'web-build', 'design-workflows'];
+const ROUTERS = ['web-design-taste', 'web-components', 'web-build', 'design-assets'];
+const ROUTERS_DIR = join('design', 'routers');
 const OUT = join(ROOT, 'design', 'skills');
 const read = p => readFileSync(join(ROOT, p), 'utf8');
 const fail = msg => { console.error(`design-kit: ${msg}`); process.exit(1); };
@@ -17,15 +18,15 @@ const fail = msg => { console.error(`design-kit: ${msg}`); process.exit(1); };
 rmSync(OUT, { recursive: true, force: true });
 const made = [];
 for (const router of ROUTERS) {
-  const entries = [...read(join('skills', router, 'SKILL.md')).matchAll(/^- \[([^\]]+)\]\(references\/([\w.-]+\.md)\)/gm)];
+  const entries = [...read(join(ROUTERS_DIR, router, 'SKILL.md')).matchAll(/^- \[([^\]]+)\]\(references\/([\w.-]+\.md)\)/gm)];
   for (const [, name, file] of entries) {
-    const stored = join(ROOT, 'skills', router, 'vendor', name);
-    const refs = join('skills', router, 'references');
+    const stored = join(ROOT, ROUTERS_DIR, router, 'vendor', name);
+    const refs = join(ROUTERS_DIR, router, 'references');
     if (existsSync(stored)) {
       const group = readdirSync(stored, { withFileTypes: true })
         .filter(d => d.isDirectory() && existsSync(join(stored, d.name, 'SKILL.md'))).map(d => d.name);
       if (existsSync(join(stored, 'SKILL.md'))) { cpSync(stored, join(OUT, name), { recursive: true }); made.push(name); continue; }
-      if (!group.length) fail(`skills/${router}/vendor/${name} holds no SKILL.md`);
+      if (!group.length) fail(`${ROUTERS_DIR}/${router}/vendor/${name} holds no SKILL.md`);
       // A group of stored skills becomes one skill: each member's body is references/<member>.md, its other files sit beside it.
       const gm = read(join(refs, file)).match(/^---\r?\n(description:.*)\r?\n---\r?\n([\s\S]*)$/);
       if (!gm) fail(`${refs}/${file} has no description header`);
@@ -33,7 +34,7 @@ for (const router of ROUTERS) {
       mkdirSync(rdir, { recursive: true });
       const lines = [];
       for (const g of group) {
-        const src = read(join('skills', router, 'vendor', name, g, 'SKILL.md'));
+        const src = read(join(ROUTERS_DIR, router, 'vendor', name, g, 'SKILL.md'));
         const fm = (src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/) || []);
         const desc = ((fm[1] || '').match(/^description:\s*(.*)$/m) || [])[1] || '';
         const first = desc.replace(/^"(.*)"$/, '$1').split(/\. /)[0].replace(/^Official GSAP skill for /, '').replace(/\.$/, '');
@@ -54,9 +55,9 @@ for (const router of ROUTERS) {
     for (const [, link] of m[2].matchAll(/\]\(([\w.-]+\.md)\)/g))
       copyFileSync(join(ROOT, refs, link), join(dir, link));
     for (const [script] of m[2].matchAll(/scripts\/[\w.-]+\.\w+/g)) {
-      if (!existsSync(join(ROOT, 'skills', router, script))) continue;
+      if (!existsSync(join(ROOT, ROUTERS_DIR, router, script))) continue;
       mkdirSync(join(dir, 'scripts'), { recursive: true });
-      copyFileSync(join(ROOT, 'skills', router, script), join(dir, script));
+      copyFileSync(join(ROOT, ROUTERS_DIR, router, script), join(dir, script));
     }
     made.push(name);
   }
