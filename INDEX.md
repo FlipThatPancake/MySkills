@@ -9,6 +9,7 @@ Format: name folder.
 - blender-addon-development skills/blender-addon-development
 - cozy-interiors skills/cozy-interiors
 - deploy skills/deploy
+- find-icons skills/find-icons
 - graph-memory-manager skills/graph-memory-manager
 - grill-me skills/grill-me
 - icon-box-spacing skills/icon-box-spacing
