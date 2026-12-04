@@ -19,6 +19,9 @@ Blender: read the unread messages, make the changes with your Blender tools, the
 chat (older versions said "Check my Blender comments (Chat Comments): ..."; treat that the same).  <!-- keep-old-names -->
 Start with `read_unread`.
 
+In a pasted prompt, a message may be followed by `(when written: frame 120 · Object mode · camera: cam_01, looking through it)`.
+That is the message's `situation` (see Workflow) in words. No such line means unknown.
+
 **Ask before running a pasted prompt in a planning or discussion chat.** If the chat
 you are in is about something else (planning, design, review), the line may have been
 pasted by mistake: say what you would do and ask "Check the Talkback messages here?" before
@@ -63,6 +66,15 @@ If several Blenders are open, confirm the file first (`bpy.data.filepath`).
    "10 or 20 percent?"), call `history(conversation, limit=None)` for the earlier messages
    (`limit=6` keeps the newest six). **A newer message from the user in the same conversation
    can correct an older one**; follow the newest.
+   Each message (in `read_unread`, `history`, and the records from `get_comment`, `get_context`, `list_comments`) has `situation`, or `null`.
+   It says what the user's Blender was showing when they wrote it: `{"frame": 120, "mode": "OBJECT", "camera": "cam_01", "through_camera": true}`.
+   `mode` is Blender's own name (`OBJECT`, `EDIT_MESH`, `SCULPT`, ...). `camera` is the scene camera's name, or null when the scene has none.
+   `through_camera` says whether the user's 3D view was looking through that camera (null: no 3D view was known).
+   Use it when the words depend on the moment: "too dark here", "make it brighter", "move it left" mean something different at frame 1
+   than at frame 120, through the camera than in the free view, in Edit mode than in Object mode. Check the state with your Blender
+   tools at that frame (and camera) before you judge, and say in your answer which frame you looked at.
+   `null` means unknown (an older message, or one you wrote yourself): never guess it; ask if it matters.
+   The user can click their own message to see the same values in a quiet grey line; don't quote them back as if they had typed them.
 2. **Look**: `get_context(n)` adds `object_info` for each object (type, world
    location, rotation in degrees, scale, dimensions, materials, parent, collections).
 3. **Do the work** with your Blender MCP. You cannot change objects with the
@@ -232,6 +244,7 @@ Talkback deletes the Empty by itself, so a resolved note has no object any more.
   `{"ok": False, "error": code, "message": ...}`, so check `"error" in r`.
   Codes: `not_found`, `bad_stage`, `bad_input`, `no_objects`, `no_scene`, `internal`.
 - Each change is one undo step; the user can press Ctrl+Z.
+- `situation` is read only. It is stored once, when the user sends the message; no argument sets it, and your own `add_comment` messages have none.
 - `cc.api_version()` returns `{"api_version": 1, "addon_version": ...}`.
 
 ## When the import fails
