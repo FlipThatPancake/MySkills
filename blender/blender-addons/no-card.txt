@@ -29,9 +29,12 @@ bl_ext.user_default.NGonLoopSelect  mouse-started select tool
 Realtime_Materials_Free  needs a material picked in its panel
 bl_ext.user_default.lazy_decals  needs a node material and panel setup
 bl_ext.user_default.RanTools  exposes no commands
-bl_ext.user_default.physics_dropper  exposes no commands
 wd-blender-tools-main  exposes no commands
 bl_ext.user_default.blenderkit  asset library: see blend-along asset sources
 poliigon-addon-blender  asset library: see blend-along asset sources
 polyhavenassets-main  asset library: see blend-along asset sources
 bl_ext.user_default.abo_connect  asset library: see blend-along asset sources
+bl_ext.user_default.surfaceflow  duplicate of the Superhive SurfaceFlow install (same 1.0.2)
+Preview-IT  previews inside the Geometry Node Editor, for people
+Turbo Tools X  speeds up the compositor in the Node Editor for people; render natively
+bl_ext.astra_local.tachyon_screencast_keys  shows pressed keys for screen recordings
