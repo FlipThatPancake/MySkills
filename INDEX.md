@@ -37,6 +37,7 @@ Format: name folder.
 - displacement-map-transition design/displacement-map-transition
 - find-icons design/find-icons
 - gsap-skills design/gsap-skills
+- magicui design/magicui
 - motion design/motion
 - orev-kit design/orev-kit
 - react-bits design/react-bits
