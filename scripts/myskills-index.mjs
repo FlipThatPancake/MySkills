@@ -4,7 +4,7 @@
 //   skills/<name>   a skill: copy the folder
 //   design/<name>   a design skill: copy the folder, or, when its SKILL.md header has `source:`, follow the install steps in it
 //   blender/<name>  a Blender skill: copy the folder
-//   design/<name>/install.md   no SKILL.md: a skill installed from its source; the line in install.md goes into the index as the command
+//   design/<name>/install.md, audio/<name>/install.md   no SKILL.md: a skill installed from its source; the line in install.md goes into the index as the command
 //   node scripts/myskills-index.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -19,7 +19,7 @@ const header = (text, key) => {
   const v = (fm.match(new RegExp(`^${key}:\\s*(.*)$`, 'm')) || [])[1] || '';
   return v.replace(/^"(.*)"$/, (_, s) => s.replace(/\\"/g, '"')).replace(/^'(.*)'$/, '$1');
 };
-const commands = existsSync(join(ROOT, 'design')) ? readdirSync(join(ROOT, 'design')).filter(n => existsSync(join(ROOT, 'design', n, 'install.md'))).sort() : [];
+const commands = dir => existsSync(join(ROOT, dir)) ? readdirSync(join(ROOT, dir)).filter(n => existsSync(join(ROOT, dir, n, 'install.md'))).sort() : [];
 const line = (name, path, extra = '') => `- ${name} ${path}${extra}`;
 
 const designs = folders('design');
@@ -31,11 +31,13 @@ const out = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs
   ...folders('skills').map(n => line(n, join('skills', n))), '',
   '## Blender skills: copy the folder',
   ...folders('blender').map(n => line(n, join('blender', n))), '',
+  '## Audio skills installed from their source: run the command',
+  ...commands('audio').map(n => line(n, read(join('audio', n, 'install.md')).trim())), '',
   '## Design skills: copy the folder',
   ...designs.filter(n => !sources.has(n)).map(n => line(n, join('design', n))), '',
   '## Design skills installed from their source: run the command',
-  ...commands.map(n => line(n, read(join('design', n, 'install.md')).trim())), '',
+  ...commands('design').map(n => line(n, read(join('design', n, 'install.md')).trim())), '',
   '## Design skills from another source (in brackets): do not copy; the folder holds the install steps',
   ...designs.filter(n => sources.has(n)).map(n => line(n, join('design', n), ` (${sources.get(n)})`)), ''];
 writeFileSync(join(ROOT, 'INDEX.md'), out.join('\n'));
-console.log(`myskills-index: wrote INDEX.md (${folders('skills').length} skills, ${folders('blender').length} Blender skills, ${designs.length + commands.length} design skills)`);
+console.log(`myskills-index: wrote INDEX.md (${folders('skills').length} skills, ${folders('blender').length} Blender skills, ${designs.length + commands('design').length} design skills, ${commands('audio').length} audio skills)`);

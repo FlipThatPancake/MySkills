@@ -31,6 +31,9 @@ Format: name folder.
 - blender-talkback blender/blender-talkback
 - procedural-blender-nodes blender/procedural-blender-nodes
 
+## Audio skills installed from their source: run the command
+- earshot npx skills add Leonxlnx/earshot -a claude-code -a codex -y && pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
+
 ## Design skills: copy the folder
 - 21st-components design/21st-components
 - aceternity design/aceternity
