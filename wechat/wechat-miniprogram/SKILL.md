@@ -16,6 +16,8 @@ description: "Use when writing, reviewing or debugging WeChat Mini Program code:
 ## Rules older examples get wrong
 
 - `wx.getUserProfile` and `wx.getUserInfo` no longer return a real nickname or avatar. Use `<button open-type="chooseAvatar">` and `<input type="nickname">`.
-- `getPhoneNumber` is billed per successful call. Ask the user before adding it.
+- `getPhoneNumber` works only for verified, non-individual accounts (overseas entities: some regions only).
+  It costs 0.03 yuan per successful call after 1,000 free ones. Ask the user before adding it (https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/getPhoneNumber.html, 2026-12-04).
+- Set `"glassEaselWebview": true` wherever `"componentFramework": "glass-easel"` is set; without it, WebView pages may still run the old framework (https://developers.weixin.qq.com/miniprogram/dev/framework/custom-component/glass-easel/migration.html).
 - Location APIs (`wx.getLocation`, `wx.chooseLocation` and similar) must be listed in `app.json` `requiredPrivateInfos`.
 - Every API that collects personal data must be covered by the privacy policy in the admin console, or it fails at runtime.
