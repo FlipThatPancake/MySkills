@@ -40,10 +40,12 @@ Format: name folder.
 - displacement-map-transition design/displacement-map-transition
 - find-icons design/find-icons
 - gsap-skills design/gsap-skills
+- lapa-ninja design/lapa-ninja
 - magicui design/magicui
 - motion design/motion
 - orev-kit design/orev-kit
 - react-bits design/react-bits
+- threeui design/threeui
 - transitions-polish design/transitions-polish
 - ui-sdk-setup design/ui-sdk-setup
 
@@ -54,6 +56,7 @@ Format: name folder.
 - heritage-blueprint npx skills add tanglele110-hash/heritage-blueprint-skill -a claude-code -a codex -y
 - jury npx skills add juliobsz/skills --skill jury -a claude-code -a codex -y
 - motion-prompt npx skills add showheyohtaki/motion-prompt -a claude-code -a codex -y
+- refero npx skills add https://github.com/referodesign/refero_skill --skill refero-design
 - transitions-dev npx skills add Jakubantalik/transitions.dev -a claude-code -a codex -y
 
 ## Design skills from another source (in brackets): do not copy; the folder holds the install steps

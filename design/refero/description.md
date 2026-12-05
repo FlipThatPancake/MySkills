@@ -1,0 +1,1 @@
+Use when proposing or choosing a design direction, layout or flow and real product examples would help. Refero (https://refero.design) is a paid library of real product screens and user flows, with a Styles page of named looks. The skill makes research come before design; the Refero MCP (https://api.refero.design/mcp, Pro plan) supplies the screens.
