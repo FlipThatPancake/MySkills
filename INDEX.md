@@ -42,10 +42,13 @@ Format: name folder.
 - gsap-skills design/gsap-skills
 - magicui design/magicui
 - motion design/motion
+- motion-primitives design/motion-primitives
 - orev-kit design/orev-kit
+- prompt-kit design/prompt-kit
 - react-bits design/react-bits
 - transitions-polish design/transitions-polish
 - ui-sdk-setup design/ui-sdk-setup
+- uiverse design/uiverse
 
 ## Design skills installed from their source: run the command
 - anatomy npx skills add wheresryan22/anatomy -a claude-code -a codex -y
