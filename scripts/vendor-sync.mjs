@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Refreshes the skills built from stored third-party copies (design/vendor/ and blender/vendor/, listed in each folder's third-party.json).
-// Run after update-skills swaps a vendor folder. Every other design or blender skill is edited by hand in its own folder.
+// Refreshes the skills built from stored third-party copies (design/vendor/, blender/vendor/ and threejs/vendor/, listed in each folder's third-party.json).
+// Run after update-skills swaps a vendor folder. Every other design, blender or threejs skill is edited by hand in its own folder.
 //   a vendor folder with its own SKILL.md is copied whole to <top>/<name>;
 //   a vendor folder holding several skills keeps its hand-written <top>/<name>/SKILL.md, and its references/ is rebuilt (one file per member).
 //   node scripts/vendor-sync.mjs
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const done = [];
-const pairs = ['design', 'blender'].filter(t => existsSync(join(ROOT, t, 'vendor')))
+const pairs = ['design', 'blender', 'threejs'].filter(t => existsSync(join(ROOT, t, 'vendor')))
   .flatMap(t => readdirSync(join(ROOT, t, 'vendor')).map(name => [t, name]));
 for (const [top, name] of pairs) {
   const src = join(ROOT, top, 'vendor', name), out = join(ROOT, top, name);
