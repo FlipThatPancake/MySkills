@@ -1,6 +1,6 @@
 ---
 name: blender-talkback
-description: Use when the user asks you to check their Talkback messages in Blender (notes on objects or collections, written as a conversation with you), to answer or act on one, or when you need the user to look at specific objects (or the whole scene) and want to open a conversation on them yourself. Reads, answers and opens conversations through the Talkback MCP or any Blender MCP's run-Python tool.
+description: Use when the user asks you to check their Talkback messages in Blender (notes on objects or collections, written as a conversation with you), to answer or act on one, or when you need the user to look at specific objects (or the whole scene) and want to open a conversation on them yourself. Reads, answers and opens conversations, and can draw a picture of their objects, through the Talkback MCP or any Blender MCP's run-Python tool.
 ---
 
 # Talkback (agent side)
@@ -14,7 +14,7 @@ end your finished work with a "done" message (`done=True`) and the user checks i
 
 ## The user's way in
 
-The user presses **Copy prompt for agent** in Blender and pastes "Check my Talkback messages in
+The user presses **Copy prompt for agent** in Blender (or the agent is already connected and they just ask) and pastes "Check my Talkback messages in
 Blender: read the unread messages, make the changes with your Blender tools, then reply." into this
 chat (older versions said "Check my Blender comments (Chat Comments): ..."; treat that the same).  <!-- keep-old-names -->
 Start with `read_unread`.
@@ -26,17 +26,13 @@ you read or change anything.
 
 ## Tools
 
-With the Talkback MCP server connected (server name `talkback`, MCP script version 0.8.0; tools `list_comments`, `get_comment`,
-`get_context`, `read_unread`, `history`, `add_comment`, `start_conversation`, `open_conversation`, `move_conversation`) call them directly. Otherwise run the
-same functions (the `cc` below) in Blender through your Blender MCP's
-run-Python tool (the MCP server is named `mcp__blender__` where it is installed
-in this project, for example `mcp__blender__execute_blender_code` with `code`):
+Talkback v2.2. The full, current list of calls and arguments is **`API-TABLE.md` in the add-on folder** (generated from the code, so it is never out of date); the add-on's `AGENTS.md` lists its rules. With the Talkback MCP server connected (server name `talkback`) call the tools directly. Otherwise run the same functions (the `cc` below) in Blender through your Blender MCP's run-Python tool (`mcp__blender__execute_blender_code` with `code` where it is installed):
 
 ```python
-import json, sys
+import json, sys, os
 cc = next(m for n, m in list(sys.modules.items()) if n.endswith(".talkback.api"))  # finds Talkback's API
-result = cc.read_unread()
-print(json.dumps(result))
+print(json.dumps(cc.read_unread()))
+print(os.path.join(os.path.dirname(cc.__file__), "API-TABLE.md"))   # the table of every call
 ```
 
 | MCP | Tool | Notes |
@@ -117,88 +113,29 @@ conversation use `open_conversation(n)` (any message number in it). Do not open 
 did not need: one clear question per conversation. The result has `opened` (selected and shown) and
 `typing`. Records also carry `collection` (the collection's name, or `None`).
 
-## The chat area and scene chat (v1.6)
+## What the user's settings mean for you
 
-From v1.6 the user can talk to you in a **chat area** inside Blender (a panel beside the 3D view, opened from the dock's
-speech-bubble button). It shows **Scene chat** (the scene's own conversation), an **All Conversations** list and Settings.
-In the records you read this changes little, but these things are new:
+- **Send mode.** *Queued* (default): messages wait until you check (`read_unread`). *Send each message*: each is pushed to you at once when Local MCP is on. *Send when I press*: the user writes messages and they stay "Not sent yet" until they press the dock's Send button; you cannot see them before that (not in `read_unread`, `list_comments` or `history`). Behave the same in all three: answer every unread message.
+- **"Picked up".** Reading a message turns its ring into "Picked up 14:02" for the user. Read only when you mean to act (see Workflow).
+- **Scene chat** is the scene's own conversation (things about lighting, render setup, many objects). Its records carry `"scope": "scene"` and a stable `scene_id`. **Pass that `scene_id`** to `history`, `add_comment`, `read_unread` and every other tool whenever a record carried one: message numbers repeat across scenes. `start_conversation(text, scene_wide=True, title=...)` asks about the whole scene (leave out `objects`/`collection`).
+- **`context` on records** (messages sent from the chat area): a copy taken at send time: `tags` (objects selected as chips), `refs` (`@name` mentions), `active`, `scene`, `mode`. Use it to know what the user pointed at; the text and `get_context(n)` stay the source for what you change.
+- **Bubbles of conversations outside the view are hidden** unless the user switches on "Show off-screen bubbles". If they cannot find a conversation you opened, call `open_conversation(n)`.
+- **Talkback mode, the dock and Local MCP start off** at every Blender launch. Do not assume the MCP tools exist: use the run-Python route when they are missing.
 
-- **Start a conversation without objects.** `start_conversation(text, scene_wide=True, title=...)` asks about the whole scene
-  and opens Scene chat; leave out `objects` and `collection` when you pass it (mixing them is `bad_input`). `add_comment(text,
-  scene_wide=True)` writes to the scene's conversation too (no `reply_to`). Objects and collections work as before.
-- **`scene_id` on every tool.** `open_conversation`, `start_conversation`, `read_unread`, `history`, `add_comment`,
-  `get_comment`, `get_context`, `list_comments`, `resolve`, `back_to_draft`, `queue` and `mark_sent` all accept `scene_id`
-  (a stable id from a scene conversation's record). Pass it whenever a record carried one: message numbers repeat across
-  scenes. An unknown `scene_id` returns `not_found` and names it. `open_conversation(n, scene_id=...)` opens a conversation of
-  another scene.
-- **`context` on records.** A message sent from the chat area carries `context`: a copy taken at send time, so renames and
-  deletions later do not change it: `{"tags": [{"name", "kind"}], "mode", "active", "scene", "refs": [{"name", "kind"}]}`.
-  `tags` are the objects the user had selected as chips, `refs` are the `@name` mentions typed in the text (kinds `obj`, `coll`,
-  `light`, `cam`, `mat`, `world`), `active` the active object, `scene` the scene name. Older messages and
-  messages from other surfaces have `context: None`. Use `refs` and `tags` to know what the user pointed at, but the text and
-  `get_context(n)` stay the source for what you change.
-- **`@name` in the text** means that object, collection, material or the world, picked from the chat area's `@` menu.
-- **Send mode (the user's choice).** *Queued* (default): messages wait until you check (`read_unread`); *Send each message*:
-  each message is pushed to you at once when Local MCP is on and an agent chat can receive it. Either way, behave the same:
-  answer every unread message. The user sees "Not picked up yet" on a message until you read it.
-- **The disc, the text box and the dock are the user's side.** You do not need to describe them. If the user says the chat
-  area is missing, they open it from the dock or the header button; it has no keyboard shortcut.
+## Seeing the objects: `look_at_conversation`
 
-## What changed for the user in v1.7 (version 1.7.0)
+Optional. A picture of a conversation's objects from several angles on one sheet (`angles`: front, right, back, left, top, iso; default front, right, top, iso; `size` 128 to 640 px a tile), drawn offscreen. Use it when a picture helps and your Blender MCP has no such tool. Rules that decide what you get:
 
-No tool, argument or record changed in 1.7 (MCP script version stays 0.8.0, `api_version` 1). What the user sees, so you can
-describe it and understand what they say:
+- The picture is always **Solid-shaded** (flat grey, no materials or lights; Wireframe if the user's view is Wireframe), never a render. The result's `note` says which.
+- The whole scene is drawn, so an object inside a room is hidden by its walls; nothing marks the conversation's objects.
+- It needs a window showing that scene with a 3D view. If the user's view is Material Preview or Rendered, Talkback draws with another Solid 3D view of that scene when there is one (`borrowed_view: true`). If there is none it **switches the user's own view to Solid and leaves it there** (the note says so, and Blender's status bar tells the user). Angle and zoom are never touched. Mention it to the user when the note says the view was switched.
+- Errors: `no_view` (no window shows that scene, or no 3D view), `draw_failed` (the draw failed after the view was switched; the message says so).
 
-- **Scene chat** is the name everywhere (the tab, the dock's scene button, the viewport window). Its window has no title row:
-  a small scene mark (a sphere and a cone on a ground line, Blender's own picture for a scene) leads the hint "Message the scene…".
-- **The conversation window grows out of its speech bubble**, to the right of it (to the left when there is no room), and keeps
-  the selected objects clear. Messages and the text box are one window with no line between them. In the text box a click puts
-  the caret, a drag selects, a double click selects a word.
-- **Status is a flat dot** everywhere: orange = you asked (Agent asks you), green with a tick = done (check it), hollow = waiting
-  for you, a small grey dot = resolved. In words (on hover in the chat area's list and in the dock): "Your turn", "Waiting for the agent",
-  "Agent says done, check it", "Resolved".
-- **Resolve all** (All Conversations and the dock) resolves every open conversation after one question. It is the user's action:
-  you never resolve, and you cannot undo it for them.
-- **All Conversations has a search field** (title, object names, message text); the **@ menu** lists Objects, Materials and World
-  and scrolls. **Every setting is in the chat area's Settings page** too (the same add-on preferences as the N-panel).
-- **Tooltips everywhere** and Enter/Esc work with the pointer over the chat area as in the viewport. With Talkback mode off the
-  chat area keeps working; "Show in viewport" turns the mode on and frames the objects.
-- **The dock button** is a round icon-only disc (no word, no count); its icon is filled while the chat area is open.
-- **The Send button is a small toggle** (text box in the chat area and in the viewport window): hovering Send slides a second
-  circle out from behind it. Arrow = Queue in Blender, star = Send each message (greyed with the hint "Needs Local MCP" when Local
-  MCP is off). The filled circle is the current mode and sends on a click; clicking the other one only switches the mode. It is
-  the same Send mode as in Settings, so nothing changes for you.
-- **The Colours setting has two options, Mono (default) and Per conversation.** The old "Stage (old)" option is gone; a saved
-  Stage value shows as the default look.
+## When the agent cannot reach Talkback
 
-## What the user sees (v1.3), so you can describe it
+Tell the user to open **Settings > Check setup** in the chat area (or the Talkback tab). There **Connect** adds Talkback to a supported AI app's config for them (it asks to quit the app first, keeps a backup), and **Repair** restores Talkback's own keyboard and click bindings if another add-on removed them. Do not edit Blender's keymaps or the app's config yourself.
 
-- **Start conversation**: the user can choose that selecting an object does not open a message field. A button "Start conversation" (a round plus and an Enter key tag) shows instead; clicking it, or pressing Enter in the 3D view, opens the field. If they say nothing opened when they selected something, that is this setting.
-- **The dock** (a pill in the corner or a header button, their choice) and the panel line show conversations, not messages: "15 ask you · 27 ready · 18 done" means 15 conversations where you asked, 27 waiting for you, 18 done and waiting for them to resolve.
-- **Bubbles of conversations outside the view are hidden** unless the user switches on "Show off-screen bubbles". If they cannot find a conversation you opened, call `open_conversation(n)` (the window shows above its objects) or ask them to switch that setting on.
-- **Talkback mode and the dock start off** at every Blender launch, and the Local MCP server too. Do not assume the MCP tools exist: if they are missing, use the run-Python route. `start_conversation` turns Talkback mode on for them; the Activity log (Check setup) records that and who did it, so use it only when the user needs to look at something.
-
-## Scene conversations (v1.5)
-
-Each Blender scene has one **scene conversation** for things that are about the whole scene (lighting,
-render setup, changes across many objects). The user opens it with Enter in the 3D view with nothing
-selected, or from the dock's scene icon; it shows near the bottom of the view, centred. Its records
-carry `"scope": "scene"`, a stable `scene_id` and the current `scene_name`, and `objects` is empty.
-**Pass that `scene_id` to `history`, `add_comment` and `read_unread`** (`scene=` in run-Python), so your
-reply lands in the right scene even if the user has switched scenes meanwhile. Message numbers can
-repeat across scenes, which is why the `scene_id` matters.
-
-## What else changed in v1.5
-
-- **Unsent text is never sent by accident.** Esc, the X and a click away from a message field all
-  close it without sending; the typed text comes back when the user opens it again. Only Enter or
-  the send arrow sends. Unsent text is never shown to you.
-- **Ports:** the Blender MCP (Ahuja) is on 9877 and Blender Lab on 9876 on the user's Mac. Talkback's
-  *Check connection* expects the Blender MCP on 9877. Talkback's own Local MCP server has its own Port
-  setting (9876 to 9879 are refused there).
-- The close X sits on the conversation window's top-right corner (tooltip "Close · Esc to close").
-
-## Notes dropped in 3D (v1.3)
+## Notes dropped in 3D
 
 Sometimes the user wants something *somewhere* and nothing is there yet ("put a lamp here"). They press
 **Drop note** (an Empty with a speech bubble that they move like G, then click to place) or **Note on surface**
@@ -226,13 +163,10 @@ Talkback deletes the Empty by itself, so a resolved note has no object any more.
 
 ## Rules the API keeps
 
-- You cannot reply to a resolved conversation (`not_allowed`). Only the user reopens it; if you need to raise something new, start a fresh comment with `add(text, objects=[...])`.
-
-- Results are plain JSON. Errors never raise: they come back as
-  `{"ok": False, "error": code, "message": ...}`, so check `"error" in r`.
-  Codes: `not_found`, `bad_stage`, `bad_input`, `no_objects`, `no_scene`, `internal`.
+- You cannot reply to a resolved conversation (`not_allowed`). Only the user reopens it; to raise something new, start a fresh conversation with `add(text, objects=[...])`.
+- Results are plain JSON. Errors never raise: they come back as `{"ok": False, "error": code, "message": ...}`, so check `"error" in r`. Codes include `not_found`, `bad_input`, `not_allowed`, `no_objects`, `no_scene`, `no_view`, `draw_failed`, `internal`; the table lists the rest.
 - Each change is one undo step; the user can press Ctrl+Z.
-- `cc.api_version()` returns `{"api_version": 1, "addon_version": ...}`.
+- `cc.api_version()` returns `{"api_version": ..., "addon_version": ...}`.
 
 ## When the import fails
 
@@ -245,10 +179,4 @@ a bug: ask the user to open the Talkback tab (N panel) and press **Copy report**
 
 ## Optional channel (experimental, Terminal only)
 
-If the agent's terminal was started with `--dangerously-load-development-channels server:talkback`
-and the user turned on Experimental: Terminal channel, their messages are pushed into the
-chat as `<channel source="talkback">`. Treat it like the prompt: call `read_unread`.
-
-## After the 1.3 rename
-
-The add-on id, the MCP script and the server name changed (`chat_comments` / `chat-comments` became `talkback`). An AI app that was set up with the old script path or server name stops finding Talkback: ask the user to press **Copy MCP setup** (Agent section of the Talkback tab) and run the copied line again. The run-Python lookup above works for both, because it matches only the end of the module name `.talkback.api`; for an add-on older than 1.3 use `.chat_comments.api`.  <!-- keep-old-names -->
+If the agent's terminal was started with `--dangerously-load-development-channels server:talkback` and the user turned on Experimental: Terminal channel, their messages are pushed into the chat as `<channel source="talkback">`. Treat it like the prompt: call `read_unread`.
