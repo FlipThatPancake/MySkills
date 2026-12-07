@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface, dropping objects onto a surface. Also use when the user names an add-on, or adds or removes one."
 ---
 
 # Blender add-ons
