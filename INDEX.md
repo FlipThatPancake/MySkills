@@ -34,6 +34,7 @@ Format: name folder.
 - procedural-blender-nodes blender/procedural-blender-nodes
 
 ## Three.js skills: copy the folder
+- glsl-studies threejs/glsl-studies
 - mengto-skills threejs/mengto-skills
 
 ## Three.js skills installed from their source: run the command

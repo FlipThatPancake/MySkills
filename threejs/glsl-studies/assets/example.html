@@ -1,0 +1,39 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>glsl-studies in three.js</title>
+<style>html,body{margin:0;height:100%;background:#111}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { createStudy } from "./study.js";
+
+// ?src=<url or path of a standalone study>  &mode=screen (full-screen) | card (study as a texture on a turning card)
+const q = new URLSearchParams(location.search);
+const src = q.get("src") || "https://raw.githubusercontent.com/gokayfem/glsl-studies/main/liquids/lib/02_expanding_capillary_wave_packet.glsl";
+const mode = q.get("mode") || "screen";
+const source = await (await fetch(src)).text();
+
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+document.body.append(renderer.domElement);
+
+let frame;
+if (mode === "screen") {
+  const study = createStudy(renderer, source);
+  frame = (t) => study.render(t);
+  addEventListener("resize", () => renderer.setSize(innerWidth, innerHeight));
+} else {
+  const target = new THREE.WebGLRenderTarget(1024, 768);
+  const study = createStudy(renderer, source, { target });
+  const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 20);
+  camera.position.z = 4;
+  const card = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.8), new THREE.MeshBasicMaterial({ map: target.texture }));
+  scene.add(card);
+  frame = (t) => { study.render(t); card.rotation.y = Math.sin(t) * 0.5; renderer.render(scene, camera); };
+}
+
+const fixed = q.get("t");
+if (fixed !== null) { frame(+fixed); window.__done = true; }
+else renderer.setAnimationLoop((ms) => frame(ms / 1000));
+</script>
