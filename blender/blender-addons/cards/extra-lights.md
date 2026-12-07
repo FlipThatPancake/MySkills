@@ -15,3 +15,4 @@ One command per preset, named after the source: `light.add_1600a21` (1,600 lm A2
 - Settings on every preset: `lumens`, `colType` (`kelvin` or `rgb`), `temp` (Kelvin), `tint`, `spreadAngle`, `setExposure`.
 - Adds one light at the 3D cursor, named after the preset (for example "1,600 lm A21 Ceiling LED"). Move it afterwards.
 - Check: the new light exists and its power and colour match the request.
+- Bundled (found 2026-11-06): `extra-lights-assets_only.blend` has `Natural`, `LED`, `Incandescent` and `Fluorescent` collections; `Overcast Sun` and `Fireplace` are good starts.

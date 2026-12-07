@@ -15,3 +15,4 @@ Not kept installed (about 2 GB). When a camera move calls for it, suggest it to 
   ask the user to pick.
 - `cinepack.makecameraactive` makes it the scene camera; `cinepack.apply_anim_modification` adjusts the move.
 - Check: the new camera exists and is animated over the intended frames.
+- Bundled (found 2026-11-06, V2): render presets such as 4K Cinescope and social portrait, for framing and output size.

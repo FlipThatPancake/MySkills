@@ -1,3 +1,8 @@
+---
+name: blender-impostor-cards
+description: Use when distant or repeated geometry in a Blender scene, such as trees, foliage or props, could be replaced by image cards on planes, or when such cards look wrong (dark flecks, bright fringes, weak backlight, rectangular haze).
+---
+
 # Blender Impostor Cards
 
 Use an image on a UV-mapped plane to replace dense geometry at a distance. Choose the simplest card that holds up in the shot. Use a color-and-alpha card for a fixed look, add normals when lighting needs to move, and add a foliage mask when backlighting or tint needs to spare the trunk. Use multiple captured views, crossed cards, or keep the mesh where camera motion, parallax, shadows, or close-up silhouettes reveal the substitution.

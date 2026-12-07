@@ -5,8 +5,6 @@ Format: name folder.
 
 ## Skills: copy the folder
 - add-skill skills/add-skill
-- blend-along skills/blend-along
-- blender-addon-development skills/blender-addon-development
 - cozy-interiors skills/cozy-interiors
 - deploy skills/deploy
 - graph-memory-manager skills/graph-memory-manager
@@ -27,7 +25,11 @@ Format: name folder.
 - writing-skills skills/writing-skills
 
 ## Blender skills: copy the folder
+- blend-along blender/blend-along
+- blender-addon-development blender/blender-addon-development
 - blender-addons blender/blender-addons
+- blender-assets blender/blender-assets
+- blender-impostor-cards blender/blender-impostor-cards
 - blender-talkback blender/blender-talkback
 - procedural-blender-nodes blender/procedural-blender-nodes
 

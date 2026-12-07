@@ -14,3 +14,4 @@ verified: 2026-12-04, Blender 5.3.0, add-on 1.0.2
 - Test: a 20 by 20 grid above a cube was projected flat onto the cube's top.
 - Other inputs (Mode, Method, Project, Wrap, Flow, Offset, Smooth) are on `mod.properties.inputs`; list them from
   `mod.node_group.interface.items_tree`.
+- Bundled (found 2026-11-06): `Assets/SurfaceFlow.blend` holds the `SurfaceFlow` node group and its simulation groups.
