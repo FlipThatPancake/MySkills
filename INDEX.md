@@ -36,6 +36,7 @@ Format: name folder.
 ## Three.js skills: copy the folder
 - glsl-studies threejs/glsl-studies
 - mengto-skills threejs/mengto-skills
+- threejs threejs/threejs
 
 ## Three.js skills installed from their source: run the command
 
