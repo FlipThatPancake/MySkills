@@ -7,4 +7,4 @@ description: "Use when a page needs an animated micro-interaction (button, loade
 
 https://uiverse.io/elements is a community library of about 4,500 small UI elements, mostly pure CSS with hover and loading animations. Elements are MIT licensed.
 
-Open an element page (`https://uiverse.io/<user>/<slug>`) to read its HTML and CSS. Take the motion idea (what moves, how long, which easing) and rebuild it in the project's own design. The site has no API, skill or MCP.
+Open an element page (`https://uiverse.io/<user>/<slug>`) in a browser or with a page-reading tool to read its HTML and CSS; plain `curl` gets a 403. Take the motion idea (what moves, how long, which easing) and rebuild it in the project's own design. The site has no API, skill or MCP.
