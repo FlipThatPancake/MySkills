@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface, dropping objects onto a surface. Also use when the user names an add-on, or adds or removes one."
 ---
 
 # Blender add-ons
@@ -15,7 +15,6 @@ open that card before writing your own script for it: these add-ons bring measur
 |---|---|---|
 | dolly, crane or 2D camera rig for animated camera moves | Add Camera Rigs | [add-camera-rigs](cards/add-camera-rigs.md) |
 | animation layers on top of existing animation, non-destructive tweaks | Animation Layers | [animation-layers](cards/animation-layers.md) |
-| ready-made animated camera moves (running, handheld, chaotic, orbit) | Cinepack | [cinepack](cards/cinepack.md) |
 | fog, mist, god rays, smoke or cloud volumes | Easy Fog 2 | [easy-fog](cards/easy-fog.md) |
 | a light that matches a real bulb, lamp, candle, sun or moon | Extra Lights | [extra-lights](cards/extra-lights.md) |
 | liquid simulation, water pouring, splashes, viscous liquids | FLIP Fluids | [flip-fluids](cards/flip-fluids.md) |
@@ -34,6 +33,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | turn a mirror modifier into real mirrored geometry | MESHmachine | [meshmachine](cards/meshmachine.md) |
 | ocean, sea surface, underwater look, waterline | Physical Open Waters (POW) | [physical-open-waters](cards/physical-open-waters.md) |
 | planar remesh of flat parts | Quick Physics | [quick-physics](cards/quick-physics.md) |
+| fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes | RBDLab | [rbdlab](cards/rbdlab.md) |
 | quick instanced straight or circular arrays | Secret Paint | [secret-paint](cards/secret-paint.md) |
 | wrap or project a mesh (a decal, label, strip or patch) onto another object's surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
 
@@ -44,10 +44,17 @@ open that card before writing your own script for it: these add-ons bring measur
 | camera path from an existing camera move | AutoCam | [autocam](cards/autocam.md) |
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
-| drop objects onto a surface with rigid-body or cloth physics, earthquake shake, bake to keyframes | Physics Dropper | [physics-dropper](cards/physics-dropper.md) |
+| bake material maps (PBR sets) from a material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
+| layered terrain with erosion, water, scatter and terrain materials (284 commands) | True Terrain | [true-terrain](cards/true-terrain.md) |
 | depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
+
+**On demand** (not installed; suggest it to the user, who installs it for the task):
+
+| Job | Add-on | Card |
+|---|---|---|
+| ready-made animated camera moves (running, handheld, chaotic, orbit) | Cinepack | [cinepack](cards/cinepack.md) |
 <!-- INDEX:END -->
 
 For ready-made models, materials and HDRIs from BlenderKit, Poliigon, Poly Haven or ABO, use the asset sources of the
@@ -72,11 +79,15 @@ which cards are ready, which add-on versions changed since the card was verified
   name, mode, what to select) or do the job natively. Say which you did.
 - Ask before anything a card marks as scene-wide (world lighting), long (bakes, simulations) or outward (downloads).
 
+## Dropping objects onto a surface
+
+Use Blender's rigid body: `bpy.ops.rigidbody.object_add()` on the ground with `rigid_body.type = 'PASSIVE'` and on each dropped object with `'ACTIVE'`, step with `scene.frame_set`, then select the dropped objects and run `bpy.ops.rigidbody.bake_to_keyframes(frame_start=1, frame_end=N)`. The bake needs a 3D-view context: wrap it in `bpy.context.temp_override(window=..., area=<VIEW_3D>, region=<WINDOW>, selected_objects=[...])`. Cloth uses the built-in cloth modifier the same way. Check: the objects rest on the ground (a cube's z equals half its height) and carry keyframes.
+
 ## Adding or removing an add-on
 
 - Removed add-on: delete its card, then run `python3 scripts/build_index.py`.
 - New add-on: list its commands (`dir(bpy.ops.<prefix>)` and each `get_rna_type()`), try the useful ones in a scratch scene,
   and write a card in the shape of the existing ones. Header fields: `addon` (module name as in
-  `bpy.context.preferences.addons`), `name`, `status` (`use`, `partial` or `avoid`), `jobs`, `beats`, `verified`
+  `bpy.context.preferences.addons`), `name`, `status` (`use`, `partial`, `avoid` or `on-demand`), `jobs`, `beats`, `verified`
   (date, Blender version, add-on version). Then run `build_index.py`.
 - An add-on that is not useful to an agent gets a line in `no-card.txt` instead of a card.

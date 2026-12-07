@@ -1,10 +1,10 @@
 ---
-addon: extra_lights
+addon: bl_ext.superhivemarket_com.extra_lights
 name: Extra Lights
 status: use
 jobs: a light that matches a real bulb, lamp, candle, sun or moon
 beats: 61 presets measured from real light sources (IES profiles, real lumens and colour temperature)
-verified: 2026-12-04, Blender 5.3.0, add-on 1.2
+verified: 2026-12-07, Blender 5.3.0, add-on 1.3.0
 ---
 # Extra Lights
 

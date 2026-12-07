@@ -23,7 +23,7 @@ def header(path):
 
 
 def main():
-    rows = {"use": [], "partial": [], "avoid": []}
+    rows = {"use": [], "partial": [], "avoid": [], "on-demand": []}
     for card in sorted((SKILL / "cards").glob("*.md")):
         h = header(card)
         for key in ("addon", "name", "status", "jobs", "beats", "verified"):
@@ -34,7 +34,9 @@ def main():
     table = ["**Use or partly use** (open the card before scripting the job yourself):", "",
              "| Job | Add-on | Card |", "|---|---|---|", *rows["use"], *rows["partial"], "",
              "**Do not drive** (tell the user and use the alternative in the card):", "",
-             "| Job | Add-on | Card |", "|---|---|---|", *rows["avoid"]]
+             "| Job | Add-on | Card |", "|---|---|---|", *rows["avoid"], "",
+             "**On demand** (not installed; suggest it to the user, who installs it for the task):", "",
+             "| Job | Add-on | Card |", "|---|---|---|", *rows["on-demand"]]
     text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
     head, _, rest = text.partition(START)
     _, _, tail = rest.partition(END)
