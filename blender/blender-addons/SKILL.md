@@ -46,8 +46,10 @@ open that card before writing your own script for it: these add-ons bring measur
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
 | drop objects onto a surface with rigid-body or cloth physics, earthquake shake, bake to keyframes | Physics Dropper | [physics-dropper](cards/physics-dropper.md) |
+| bake material maps (PBR sets) from a material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
+| layered terrain with erosion, water, scatter and terrain materials (284 commands) | True Terrain | [true-terrain](cards/true-terrain.md) |
 | depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
 <!-- INDEX:END -->
 
