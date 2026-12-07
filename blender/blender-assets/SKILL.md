@@ -11,6 +11,8 @@ Before acquiring one: check license, attribution and cost. Shortlist as name, us
 | Need | Open |
 | --- | --- |
 | CC0 models, scanned surfaces, HDRIs | [Poly Haven](references/poly-haven.md) |
+| CC0 scanned surfaces, HDRIs, decals, terrains | [ambientCG](references/ambientcg.md) |
+| CC0 scanned surfaces, leaves, cutouts, surface imperfections | [CGBookcase](references/cgbookcase.md) |
 | Specific, stylized or sci-fi models, materials, scenes | [BlenderKit](references/blenderkit.md) |
 | Retail furniture, fixtures, household props | [ABO Connect](references/abo-connect.md) |
 | Photoreal archviz surfaces, props, HDRIs | [Poliigon](references/poliigon.md) |
