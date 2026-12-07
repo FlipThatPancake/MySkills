@@ -35,6 +35,7 @@ Format: name folder.
 
 ## Three.js skills: copy the folder
 - mengto-skills threejs/mengto-skills
+- threejs threejs/threejs
 
 ## Three.js skills installed from their source: run the command
 
