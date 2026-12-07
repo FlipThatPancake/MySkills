@@ -42,11 +42,13 @@ Format: name folder.
 - find-icons design/find-icons
 - fonts design/fonts
 - gsap-skills design/gsap-skills
+- lapa-ninja design/lapa-ninja
 - magicui design/magicui
 - motion design/motion
 - orev-kit design/orev-kit
 - react-bits design/react-bits
 - space-type design/space-type
+- threeui design/threeui
 - transitions-polish design/transitions-polish
 - ui-sdk-setup design/ui-sdk-setup
 
