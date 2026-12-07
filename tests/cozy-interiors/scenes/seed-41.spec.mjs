@@ -3,7 +3,7 @@
 //  dining: corner-left, hero long table under a pendant, window first + arch second, accents floor lamp, basket, book stack, wall shelf, vase of branches, cushion pad on a bench, 1 plant, signs height chart + scuffed floor
 //  bedroom: one wall, hero bed under a window with a bedside table each side, window first, accents bench at the foot, cat, floor lamp, chest of drawers, 3 plants, signs unmade bed + folded throw
 import fs from 'node:fs';
-import { Home } from '../../../skills/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 41, floor: 'plain' });
 
 { // ---------- kitchen

@@ -1,6 +1,6 @@
 // A sofa with a throw and an armchair with a jacket-sized cloth, to see the cloth drop. node drape.spec.mjs; snap.mjs drape.json out.png sheet 1400 800
 import fs from 'node:fs';
-import { Home } from '../../../skills/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 5, floor: 'boards' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, 5200, 3000] });
 a.wall('back', [0, 0], 0, 5200, []);
 a.put('sofa', 'sofa', [1500, 1000], 0, { group: 'seat', params: { seatN: 3 } });
