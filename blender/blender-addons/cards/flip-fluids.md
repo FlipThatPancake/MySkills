@@ -24,6 +24,7 @@ Docs: the wiki repo `https://github.com/rlguy/Blender-FLIP-Fluids.wiki.git` hold
 
 ## Bake
 - Ask first. Bakes take minutes to hours, write cache files, and a bake from the interface freezes Blender. Test at low resolution (about 40 to 65) over a short frame range, then raise it: a paused bake resumes at a higher resolution and upscales.
+- Tested: resolution 30, frames 1 to 10, `bake_fluid_simulation('INVOKE_DEFAULT')` returns `RUNNING_MODAL` at once and the bake runs in the background; poll `domain.cache.cache_status.bakefiles_exist` and the `bakefiles/` folder. 10 frames finished within about 10 seconds and the `fluid_surface` mesh loaded at frame 10.
 - Headless: a script holding `bpy.ops.flip_fluid_operators.bake_fluid_simulation_cmd()`, run as `blender --background file.blend --python script.py`. It resumes a paused bake.
 - `reset_bake()` deletes the cache for good: ask first.
 - Render with `blender -b file.blend -a`. Rendering surface or whitewater attributes, colour mixing or variable viscosity from the interface can crash Blender.

@@ -45,7 +45,6 @@ open that card before writing your own script for it: these add-ons bring measur
 | camera path from an existing camera move | AutoCam | [autocam](cards/autocam.md) |
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
-| drop objects onto a surface with rigid-body or cloth physics, earthquake shake, bake to keyframes | Physics Dropper | [physics-dropper](cards/physics-dropper.md) |
 | bake material maps (PBR sets) from a material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
 | procedural materials and decals | Sanctus Library | [sanctus-library](cards/sanctus-library.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
@@ -74,6 +73,10 @@ which cards are ready, which add-on versions changed since the card was verified
 - When a card says a tool is mouse-only, or its status is "do not drive", tell the user and either hand them the step (menu
   name, mode, what to select) or do the job natively. Say which you did.
 - Ask before anything a card marks as scene-wide (world lighting), long (bakes, simulations) or outward (downloads).
+
+## Dropping objects onto a surface
+
+Use Blender's rigid body: `bpy.ops.rigidbody.object_add()` on the ground with `rigid_body.type = 'PASSIVE'` and on each dropped object with `'ACTIVE'`, step with `scene.frame_set`, then select the dropped objects and run `bpy.ops.rigidbody.bake_to_keyframes(frame_start=1, frame_end=N)`. The bake needs a 3D-view context: wrap it in `bpy.context.temp_override(window=..., area=<VIEW_3D>, region=<WINDOW>, selected_objects=[...])`. Cloth uses the built-in cloth modifier the same way. Check: the objects rest on the ground (a cube's z equals half its height) and carry keyframes.
 
 ## Adding or removing an add-on
 
