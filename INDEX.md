@@ -37,14 +37,17 @@ Format: name folder.
 ## Design skills: copy the folder
 - 21st-components design/21st-components
 - aceternity design/aceternity
+- canvas-ui design/canvas-ui
 - displacement-map-transition design/displacement-map-transition
 - find-icons design/find-icons
+- fonts design/fonts
 - gsap-skills design/gsap-skills
 - lapa-ninja design/lapa-ninja
 - magicui design/magicui
 - motion design/motion
 - orev-kit design/orev-kit
 - react-bits design/react-bits
+- space-type design/space-type
 - threeui design/threeui
 - transitions-polish design/transitions-polish
 - ui-sdk-setup design/ui-sdk-setup
