@@ -15,7 +15,6 @@ open that card before writing your own script for it: these add-ons bring measur
 |---|---|---|
 | dolly, crane or 2D camera rig for animated camera moves | Add Camera Rigs | [add-camera-rigs](cards/add-camera-rigs.md) |
 | animation layers on top of existing animation, non-destructive tweaks | Animation Layers | [animation-layers](cards/animation-layers.md) |
-| ready-made animated camera moves (running, handheld, chaotic, orbit) | Cinepack | [cinepack](cards/cinepack.md) |
 | fog, mist, god rays, smoke or cloud volumes | Easy Fog 2 | [easy-fog](cards/easy-fog.md) |
 | a light that matches a real bulb, lamp, candle, sun or moon | Extra Lights | [extra-lights](cards/extra-lights.md) |
 | liquid simulation, water pouring, splashes, viscous liquids | FLIP Fluids | [flip-fluids](cards/flip-fluids.md) |
@@ -50,6 +49,12 @@ open that card before writing your own script for it: these add-ons bring measur
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
 | layered terrain with erosion, water, scatter and terrain materials (284 commands) | True Terrain | [true-terrain](cards/true-terrain.md) |
 | depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
+
+**On demand** (not installed; suggest it to the user, who installs it for the task):
+
+| Job | Add-on | Card |
+|---|---|---|
+| ready-made animated camera moves (running, handheld, chaotic, orbit) | Cinepack | [cinepack](cards/cinepack.md) |
 <!-- INDEX:END -->
 
 For ready-made models, materials and HDRIs from BlenderKit, Poliigon, Poly Haven or ABO, use the asset sources of the
@@ -83,6 +88,6 @@ Use Blender's rigid body: `bpy.ops.rigidbody.object_add()` on the ground with `r
 - Removed add-on: delete its card, then run `python3 scripts/build_index.py`.
 - New add-on: list its commands (`dir(bpy.ops.<prefix>)` and each `get_rna_type()`), try the useful ones in a scratch scene,
   and write a card in the shape of the existing ones. Header fields: `addon` (module name as in
-  `bpy.context.preferences.addons`), `name`, `status` (`use`, `partial` or `avoid`), `jobs`, `beats`, `verified`
+  `bpy.context.preferences.addons`), `name`, `status` (`use`, `partial`, `avoid` or `on-demand`), `jobs`, `beats`, `verified`
   (date, Blender version, add-on version). Then run `build_index.py`.
 - An add-on that is not useful to an agent gets a line in `no-card.txt` instead of a card.
