@@ -2,13 +2,17 @@
 
 <!-- written by scripts/skill-index.mjs -->
 - `add-skill`: Use when the user asks to add or update a skill by name, such as one from MySkills, or to import or install a skill in a project. `.agents/skills/add-skill/SKILL.md`
-- `cozy-interiors`: Use when the user asks for a cozy interactive 3D interior as a web page (a kitchen, a living room, a mixed space, any room), or for changes to one built with this skill. `.agents/skills/cozy-interiors/SKILL.md`
 - `deploy`: Use only when the user asks to deploy or publish the page to its hosting branches. Commits the page as a file on each branch, which deploys on push. Never run it as part of another skill or on your own. `.agents/skills/deploy/SKILL.md`
 - `graph-memory-manager`: Maintains project memory as selectively readable nodes with nested parent folders and cross-references. Use for saving, organizing, restructuring, or upgrading existing graphs after skill updates. Routine reading follows AGENTS.md. `.agents/skills/graph-memory-manager/SKILL.md`
 - `grill-me`: Interviews the user about plans, issues, and open decisions when they say "grill me". A shared plan alone does not start an interview. `.agents/skills/grill-me/SKILL.md`
 - `icon-box-spacing`: Use when building any box, card, toast, alert, button, chip, list item or badge that holds an icon beside text, or any content placed in a box's corner or near its edge. `.agents/skills/icon-box-spacing/SKILL.md`
+- `install-audio-skills`: Use when the user asks to install the audio skills in a repo, or to update a repo's audio skills from MySkills. `.agents/skills/install-audio-skills/SKILL.md`
+- `install-blender-skills`: Use when the user asks to install the Blender skills in a repo, or to update a repo's Blender skills from MySkills. `.agents/skills/install-blender-skills/SKILL.md`
 - `install-core-skills`: Use when the user asks to install the core skills in a repo, or to update a repo's skills from MySkills. `.agents/skills/install-core-skills/SKILL.md`
-- `install-design-core-skills`: Use when the user asks to install the design core skills in a repo, or to update a repo's design skills from MySkills. `.agents/skills/install-design-core-skills/SKILL.md`
+- `install-design-core-skills`: Use when the user asks to install the design core skills in a repo, or to update a repo's design core skills from MySkills. `.agents/skills/install-design-core-skills/SKILL.md`
+- `install-design-skills`: Use when the user asks to install the design skills in a repo, or to update a repo's design skills from MySkills. `.agents/skills/install-design-skills/SKILL.md`
+- `install-threejs-skills`: Use when the user asks to install the three.js skills in a repo, or to update a repo's three.js skills from MySkills. `.agents/skills/install-threejs-skills/SKILL.md`
+- `install-wechat-skills`: Use when the user asks to install the WeChat skills in a repo, or to update a repo's WeChat skills from MySkills. `.agents/skills/install-wechat-skills/SKILL.md`
 - `propose-changes`: Use when about to create, edit, move or delete project Markdown (.md) files. Shows the changes as diff blocks, waits for the user's approval, then writes only what was approved. Does not commit or push. `.agents/skills/propose-changes/SKILL.md`
 - `ship`: Use at the start of a session, and when the user says "ship it", "push now", "save my work", "sync", "pull", "update from GitHub", "ship to main" or "PR to main". Keeps this copy and GitHub in step: brings in new work, runs the project's checks, commits and pushes, and gets cloud work onto main through a pull request. `.agents/skills/ship/SKILL.md`
 - `talkback`: Use when any HTML page or web app the user will look at, such as a website, prototype or tool, should let them leave Figma-style pinned comments (Talkback) and export them as JSON to paste into the chat. `.agents/skills/talkback/SKILL.md`

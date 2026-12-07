@@ -1,6 +1,6 @@
 // The Bedroom batch on one sheet: node bedroom-batch.spec.mjs; snap.mjs bedroom-batch.json out.png sheet 1500 800  (TX, DD env: view target x and distance)
 import fs from 'node:fs';
-import { Home } from '../../../skills/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
 const PART = process.env.PART || 'beds';
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, PART === 'beds' ? 10400 : 13400, PART === 'beds' ? 3200 : 5600] });
 a.wall('back', [0, 0], 0, PART === 'beds' ? 10400 : 13400, []);

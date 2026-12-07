@@ -1,7 +1,7 @@
 // round-1 tester spec. Seed 845071 came from `node roll.mjs` with no seed (floor boards); kinds kitchen dining living.
 // round-1 tester home (kitchen, dining, living). node round-1a.spec.mjs writes round-1a.json
 import fs from 'node:fs';
-import { Home, facing } from '../../../skills/cozy-interiors/scene/compose.mjs';
+import { Home, facing } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 845071, floor: 'boards' });
 
 // ================= KITCHEN: L, corner-left backing, hood over the hob, window (fixed) on the left wall, arch on the back wall

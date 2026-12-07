@@ -1,6 +1,6 @@
 // The Living fixes on one sheet: node living-fixes.spec.mjs; snap.mjs living-fixes.json out.png sheet 1500 800
 import fs from 'node:fs';
-import { Home } from '../../../skills/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, 15600, 3600] });
 a.wall('back', [0, 0], 0, 15600, []);
 let x = 700; const put = (id, asset, params, w) => { a.put(id, asset, [x, 2700], 0, { group: 'row', params }); x += w; };

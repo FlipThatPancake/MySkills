@@ -5,9 +5,12 @@ description: "Use when the user asks to install the core skills in a repo, or to
 
 # Install and update skills in a repo
 
-Core set: add-skill, grill-me, icon-box-spacing, propose-changes, ship, talkback, try-variants, wait-what, writing-skills.
+Core set: the skills `INDEX.md` lists under `skills/core-skills/`.
 
-Source: `skills/<name>/` in this repo at its current commit. Target: the repo the user names; if this session can't reach it, ask the user to add it.
+Source: each skill's folder or command as `INDEX.md` lists it, at this repo's current commit. A skill listed with a command has no copy here: install it with that command, and update it the same way after listing local edits for the user.
+The category folders exist only in MySkills: in the target, each skill goes in its usual flat place, such as `skills/<name>/`.
+
+Target: the repo the user names; if this session can't reach it, ask the user to add it.
 
 ## Install and update
 - Add each core skill the target lacks, with add-skill.
