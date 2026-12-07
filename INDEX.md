@@ -36,9 +36,17 @@ Format: name folder.
 ## Three.js skills: copy the folder
 - glsl-studies threejs/glsl-studies
 - mengto-skills threejs/mengto-skills
+- mesh3d threejs/mesh3d
 - threejs threejs/threejs
+- threejs-assets threejs/threejs-assets
+- threejsai threejs/threejsai
 
 ## Three.js skills installed from their source: run the command
+- exploded-view npx skills add Moh4696/open-3d-skills --skill exploded-view -a claude-code -a codex -y
+- frame-capture npx skills add Moh4696/open-3d-skills --skill frame-capture -a claude-code -a codex -y
+- liquid-glass npx skills add bilalgursen/liquid-glass -a claude-code -a codex -y
+- site-check npx skills add Moh4696/open-3d-skills --skill site-check -a claude-code -a codex -y
+- threejs-scene npx skills add Moh4696/open-3d-skills --skill threejs-scene -a claude-code -a codex -y
 
 ## Audio skills installed from their source: run the command
 - earshot npx skills add Leonxlnx/earshot -a claude-code -a codex -y && pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
