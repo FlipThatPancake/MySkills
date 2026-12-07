@@ -46,6 +46,7 @@ Format: name folder.
 - magicui design/magicui
 - motion design/motion
 - motion-primitives design/motion-primitives
+- octahedral-impostors design/octahedral-impostors
 - orev-kit design/orev-kit
 - prompt-kit design/prompt-kit
 - react-bits design/react-bits
