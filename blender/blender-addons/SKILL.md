@@ -34,6 +34,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | ocean, sea surface, underwater look, waterline | Physical Open Waters (POW) | [physical-open-waters](cards/physical-open-waters.md) |
 | planar remesh of flat parts | Quick Physics | [quick-physics](cards/quick-physics.md) |
 | fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes | RBDLab | [rbdlab](cards/rbdlab.md) |
+| bake material maps (PBR sets) from a Principled BSDF or Sanctus material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
 | quick instanced straight or circular arrays | Secret Paint | [secret-paint](cards/secret-paint.md) |
 | wrap or project a mesh (a decal, label, strip or patch) onto another object's surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
 
@@ -44,7 +45,6 @@ open that card before writing your own script for it: these add-ons bring measur
 | camera path from an existing camera move | AutoCam | [autocam](cards/autocam.md) |
 | animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
 | film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
-| bake material maps (PBR sets) from a material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
 | same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
 | layered terrain with erosion, water, scatter and terrain materials (284 commands) | True Terrain | [true-terrain](cards/true-terrain.md) |
 | depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
