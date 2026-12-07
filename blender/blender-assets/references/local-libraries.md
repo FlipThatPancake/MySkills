@@ -4,7 +4,7 @@ Look up current paths by library name in
 `bpy.context.preferences.filepaths.asset_libraries`. Blender's Asset Browser
 can show marked assets and thumbnails. `blender_assets.cats.txt` lists catalog
 paths. For unmarked scene templates, inspect specific blend files through MCP
-using the [asset source index](asset-sources.md) method.
+as the main guide describes.
 
 | Library | Verified example and use |
 | --- | --- |
@@ -13,7 +13,7 @@ using the [asset source index](asset-sources.md) method.
 | The Ultimate Gobo Pack | `The Ultimate Gobo Pack.blend` has `Window + Slow Tree` for shifting window shadows and `Caustics` for patterned light. Browse the pack's previews for the intended look. |
 | Realistic_Touch | `Realistic_Touch.blend` contains the `realistic_touch` material and wiping-residue node groups. Use for close-up surface wear and smudges. |
 | Props | The configured path was missing during the 2026-11-06 inspection. Recheck the root before offering it. |
-| Poly Haven, BlenderKit | See [Poly Haven](assets-poly-haven.md) and [BlenderKit](assets-blenderkit.md) for the downloaded libraries and live searches. |
+| Poly Haven, BlenderKit | Downloaded libraries of those providers; their own guides cover live search. |
 
 For a template or pack, verify the intended render engine and dependencies,
 and check its terms if the deliverable includes editable source assets.

@@ -14,3 +14,4 @@ verified: 2026-12-04, Blender 5.3.0, add-on 2.5.0
 - Choosing a different preset from a script is not mapped yet: ask the user to pick it in the panel, or use the default.
 - Never run `download_install_pack` or `batch_download_packs` without the user's ok.
 - Check: the fog object exists in "Easy Fog 2" and render engine and volume settings suit the shot.
+- Bundled (found 2026-11-06): `Assets/Blend/Procedural Volumes.blend` holds `Wisp`, `Smoke Wall2` and `Tornado`; a separate `VDB Volumes.blend` holds VDB volumes.

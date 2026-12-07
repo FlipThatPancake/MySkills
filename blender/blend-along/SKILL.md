@@ -15,14 +15,6 @@ Before an expensive or repeated change, test one representative part to the leve
 For a substantial revision, establish what may change, what to preserve, and how to judge the result.
 Keep the last accepted version recoverable during long or risky edits.
 
-## Tripo generation
-
-Paid 3D generation via MCP `generate_3d`, `provider="tripo"`; add-on holds the key.
-Propose, with expected cost, for: organic shapes (characters, creatures, plants, sculpted props); photo or multi-view reference to 3D; quick textured or rig-ready drafts.
-Script in Blender instead for exact sizes, hard-surface or architectural parts, clean editable topology, parametric repeats.
-Never call `generate_3d` with `tripo` or `auto` without the user's explicit ok; each retry needs a new ok.
-Prepare inputs and check results with [Generated props](references/generated-props.md).
-
 ## Choose a guide when its decision arises
 
 | When | Open |
@@ -31,16 +23,13 @@ Prepare inputs and check results with [Generated props](references/generated-pro
 | A repeated or moving part needs to fit its surroundings | [Fit parts in an assembly](references/assembly-fit.md). |
 | Revising an existing lighting setup or comparing lighting variants | [Revise lighting](references/lighting-revisions.md). |
 | Planning a multi-stage deliverable or choosing how to perform a production technique | [EL4CTEO recipe catalog](references/el4cteo.md). Look for a matching playbook during planning, or open the specialist guide when choosing the technique. |
-| A library model, material, light, or preset could fit | [Asset sources](references/asset-sources.md). Offer a search when useful. Search directly when asked. |
-| An installed add-on could do the job | Use the `blender-addons` skill (one card per add-on, with tested commands). |
-| Considering image-to-3D, or checking a generated prop | [Generated props](references/generated-props.md). |
 | Writing or debugging Blender Python | [Blender Python](references/blender-python.md). |
 | Discovering an API, checking exact usage, reading the manual, diagnosing file dependencies, or showing the user a location in Blender's interface | [Blender Lab](references/blender-lab.md). |
+| Connecting through the Higgsfield Bridge | [Higgsfield](references/higgsfield.md). |
 | Matching a silhouette to a reference, fitting a camera from known points, or measuring gaps between attached parts across poses | [Blender Agent Studio](references/agent-studio.md). |
 | Shots share staging or timing, or an assembly needs animation | [Shot sequences](references/shot-sequences.md). |
 | Rendered shots need passes, masks, or downstream effects | [Compositing handoff](references/compositing-handoff.md). |
-| The requested result must work in a browser or another real-time viewer | [Real-time handoff](references/realtime-handoff.md). Use blender-to-web for a Blender-backed web deliverable when available. |
-| Distant geometry may work as image planes | [Impostor cards](references/impostor-cards.md). |
+| The requested result must work in a browser or another real-time viewer | [Real-time handoff](references/realtime-handoff.md). |
 
 Verify the requested result. Use a measurement for an exact edit, the intended view for appearance, and a short clip or relevant frames for motion. Reuse evidence that answers the question. Say what remains unverified.
 For Astra Test setup, consult BLENDER_AGENT_INSTRUCTIONS.md when present.

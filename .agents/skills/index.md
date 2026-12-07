@@ -2,8 +2,6 @@
 
 <!-- written by scripts/skill-index.mjs -->
 - `add-skill`: Use when the user asks to add or update a skill by name, such as one from MySkills, or to import or install a skill in a project. `.agents/skills/add-skill/SKILL.md`
-- `blend-along`: Use when the user asks to work in Blender to plan, build, revise, inspect, or troubleshoot a scene, object, or script. `.agents/skills/blend-along/SKILL.md`
-- `blender-addon-development`: Use when writing, packaging, debugging, or testing a Blender add-on or extension (operators, panels, properties, draw handlers, blender_manifest.toml), including add-ons whose data or tools agents read through an MCP. For using add-ons that are already installed, use blend-along instead. `.agents/skills/blender-addon-development/SKILL.md`
 - `cozy-interiors`: Use when the user asks for a cozy interactive 3D interior as a web page (a kitchen, a living room, a mixed space, any room), or for changes to one built with this skill. `.agents/skills/cozy-interiors/SKILL.md`
 - `deploy`: Use only when the user asks to deploy or publish the page to its hosting branches. Commits the page as a file on each branch, which deploys on push. Never run it as part of another skill or on your own. `.agents/skills/deploy/SKILL.md`
 - `graph-memory-manager`: Maintains project memory as selectively readable nodes with nested parent folders and cross-references. Use for saving, organizing, restructuring, or upgrading existing graphs after skill updates. Routine reading follows AGENTS.md. `.agents/skills/graph-memory-manager/SKILL.md`

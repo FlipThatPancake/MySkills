@@ -3,7 +3,7 @@
 Use for an explicitly requested real-time version. Preserve the Blender
 master and stage the transfer separately.
 
-For a browser deliverable, use `blender-to-web` and put the same
+For a browser deliverable, put the same
 representative piece used for look review into the actual page before
 expanding the scene. Compare matching views and exercise the intended
 visitor input. A still or video can serve as a preview or fallback.
