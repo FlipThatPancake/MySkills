@@ -5,9 +5,9 @@ description: Use when the user asks to work in Blender to plan, build, revise, i
 
 # Blend Along
 
-Honor the user's choice of integration. Use [Ahuja](references/ahuja.md) for editing and viewing the open scene. If you cannot reach it, tell the user and pause the build.
+Use [Ahuja](references/ahuja.md) for editing and viewing the open scene. If you cannot reach it, tell the user and pause the build.
 For revisions, continue from the open scene, including the user's edits. Keep a rebuildable script when requested.
-The open scene is the source of truth. Use [a separate Blender instance](references/blender-cli.md) when a job needs one, for example to retrieve or model an asset independently, run an isolated test, or render in parallel. Assemble and check separately built assets in the open scene. Treat a test or render as evidence about the input it used.
+Use [a separate Blender instance](references/blender-cli.md) when a job needs one, for example to retrieve or model an asset independently, run an isolated test, or render in parallel. Assemble and check separately built assets in the open scene. Treat a test or render as evidence about the input it used.
 
 When references serve different purposes, identify which governs layout, shape, or look and resolve conflicts that affect the build.
 When a build decision needs the user’s judgment, recommend a method and the smallest preview that will settle the choice.
