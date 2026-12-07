@@ -33,6 +33,11 @@ Format: name folder.
 - blender-talkback blender/blender-talkback
 - procedural-blender-nodes blender/procedural-blender-nodes
 
+## Three.js skills: copy the folder
+- mengto-skills threejs/mengto-skills
+
+## Three.js skills installed from their source: run the command
+
 ## Audio skills installed from their source: run the command
 - earshot npx skills add Leonxlnx/earshot -a claude-code -a codex -y && pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
 
