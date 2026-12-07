@@ -34,6 +34,7 @@ open that card before writing your own script for it: these add-ons bring measur
 | turn a mirror modifier into real mirrored geometry | MESHmachine | [meshmachine](cards/meshmachine.md) |
 | ocean, sea surface, underwater look, waterline | Physical Open Waters (POW) | [physical-open-waters](cards/physical-open-waters.md) |
 | planar remesh of flat parts | Quick Physics | [quick-physics](cards/quick-physics.md) |
+| fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes | RBDLab | [rbdlab](cards/rbdlab.md) |
 | quick instanced straight or circular arrays | Secret Paint | [secret-paint](cards/secret-paint.md) |
 | wrap or project a mesh (a decal, label, strip or patch) onto another object's surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
 
