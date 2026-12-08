@@ -19,8 +19,6 @@ A **flow** is a path through the skills. Most UI work travels one **main flow**,
    - **`/animate`** for one animation on the web: whether to animate at all, then tool, properties, curve, duration, interruption, exit.
    - **`/choreograph`** when several elements move together: staggers, hero entrances, view swaps, an item leaving while siblings close the gap.
    - **`/gestures`** when the user's finger drives it: drag, swipe, sheets, snap points, swipe-to-dismiss.
-   - **`/animate-expo`** for any of the above in React Native or Expo.
-   - **`/ask-sonner`** when the work is toasts with Sonner.
 
 3. **Try to break it.** Before calling it done:
    - **`/break-ui`** feeds it worst-case data (long names, empty lists, huge counts, emoji, non-Latin text) behind a toggle and reports what broke.
@@ -28,8 +26,6 @@ A **flow** is a path through the skills. Most UI work travels one **main flow**,
    - **`/mobile-native`** if it runs on a phone as a web app: sticky hover, the 100vh bug, inputs that zoom, safe areas.
    - **`/animation-performance`** if anything drops frames.
    - **`/fix-layout-shift`** if anything jumps while the page loads or after a click: late fonts, images, data, banners, buttons that move right before you tap them. It records a before and after video of every fix.
-
-4. **Learn from the session.** **`/learn-taste`** closes the loop. Run it at the end, in the same session, before you clear: it collects every design correction you made (including edits you made yourself) and turns each into a rule with its why, so the next agent doesn't repeat the mistake.
 
 ## Upkeep: a codebase that already exists
 
@@ -71,4 +67,3 @@ Model-invoked skills the others lean on. Reach for them directly when the **know
 | "Try the worst case" | `/break-ui` |
 | "The page jumps while it loads" / "the button moved as I clicked" | `/fix-layout-shift` |
 | "What's that bouncy thing called?" | `/animation-vocabulary` |
-| "Stop making that mistake" | `/learn-taste` |
