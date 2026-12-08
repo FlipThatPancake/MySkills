@@ -26,7 +26,7 @@ you read or change anything.
 
 ## Tools
 
-Talkback v2.2. The full, current list of calls and arguments is **`API-TABLE.md` in the add-on folder** (generated from the code, so it is never out of date); the add-on's `AGENTS.md` lists its rules. With the Talkback MCP server connected (server name `talkback`) call the tools directly. Otherwise run the same functions (the `cc` below) in Blender through your Blender MCP's run-Python tool (`mcp__blender__execute_blender_code` with `code` where it is installed):
+Talkback v2.3. The full, current list of calls and arguments is **`API-TABLE.md` in the add-on folder** (generated from the code, so it is never out of date); the add-on's `AGENTS.md` lists its rules. With the Talkback MCP server connected (server name `talkback`) call the tools directly. Otherwise run the same functions (the `cc` below) in Blender through your Blender MCP's run-Python tool (`mcp__blender__execute_blender_code` with `code` where it is installed):
 
 ```python
 import json, sys, os
@@ -43,9 +43,11 @@ print(os.path.join(os.path.dirname(cc.__file__), "API-TABLE.md"))   # the table 
 
 If several Blenders are open, confirm the file first (`bpy.data.filepath`).
 
+Since v2.3 the glossary's names work as well as the old ones: `list_messages`, `get_message`, `add_message` (MCP) and `messages`, `message`, `add_message` (Python) are the same calls as `list_comments`, `get_comment`, `add_comment`. Old names, old stored fields and old operator ids keep working; use either.
+
 ## Workflow
 
-1. **Read**: `read_unread()` returns `{"conversations": [...], "reminder": ...}`: every open
+1. **Read**: `read_unread(agent="<short stable name for this chat>")` returns `{"conversations": [...], "reminder": ...}`: every open
    conversation that has messages you have not read. Each has `title`, `objects`, `status`,
    `new`, `earlier` (how many older messages exist) and `messages`: **only the new messages**
    (`number`, `author`, `text`, `created`). A `note` says whether you have the whole
@@ -59,6 +61,8 @@ If several Blenders are open, confirm the file first (`bpy.data.filepath`).
    "10 or 20 percent?"), call `history(conversation, limit=None)` for the earlier messages
    (`limit=6` keeps the newest six). **A newer message from the user in the same conversation
    can correct an older one**; follow the newest.
+   **Pictures.** A message record can carry `images` (`index`, `name`, `bytes`, `kept`). Call `get_image(number, index=0)` to look at one: it comes back as an image at most 1024 px on its longest side (`max_px` for less). Use it when the message says "like this" or points at a reference. `not_found` means the user moved or deleted the file; `kept: false` means the .blend was never saved, so the file lives in a temporary folder. You cannot attach pictures yourself.
+   **Being worked on.** Reading marks a conversation as yours until you reply in it (or the user writes, resolves or clears the note). If an item carries `being_worked_on` {`since`, `by`, `minutes`, `note`}, another agent read it and has not answered: skip that conversation unless the user told you to take it, and tell the user which conversations you skipped and why. If `minutes` is over 15 it has probably stopped: ask the user whether you should take it. The flag only appears when you pass `agent`, so always pass one.
 2. **Look**: `get_context(n)` adds `object_info` for each object (type, world
    location, rotation in degrees, scale, dimensions, materials, parent, collections).
 3. **Do the work** with your Blender MCP. You cannot change objects with the
@@ -115,7 +119,8 @@ did not need: one clear question per conversation. The result has `opened` (sele
 
 ## What the user's settings mean for you
 
-- **Send mode.** *Queued* (default): messages wait until you check (`read_unread`). *Send each message*: each is pushed to you at once when Local MCP is on. *Send when I press*: the user writes messages and they stay "Not sent yet" until they press the dock's Send button; you cannot see them before that (not in `read_unread`, `list_comments` or `history`). Behave the same in all three: answer every unread message.
+- **Send mode.** *Drop message* (the default, called Queued in the code): messages wait until you check (`read_unread`). *Send every message*: each is pushed to you at once when Local MCP is on. *Send when I press*: the user writes messages and they stay "Not sent yet" until they press the dock's Send button; you cannot see them before that (not in `read_unread`, `list_comments` or `history`). Behave the same in all three: answer every unread message.
+- **"Waiting" status.** In Send every message a message that cannot reach anyone shows "Waiting: no agent chat yet" (with a Set up link to Check setup) or "Waiting: two agent chats are open, close one". It is not a fault in your reading: if you see the message in `read_unread`, you have it.
 - **"Picked up".** Reading a message turns its ring into "Picked up 14:02" for the user. Read only when you mean to act (see Workflow).
 - **Scene chat** is the scene's own conversation (things about lighting, render setup, many objects). Its records carry `"scope": "scene"` and a stable `scene_id`. **Pass that `scene_id`** to `history`, `add_comment`, `read_unread` and every other tool whenever a record carried one: message numbers repeat across scenes. `start_conversation(text, scene_wide=True, title=...)` asks about the whole scene (leave out `objects`/`collection`).
 - **`context` on records** (messages sent from the chat area): a copy taken at send time: `tags` (objects selected as chips), `refs` (`@name` mentions), `active`, `scene`, `mode`. Use it to know what the user pointed at; the text and `get_context(n)` stay the source for what you change.
@@ -126,14 +131,14 @@ did not need: one clear question per conversation. The result has `opened` (sele
 
 Optional. A picture of a conversation's objects from several angles on one sheet (`angles`: front, right, back, left, top, iso; default front, right, top, iso; `size` 128 to 640 px a tile), drawn offscreen. Use it when a picture helps and your Blender MCP has no such tool. Rules that decide what you get:
 
-- The picture is always **Solid-shaded** (flat grey, no materials or lights; Wireframe if the user's view is Wireframe), never a render. The result's `note` says which.
-- The whole scene is drawn, so an object inside a room is hidden by its walls; nothing marks the conversation's objects.
-- It needs a window showing that scene with a 3D view. If the user's view is Material Preview or Rendered, Talkback draws with another Solid 3D view of that scene when there is one (`borrowed_view: true`). If there is none it **switches the user's own view to Solid and leaves it there** (the note says so, and Blender's status bar tells the user). Angle and zoom are never touched. Mention it to the user when the note says the view was switched.
-- Errors: `no_view` (no window shows that scene, or no 3D view), `draw_failed` (the draw failed after the view was switched; the message says so).
+- **Always Solid, whole scene.** The picture is Solid-shaded (flat grey, no materials or lights; Wireframe if the user's view is Wireframe), never a render, and it shows the whole scene framed on the conversation's objects, so an object inside a room is hidden by its walls and nothing marks the conversation's objects. The result's `note` says which shading. For real materials, lighting or colour use your own Blender MCP's render.
+- **Which view it draws from.** The 3D view the pointer last moved in, else the largest one. X-ray is switched off for the draw, overlays stay on except text info, stats and the 3D cursor, and everything is put back afterwards. If every 3D view is Material Preview or Rendered, Talkback draws with another Solid view of that scene when there is one (`borrowed_view: true`); otherwise it **switches the user's own view to Solid and leaves it there** (the note says so, and Blender's status bar tells the user). Angle and zoom are never touched. Mention it to the user when the note says the view was switched.
+- Errors: `no_view` (no window shows that scene, or no 3D view), `draw_failed` (the draw failed after the view was switched; the message says so), `bad_shading`, `no_objects`.
 
 ## When the agent cannot reach Talkback
 
-Tell the user to open **Settings > Check setup** in the chat area (or the Talkback tab). There **Connect** adds Talkback to a supported AI app's config for them (it asks to quit the app first, keeps a backup), and **Repair** restores Talkback's own keyboard and click bindings if another add-on removed them. Do not edit Blender's keymaps or the app's config yourself.
+Tell the user to open **Settings > Check setup** in the chat area (or the Talkback tab). There **Connect** adds Talkback to a supported AI app's config for them (it asks to quit the app first, keeps a backup), each app row shows whether it is connected (read from its config file), and **Repair** restores Talkback's own keyboard and click bindings if another add-on removed them. Do not edit Blender's keymaps or the app's config yourself.
+**Windows is untested.** Connect's Windows paths and line endings were written from documentation and checked only on temporary folders. If Connect says it cannot find the app, tell the user to use the matching "Copy for ..." button and edit the config for them. Do not tell a Windows user that Connect is verified.
 
 ## Notes dropped in 3D
 
