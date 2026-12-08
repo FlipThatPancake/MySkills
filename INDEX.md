@@ -40,12 +40,22 @@ Format: name, then the folder to copy, or the command to run, or the folder and 
 - 21st-components skills/design/21st-components
 - aceternity skills/design/aceternity
 - anatomy npx skills add wheresryan22/anatomy -a claude-code -a codex -y
+- animate skills/design/animate
+- animation-performance skills/design/animation-performance
+- animation-vocabulary skills/design/animation-vocabulary
+- ask-emil skills/design/ask-emil
 - awwwards npx skills add juliobsz/skills --skill awwwards -a claude-code -a codex -y
+- break-ui skills/design/break-ui
 - canvas-ui skills/design/canvas-ui
+- choreograph skills/design/choreograph
 - displacement-map-transition skills/design/displacement-map-transition
+- emil-design-eng skills/design/emil-design-eng
+- find-animation-opportunities skills/design/find-animation-opportunities
+- fix-layout-shift skills/design/fix-layout-shift
 - fonts skills/design/fonts
 - heritage-blueprint npx skills add tanglele110-hash/heritage-blueprint-skill -a claude-code -a codex -y
 - impeccable skills/design/impeccable (pbakaus/impeccable)
+- improve-animations skills/design/improve-animations
 - jury npx skills add juliobsz/skills --skill jury -a claude-code -a codex -y
 - lapa-ninja skills/design/lapa-ninja
 - magicui skills/design/magicui
@@ -54,14 +64,24 @@ Format: name, then the folder to copy, or the command to run, or the folder and 
 - octahedral-impostors skills/design/octahedral-impostors
 - oil-motion skills/design/oil-motion (oil-oil/oil-motion)
 - orev-kit skills/design/orev-kit
+- pick-ui-library skills/design/pick-ui-library
 - prompt-kit skills/design/prompt-kit
+- prototype skills/design/prototype
 - react-bits skills/design/react-bits
+- remove-animations skills/design/remove-animations
+- review-animations skills/design/review-animations
 - space-type skills/design/space-type
 - stageshow npx skills add benjitaylor/skills --skill stageshow -a claude-code -a codex -y
 - threeui skills/design/threeui
 - transitions-dev npx skills add Jakubantalik/transitions.dev -a claude-code -a codex -y
 - ui-sdk-setup skills/design/ui-sdk-setup
 - uiverse skills/design/uiverse
+
+## skills/design/mobile/
+- apple-design skills/design/mobile/apple-design
+- gestures skills/design/mobile/gestures
+- mobile-native skills/design/mobile/mobile-native
+- write-swift skills/design/mobile/write-swift
 
 ## skills/design-core/
 - design-taste-frontend npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -a claude-code -a codex -y
