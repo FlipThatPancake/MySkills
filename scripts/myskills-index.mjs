@@ -30,9 +30,13 @@ const section = dir => {
   return names.length ? [`## ${dir}/`, ...names.map(n => entry(dir, n)), ''] : [];
 };
 
-const folders = readdirSync(join(ROOT, 'skills'))
-  .filter(n => statSync(join(ROOT, 'skills', n)).isDirectory() && !isSkill('skills', n)).sort()
-  .map(n => join('skills', n));
+const categories = dir => readdirSync(join(ROOT, dir)).sort()
+  .filter(n => n !== 'vendor' && statSync(join(ROOT, dir, n)).isDirectory() && !isSkill(dir, n))
+  .flatMap(n => {
+    const category = join(dir, n);
+    return [category, ...categories(category)];
+  });
+const folders = categories('skills');
 const out = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs -->',
   'Format: name, then the folder to copy, or the command to run, or the folder and its source in brackets (run the install steps in its SKILL.md instead of copying).', '',
   ...section('skills'), ...folders.flatMap(section)];
