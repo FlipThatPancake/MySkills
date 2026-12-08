@@ -57,6 +57,7 @@ Format: name, then the folder to copy, or the command to run, or the folder and 
 - prompt-kit skills/design/prompt-kit
 - react-bits skills/design/react-bits
 - space-type skills/design/space-type
+- stageshow npx skills add benjitaylor/skills --skill stageshow -a claude-code -a codex -y
 - threeui skills/design/threeui
 - transitions-dev npx skills add Jakubantalik/transitions.dev -a claude-code -a codex -y
 - ui-sdk-setup skills/design/ui-sdk-setup
