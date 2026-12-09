@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading pane rubber-banding</title>
+<!-- Contents: Layout and sample sections, then wheel input and spring return. -->
+<style>
+  body { margin: 0; background: #e9e8e3; color: #212924; font: 17px/1.6 system-ui, sans-serif; }
+  nav { padding: 1.5rem 2rem; }
+  nav a { display: block; width: fit-content; color: inherit; }
+  main { min-width: 0; }
+  article { background: #fffefa; padding: 2rem clamp(1.5rem, 6vw, 5rem); }
+  section { min-height: 80vh; max-width: 64ch; }
+  main.custom-overscroll { overscroll-behavior-y: none; }
+  @media (min-width: 56rem) {
+    nav {
+      position: fixed;
+      inset: 50% auto auto 0;
+      width: 9rem;
+      max-height: 70dvh;
+      overflow: auto;
+      transform: translateY(-50%);
+    }
+    main { margin-inline-start: 13rem; }
+    body:has(> main.custom-overscroll) { height: 100dvh; }
+    main.custom-overscroll { height: 100%; overflow: auto; }
+    main:focus-visible { outline-offset: -3px; }
+  }
+</style>
+
+<nav aria-label="On this page">
+  <a href="#top">Top edge</a>
+  <a href="#scrolling">Normal scrolling</a>
+</nav>
+<main tabindex="0" aria-label="Reading pane">
+  <article id="top">
+    <section>
+      <h1>Reading pane rubber-banding</h1>
+      <p>At desktop width, scroll up past the top over this heading. On a browser with native bounce, the reading column springs back while the rail stays still.</p>
+      <p><a href="?custom">Try the custom fallback</a> · <a href="?">Use native scrolling</a></p>
+    </section>
+    <section id="scrolling">
+      <h2>Normal scrolling</h2>
+      <p>Follow the links in the rail, or focus the reading pane and press Page Down.</p>
+    </section>
+  </article>
+</main>
+
+<script>
+  const pane = document.querySelector("main");
+  const article = pane.querySelector("article");
+  const desktopMotion = matchMedia("(min-width: 56rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+  const customRequested = new URLSearchParams(location.search).has("custom");
+  const maxPull = 36;
+  let pull = 0;
+  let idleTimer;
+  let spring;
+
+  function reset() {
+    clearTimeout(idleTimer);
+    spring?.cancel();
+    spring = undefined;
+    pull = 0;
+    article.style.removeProperty("transform");
+  }
+
+  function release() {
+    const start = pull;
+    pull = 0;
+    // Sample a critically damped spring. Finish at exactly zero.
+    const frames = Array.from({ length: 9 }, (_, index) => {
+      const time = index * 7 / 8;
+      const remaining = index === 8 ? 0 : (1 + time) * Math.exp(-time);
+      return { transform: `translateY(${start * remaining}px)` };
+    });
+    spring = article.animate(frames, { duration: 150 });
+    article.style.removeProperty("transform");
+  }
+
+  function onWheel(event) {
+    const { deltaMode, deltaX, deltaY } = event;
+    if (event.defaultPrevented || event.ctrlKey || event.shiftKey ||
+        event.altKey || event.metaKey || Math.abs(deltaX) >= Math.abs(deltaY) ||
+        event.target.closest("[data-native-wheel]")) return;
+
+    if (deltaY >= 0 || pane.scrollTop > 0) {
+      reset();
+      return;
+    }
+
+    if (spring) {
+      const transform = getComputedStyle(article).transform;
+      pull = transform === "none" ? 0 : new DOMMatrixReadOnly(transform).m42;
+      spring.cancel();
+      spring = undefined;
+    }
+    const unit = deltaMode === 1 ? 16 : deltaMode === 2 ? pane.clientHeight : 1;
+    const pixels = Math.min(-deltaY * unit, maxPull);
+    pull += pixels * (1 - pull / maxPull) * 0.35;
+    article.style.transform = `translateY(${pull}px)`;
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(release, 32);
+  }
+
+  function updateMode() {
+    const enabled = customRequested && desktopMotion.matches &&
+      CSS.supports("overscroll-behavior-y", "none") && CSS.supports("selector(:has(*))");
+    pane.classList.toggle("custom-overscroll", enabled);
+    pane.removeEventListener("wheel", onWheel);
+    reset();
+    if (enabled) pane.addEventListener("wheel", onWheel, { passive: true });
+  }
+
+  pane.addEventListener("scroll", () => { if (pane.scrollTop > 0) reset(); }, { passive: true });
+  desktopMotion.addEventListener("change", updateMode);
+  updateMode();
+</script>
+</html>

@@ -4,6 +4,11 @@
 Every skill except core and MySkills upkeep skills: name, how it arrives, full description.
 Folder: copy it. Command: run it.
 
+## skills
+
+- **rubber-banding** · folder: `skills/rubber-banding`
+  Use when implementing or fixing top-edge rubber-banding in a web reading column with an anchored desktop navigation rail.
+
 ## skills/design/audio
 
 - **earshot** · command: `npx skills add Leonxlnx/earshot -a claude-code -a codex -y && pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`

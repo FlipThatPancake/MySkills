@@ -3,6 +3,8 @@
 <!-- written by tools/myskills-index.mjs -->
 Browse skills by folder. Select a skill to open its files.
 
+- [rubber-banding](skills/rubber-banding) — Use when implementing or fixing top-edge rubber-banding in a web reading column…
+
 ## [Core Skills](skills/core-skills)
 
 - [add-skill](skills/core-skills/add-skill) — Install or update a project skill
@@ -439,6 +441,9 @@ Browse skills by folder. Select a skill to open its files.
 - [wechat-miniprogram](skills/wechat/wechat-miniprogram) — Build and debug WeChat Mini Programs
 
 <!-- MySkills install registry. Read the raw Markdown for install commands and bulk sets.
+
+## skills/
+- rubber-banding skills/rubber-banding
 
 ## skills/audio/
 - earshot npx skills add Leonxlnx/earshot -a claude-code -a codex -y && pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
