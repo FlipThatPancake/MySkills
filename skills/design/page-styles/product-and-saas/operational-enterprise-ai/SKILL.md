@@ -1,6 +1,6 @@
 ---
 name: operational-enterprise-ai
-description: "Enterprise AI product aesthetic."
+description: "Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, approvals, auditability, exceptions, and rollback. Use for dark cinematic heroes, hairline grids, metric pauses, expandable solution rows, case-study evidence, security proof, and qualified demo or waitlist handoffs."
 ---
 
 # operational-enterprise-ai

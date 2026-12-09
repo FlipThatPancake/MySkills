@@ -1,6 +1,6 @@
 ---
 name: 3d-survey-scan
-description: "Scan actual mesh edges."
+description: "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live."
 ---
 
 # 3d-survey-scan

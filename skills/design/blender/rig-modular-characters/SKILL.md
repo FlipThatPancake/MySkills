@@ -1,6 +1,6 @@
 ---
 name: rig-modular-characters
-description: "Modular rigged characters."
+description: "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding feet, twisted wrists and cloth clipping."
 ---
 
 # rig-modular-characters

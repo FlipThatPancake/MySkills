@@ -1,6 +1,6 @@
 ---
 name: moss-glass-controls
-description: "Botanical glass buttons and illuminated rims."
+description: "Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around the edge on hover."
 ---
 
 # moss-glass-controls

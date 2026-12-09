@@ -1,6 +1,6 @@
 ---
 name: build-lens-raindrops
-description: "Refractive raindrops on camera lenses."
+description: "Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked driving camera, a wet intro lens, speed-responsive runoff or a performant WebGL refraction pass."
 ---
 
 # build-lens-raindrops

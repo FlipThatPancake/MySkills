@@ -1,6 +1,6 @@
 ---
 name: 3d-construction-sequence
-description: "Animated architectural assembly."
+description: "Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows."
 ---
 
 # 3d-construction-sequence

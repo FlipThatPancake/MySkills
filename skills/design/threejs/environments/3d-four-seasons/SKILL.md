@@ -1,6 +1,6 @@
 ---
 name: 3d-four-seasons
-description: "Coordinated seasonal vegetation and environment."
+description: "Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, and particles without rebuilding the world. Use for seasonal controls, architectural walkthroughs, and outdoor scenes with four-season transitions."
 ---
 
 # 3d-four-seasons

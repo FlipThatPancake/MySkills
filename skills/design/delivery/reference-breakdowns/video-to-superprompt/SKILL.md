@@ -1,6 +1,6 @@
 ---
 name: video-to-superprompt
-description: "Convert recordings into detailed prompts."
+description: "Turn a reference video into a super detailed recreation or inspiration prompt. Use when the user provides, mentions, uploads, links, or points to a video and asks to analyze the design, UI, animations, transitions, scroll interactions, typography, colors, assets, WebGL/Three.js, storytelling, section-by-section behavior, or to create a prompt/article that recreates the page, app, interaction, or motion system."
 ---
 
 # video-to-superprompt

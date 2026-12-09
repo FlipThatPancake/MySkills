@@ -1,6 +1,6 @@
 ---
 name: funky-purple-container-tech
-description: "Expressive purple technical design."
+description: "Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lines, and playful futuristic focal objects."
 ---
 
 # funky-purple-container-tech

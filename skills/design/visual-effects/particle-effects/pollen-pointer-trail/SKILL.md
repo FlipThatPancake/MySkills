@@ -1,6 +1,6 @@
 ---
 name: pollen-pointer-trail
-description: "Soft organic airborne cursor particles."
+description: "Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and bounded particles."
 ---
 
 # pollen-pointer-trail

@@ -1,6 +1,6 @@
 ---
 name: interactive-topography
-description: "Terrain relief and contour maps."
+description: "Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for timeline atlases and topographic section backgrounds."
 ---
 
 # interactive-topography

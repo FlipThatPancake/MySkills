@@ -1,6 +1,6 @@
 ---
 name: publish-project-to-github
-description: "GitHub project publishing."
+description: "Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push it safely, configure a public GitHub Pages URL when the project is compatible, and verify the deployed result. Use when a user asks to upload, publish, open-source, share, or turn a local HTML/CSS/JavaScript experiment or small web project into a documented GitHub repository with a live demo."
 ---
 
 # publish-project-to-github

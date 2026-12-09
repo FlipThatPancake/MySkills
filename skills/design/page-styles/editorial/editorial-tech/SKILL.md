@@ -1,6 +1,6 @@
 ---
 name: editorial-tech
-description: "Editorial technological presentation."
+description: "Blend editorial magazine composition with precision product-tech detailing using asymmetrical grids, cinematic media bands, mono utility labels, and restrained accent color."
 ---
 
 # editorial-tech

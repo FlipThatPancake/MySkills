@@ -1,6 +1,6 @@
 ---
 name: rain-on-controls
-description: "Rain collects and drips on controls."
+description: "Make rain visibly hit buttons, pills and navigation, gather on curved edges and release as moving drops. Use for contact with UI geometry, including opaque controls."
 ---
 
 # rain-on-controls

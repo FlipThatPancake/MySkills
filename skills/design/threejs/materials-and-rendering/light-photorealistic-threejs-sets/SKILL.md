@@ -1,6 +1,6 @@
 ---
 name: light-photorealistic-threejs-sets
-description: "Photorealistic scene lighting."
+description: "Bring a Three.js film set toward photographic realism through scale, geometry, material wear, grounding and lighting. Use when props or background surfaces look synthetic in the final camera."
 ---
 
 # light-photorealistic-threejs-sets

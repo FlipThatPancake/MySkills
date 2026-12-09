@@ -1,6 +1,6 @@
 ---
 name: 3d-feature-objects
-description: "Detailed interactive product objects."
+description: "Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed poses. Use for product instruments, tools, or other small interactive illustrations inside HTML cards."
 ---
 
 # 3d-feature-objects

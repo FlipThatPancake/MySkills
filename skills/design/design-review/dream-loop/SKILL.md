@@ -1,6 +1,6 @@
 ---
 name: dream-loop
-description: "Iterate on an app or scene against a generated reference image."
+description: "Build a game or app from a description so that a live screenshot matches a generated rendering. Use when the user says \"dream loop\" or asks for something built to a very high level of graphical fidelity."
 ---
 
 # dream-loop

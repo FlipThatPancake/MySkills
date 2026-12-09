@@ -1,6 +1,6 @@
 ---
 name: relight-windblown-portraits
-description: "Interactive portrait relighting."
+description: "Create a portrait with Seedream 5.5, isolate a true transparent PNG, relight it on pointer movement and animate windblown strands with anchored roots. Use for interactive photo heroes and still character art."
 ---
 
 # relight-windblown-portraits

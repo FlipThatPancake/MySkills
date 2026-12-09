@@ -1,6 +1,6 @@
 ---
 name: hairline-create
-description: "Create pointer-responsive isometric line drawings from an idea."
+description: "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained HTML file."
 ---
 
 # hairline-create

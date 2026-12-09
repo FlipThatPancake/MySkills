@@ -1,6 +1,6 @@
 ---
 name: 3d-sky-rays
-description: "Sun shafts through vegetation and architecture."
+description: "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes."
 ---
 
 # 3d-sky-rays

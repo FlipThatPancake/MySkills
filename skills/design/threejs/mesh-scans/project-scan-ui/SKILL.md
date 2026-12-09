@@ -1,6 +1,6 @@
 ---
 name: project-scan-ui
-description: "Optical scanning and UI revelation."
+description: "Animate a laser-like optical scan from a Three.js subject into a glass UI, with a shared reveal edge, directional motion blur, timed words and rules, and a usable held state."
 ---
 
 # project-scan-ui

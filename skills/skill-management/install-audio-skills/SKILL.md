@@ -5,6 +5,6 @@ description: "Use when the user asks to install the audio skills in a repo, or t
 
 # Install and update the audio skills
 
-Set: the skills `INDEX.md` lists under `skills/audio/`.
+Set: the skills `SKILL-INDEX.md` lists under `skills/audio/`.
 
 Follow `install-core-skills` with this set in place of its core set.

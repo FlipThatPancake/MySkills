@@ -1,6 +1,6 @@
 ---
 name: nested-container-clean-agency
-description: "Layered agency-style containers."
+description: "Create a clean agency design system built from nested containers, with an outer editorial shell, inset dark feature blocks, rounded premium cards, and restrained accent color."
 ---
 
 # nested-container-clean-agency

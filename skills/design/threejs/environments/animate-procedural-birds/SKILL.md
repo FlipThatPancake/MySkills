@@ -1,6 +1,6 @@
 ---
 name: animate-procedural-birds
-description: "Bird construction, perching and flight."
+description: "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes."
 ---
 
 # animate-procedural-birds

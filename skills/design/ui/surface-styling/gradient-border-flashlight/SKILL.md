@@ -1,6 +1,6 @@
 ---
 name: gradient-border-flashlight
-description: "Pointer-driven surface and rim lighting."
+description: "Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradient border, including adjacent cards across gutters. Use for subtle page-wide hover interactions."
 ---
 
 # gradient-border-flashlight

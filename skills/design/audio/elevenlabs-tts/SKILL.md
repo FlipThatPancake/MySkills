@@ -1,6 +1,6 @@
 ---
 name: elevenlabs-tts
-description: "Generate spoken narration."
+description: "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from local config outside the skill."
 ---
 
 # elevenlabs-tts

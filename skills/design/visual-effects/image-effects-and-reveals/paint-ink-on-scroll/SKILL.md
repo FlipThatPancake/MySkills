@@ -1,6 +1,6 @@
 ---
 name: paint-ink-on-scroll
-description: "Scroll-driven ink painting."
+description: "Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular bristles and wet-to-dry ink for maps, architecture and illustrations on scroll."
 ---
 
 # paint-ink-on-scroll

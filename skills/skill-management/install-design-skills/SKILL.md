@@ -5,6 +5,6 @@ description: "Use when the user asks to install the design skills in a repo, or 
 
 # Install and update the design skills
 
-Set: the skills `INDEX.md` lists under `skills/design/`.
+Set: the skills `SKILL-INDEX.md` lists under `skills/design/`.
 
 Follow `install-core-skills` with this set in place of its core set.

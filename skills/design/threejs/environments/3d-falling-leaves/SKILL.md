@@ -1,6 +1,6 @@
 ---
 name: 3d-falling-leaves
-description: "Instanced tumbling leaves with wind."
+description: "Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for 3D autumn leaves or drifting foliage in Three.js and similar scenes; use falling-leaves for a 2D canvas overlay."
 ---
 
 # 3d-falling-leaves

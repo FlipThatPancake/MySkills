@@ -1,6 +1,6 @@
 ---
 name: framed-tech-dark-border-gradient
-description: "Dark framed technical surfaces."
+description: "Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labeling, and restrained monochrome atmosphere."
 ---
 
 # framed-tech-dark-border-gradient

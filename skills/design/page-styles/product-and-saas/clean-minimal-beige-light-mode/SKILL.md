@@ -1,6 +1,6 @@
 ---
 name: clean-minimal-beige-light-mode
-description: "Warm minimal light interfaces."
+description: "Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent color, and elegant low-contrast structure."
 ---
 
 # clean-minimal-beige-light-mode

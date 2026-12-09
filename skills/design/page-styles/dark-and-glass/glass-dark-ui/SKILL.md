@@ -1,6 +1,6 @@
 ---
 name: glass-dark-ui
-description: "Dark translucent interfaces."
+description: "Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-element mask. Use when asked for glass cards, frosted dark hero sections, blur panels, or dark UI systems with gradient/glow borders."
 ---
 
 # glass-dark-ui

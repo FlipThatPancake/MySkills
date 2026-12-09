@@ -1,6 +1,6 @@
 ---
 name: control-camera-lenses
-description: "Camera optics and focal lengths."
+description: "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports."
 ---
 
 # control-camera-lenses

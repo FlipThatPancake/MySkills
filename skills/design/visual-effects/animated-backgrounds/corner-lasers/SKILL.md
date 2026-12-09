@@ -1,6 +1,6 @@
 ---
 name: corner-lasers
-description: "Illuminated corner effects."
+description: "Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog."
 ---
 
 # corner-lasers

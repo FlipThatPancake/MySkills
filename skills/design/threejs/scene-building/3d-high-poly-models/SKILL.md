@@ -1,6 +1,6 @@
 ---
 name: 3d-high-poly-models
-description: "Detailed geometry and runtime LODs."
+description: "Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, then prepare suitable runtime LODs and loading. Use when a user requests high polygon counts, ultra-realistic models, detailed architectural assets, or removal of visibly faceted geometry."
 ---
 
 # 3d-high-poly-models

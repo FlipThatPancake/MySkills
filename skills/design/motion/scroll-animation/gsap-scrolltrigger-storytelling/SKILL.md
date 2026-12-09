@@ -1,6 +1,6 @@
 ---
 name: gsap-scrolltrigger-storytelling
-description: "Scroll-driven GSAP sequences."
+description: "Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced animation, smooth interpolation, and immersive section transitions."
 ---
 
 # gsap-scrolltrigger-storytelling

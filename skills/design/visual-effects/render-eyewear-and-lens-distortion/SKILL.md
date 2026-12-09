@@ -1,6 +1,6 @@
 ---
 name: render-eyewear-and-lens-distortion
-description: "Optical lens rendering and distortion."
+description: "Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use when putting on glasses should visibly change the view through the lenses."
 ---
 
 # render-eyewear-and-lens-distortion

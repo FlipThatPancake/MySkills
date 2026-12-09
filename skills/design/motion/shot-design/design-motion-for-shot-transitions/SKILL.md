@@ -1,6 +1,6 @@
 ---
 name: design-motion-for-shot-transitions
-description: "Motivated transitions between shots."
+description: "Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, directional blur and chromatic aberration in an edited film."
 ---
 
 # design-motion-for-shot-transitions

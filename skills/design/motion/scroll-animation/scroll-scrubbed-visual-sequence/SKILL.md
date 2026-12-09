@@ -1,6 +1,6 @@
 ---
 name: scroll-scrubbed-visual-sequence
-description: "Scroll-controlled image sequences."
+description: "Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams, or photo sequences that must move forward and backward with native scrolling."
 ---
 
 # scroll-scrubbed-visual-sequence

@@ -1,6 +1,6 @@
 ---
 name: dark-blue-contrasting-clean
-description: "Contrasting dark-blue design."
+description: "Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and restrained premium glow."
 ---
 
 # dark-blue-contrasting-clean

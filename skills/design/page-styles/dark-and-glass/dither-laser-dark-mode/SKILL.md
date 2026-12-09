@@ -1,6 +1,6 @@
 ---
 name: dither-laser-dark-mode
-description: "Dark dithered laser aesthetic."
+description: "Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent-colored laser atmosphere."
 ---
 
 # dither-laser-dark-mode

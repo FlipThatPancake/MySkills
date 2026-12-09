@@ -1,6 +1,6 @@
 ---
 name: documentary-brutalist-agency
-description: "Documentary-inspired brutalism."
+description: "Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, hard black-and-white chapters, exposed grids, documentary imagery, irregular collages, restrained parallax, brutalist navigation, and accessible FAQ controls."
 ---
 
 # documentary-brutalist-agency

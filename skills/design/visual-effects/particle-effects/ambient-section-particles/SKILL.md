@@ -1,6 +1,6 @@
 ---
 name: ambient-section-particles
-description: "Ambient particles around page sections."
+description: "Add a restrained particle atmosphere inside one section with configurable shapes, density, gravity, wind, sway, rotation, recycling or settling, pointer disturbance, visibility pausing, responsive limits, and reduced-motion fallbacks. Use for petals, leaves, snow, sparks, confetti, dots, paper, icons, or brand fragments that support a section's mood without obscuring content."
 ---
 
 # ambient-section-particles

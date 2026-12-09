@@ -1,6 +1,6 @@
 ---
 name: dither-ascii-ink-hover
-description: "Cursor-revealed ASCII and dither marks."
+description: "Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. Use for a printed, holographic inspection effect with a one-pass scan."
 ---
 
 # dither-ascii-ink-hover

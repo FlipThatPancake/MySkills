@@ -1,6 +1,6 @@
 ---
 name: neoclassical-ledger-ui
-description: "Parchment and ledger-inspired interfaces."
+description: "Design parchment editorial interfaces with neoclassical object paintings, ledger typography and printed rules. Use for art-directed portfolios, finance showcases, or studio case studies."
 ---
 
 # neoclassical-ledger-ui

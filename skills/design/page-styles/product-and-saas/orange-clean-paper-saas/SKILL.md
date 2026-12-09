@@ -1,6 +1,6 @@
 ---
 name: orange-clean-paper-saas
-description: "Warm orange SaaS styling."
+description: "Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounded premium forms, and polished product illustration surfaces."
 ---
 
 # orange-clean-paper-saas

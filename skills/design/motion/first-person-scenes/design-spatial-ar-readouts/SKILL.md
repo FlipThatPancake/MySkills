@@ -1,6 +1,6 @@
 ---
 name: design-spatial-ar-readouts
-description: "Spatial augmented-reality graphics."
+description: "Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person footage. Use when a label needs to track a real object and remain legible."
 ---
 
 # design-spatial-ar-readouts

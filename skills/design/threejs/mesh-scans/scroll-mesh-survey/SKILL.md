@@ -1,6 +1,6 @@
 ---
 name: scroll-mesh-survey
-description: "Scroll-controlled mesh scanning."
+description: "Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture should disclose surface structure in both directions."
 ---
 
 # scroll-mesh-survey
