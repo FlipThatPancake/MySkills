@@ -8,7 +8,8 @@ description: "Use when the user asks to add or update a skill by name, such as o
 Skill = folder with `SKILL.md` plus resources. Copy it whole, then do its setup.
 
 ## Find it
-- Named without a source: grep `INDEX.md` (names and folders) in `FlipThatPancake/MySkills`, `main`. For a described need, read it, pick by name, confirm with the candidate's description.
+- Named without a source: grep `SKILL-INDEX.md` (names and folders) in `FlipThatPancake/MySkills`, `main`.
+- Described need, no name: find candidates with skill-router.
 - Not in the index: `npx skills add <repo> --skill <name> -a claude-code -a codex -y`.
 - Listed with a command: run it. The install places the skill, so continue at Connect.
 - Listed with a source in brackets: run the install steps in `<folder>/SKILL.md`, fetched like a copied folder, instead of copying it.

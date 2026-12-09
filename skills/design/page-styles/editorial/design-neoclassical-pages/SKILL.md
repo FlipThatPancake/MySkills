@@ -1,6 +1,6 @@
 ---
 name: design-neoclassical-pages
-description: "Classical painted editorial design."
+description: "Translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial type and working HTML controls."
 ---
 
 # design-neoclassical-pages

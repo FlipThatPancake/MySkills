@@ -1,6 +1,6 @@
 ---
 name: perching-butterfly
-description: "Procedural butterfly flight and landing."
+description: "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed."
 ---
 
 # perching-butterfly

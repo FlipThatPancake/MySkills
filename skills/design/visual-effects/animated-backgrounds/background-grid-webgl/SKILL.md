@@ -1,6 +1,6 @@
 ---
 name: background-grid-webgl
-description: "WebGL-rendered background grids."
+description: "Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax."
 ---
 
 # background-grid-webgl

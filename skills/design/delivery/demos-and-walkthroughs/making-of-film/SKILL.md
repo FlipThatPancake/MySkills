@@ -1,6 +1,6 @@
 ---
 name: making-of-film
-description: "Behind-the-scenes production films."
+description: "Make Meng To's 4–5 minute \"how I made X\" YouTube film from a finished project or a brief, as the Greymourn Castle tutorial was made (Nov 2026) and as he ruled after it (19–23 Nov). A demo, not a presentation, with the exact real UI and real pages full frame for at least 25 % of the runtime; the film's look from the project's own palette and 4K captures, no invented UI; a plain grade-five script in his voice, every claim checked; his voice from the first second over the result (no silent cold open), hook, promise with chapter times, stack, numbered steps, where it falls short (tips, not failures, in sponsored parts), cost, what I'd keep, end card; every cut on the voice's words, cuts by default; him on camera 10–20 % (his approved HeyGen Avatar 6 twin, or his own takes of whole sentences, 5–30 s); his cloned voice with no tag; 4K60 render and export; blind judges; Fil edit; release hand-off. Use whenever Meng wants a tutorial, making-of, build log or \"how I made this\" video of his project, \"a video like the Greymourn tutorial\", or any stage of one (script, scenes, camera, twin, render, judging), even if he only says \"make the tutorial video\". Not for a 1-minute explainer (html-explainer-video), a reel (html-reel), clips of him alone (meng-digital-twin) or upload and covers (youtube-video-release)."
 ---
 
 # making-of-film

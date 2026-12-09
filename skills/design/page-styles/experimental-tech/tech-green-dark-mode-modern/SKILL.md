@@ -1,6 +1,6 @@
 ---
 name: tech-green-dark-mode-modern
-description: "Dark green technological styling."
+description: "Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeling, framed dashboard cards, and restrained glow."
 ---
 
 # tech-green-dark-mode-modern

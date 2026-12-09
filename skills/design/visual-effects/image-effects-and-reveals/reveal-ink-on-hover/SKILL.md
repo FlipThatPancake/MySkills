@@ -1,6 +1,6 @@
 ---
 name: reveal-ink-on-hover
-description: "Reveal underlying drawings on hover."
+description: "Build a local ink-proof reveal under the pointer on a painting or transparent cutout, with aligned artwork, soft brush edges, touch interaction and a keyboard alternative."
 ---
 
 # reveal-ink-on-hover

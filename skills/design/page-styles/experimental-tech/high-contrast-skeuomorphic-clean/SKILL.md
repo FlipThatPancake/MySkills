@@ -1,6 +1,6 @@
 ---
 name: high-contrast-skeuomorphic-clean
-description: "Clean high-contrast physical UI."
+description: "Create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inset depth, and restrained signal accents."
 ---
 
 # high-contrast-skeuomorphic-clean

@@ -5,6 +5,6 @@ description: "Use when the user asks to install the WeChat skills in a repo, or 
 
 # Install and update the WeChat skills
 
-Set: the skills `INDEX.md` lists under `skills/wechat/`.
+Set: the skills `SKILL-INDEX.md` lists under `skills/wechat/`.
 
 Follow `install-core-skills` with this set in place of its core set.

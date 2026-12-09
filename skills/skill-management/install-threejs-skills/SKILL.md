@@ -5,6 +5,6 @@ description: "Use when the user asks to install the three.js skills in a repo, o
 
 # Install and update the three.js skills
 
-Set: the skills `INDEX.md` lists under `skills/threejs/`.
+Set: the skills `SKILL-INDEX.md` lists under `skills/threejs/`.
 
 Follow `install-core-skills` with this set in place of its core set.

@@ -1,6 +1,6 @@
 ---
 name: scroll-fisheye-dolly-zoom
-description: "Scroll-controlled lens distortion."
+description: "Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed."
 ---
 
 # scroll-fisheye-dolly-zoom

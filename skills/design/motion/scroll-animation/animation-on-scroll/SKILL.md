@@ -1,6 +1,6 @@
 ---
 name: animation-on-scroll
-description: "Scroll-triggered entrances."
+description: "Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes. Use when asked for scroll-reveal, animate-on-scroll, or sequencing element animations when they enter the viewport."
 ---
 
 # animation-on-scroll

@@ -1,6 +1,6 @@
 ---
 name: vantajs
-description: "Animated WebGL backgrounds."
+description: "Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js)."
 ---
 
 # vantajs

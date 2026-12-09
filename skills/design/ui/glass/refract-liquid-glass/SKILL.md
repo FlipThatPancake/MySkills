@@ -1,6 +1,6 @@
 ---
 name: refract-liquid-glass
-description: "Liquid glass optical distortion."
+description: "Build sharp, draggable liquid-glass panels that bend a live backdrop through a rounded glass lip. Use for scene-aware refraction, responsive rim reflections, and elastic panel motion."
 ---
 
 # refract-liquid-glass

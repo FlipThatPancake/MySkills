@@ -1,6 +1,6 @@
 ---
 name: bright-green-tech-system-webgl
-description: "Bright green technological aesthetic."
+description: "Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility labels, and a prominent WebGL visualization zone."
 ---
 
 # bright-green-tech-system-webgl

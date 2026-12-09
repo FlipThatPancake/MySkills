@@ -1,6 +1,6 @@
 ---
 name: shade-glass-button-press
-description: "Local press deformation and refractive waves."
+description: "Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim shimmer, and synchronized icon or text response."
 ---
 
 # shade-glass-button-press

@@ -1,6 +1,6 @@
 ---
 name: direct-procedural-short-films
-description: "Direct complete procedural films."
+description: "Plan and edit a code-rendered 3D short around character intent, visual motifs, shot order and sound. Use when individually convincing shots need to tell one story."
 ---
 
 # direct-procedural-short-films

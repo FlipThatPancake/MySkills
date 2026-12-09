@@ -17,7 +17,7 @@ Do not provide any other information until the user asks a question.
 ## How to use this
 
 1. Check the project's `package.json` to see which UI libraries are installed.
-2. Check the [MySkills index](https://github.com/FlipThatPancake/MySkills/blob/main/INDEX.md) for relevant component-library skills and read their `SKILL.md` files.
+2. Check the [MySkills catalog](https://github.com/FlipThatPancake/MySkills/blob/main/SKILL-CATALOG.md) for relevant component-library skills and read their `SKILL.md` files.
 3. Use what you found and the table below to recommend a library for the request.
 
 ## The list

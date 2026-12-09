@@ -1,6 +1,6 @@
 ---
 name: dark-glass-clean-layout
-description: "Clean dark glass compositions."
+description: "Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and restrained atmospheric depth."
 ---
 
 # dark-glass-clean-layout

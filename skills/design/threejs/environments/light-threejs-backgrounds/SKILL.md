@@ -1,6 +1,6 @@
 ---
 name: light-threejs-backgrounds
-description: "Lit 3D backgrounds with parallax."
+description: "Build a real Three.js background with directional light, atmospheric depth and restrained pointer parallax while keeping live foreground headings and controls readable. Use for cinematic landing page backgrounds."
 ---
 
 # light-threejs-backgrounds

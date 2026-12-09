@@ -1,6 +1,6 @@
 ---
 name: refract-rain-glass
-description: "Refraction through wet glass."
+description: "Build liquid glass buttons and panels over a moving scene with wet edges, chromatic refraction, press response and legible HTML labels. Use when the glass must distort real background detail."
 ---
 
 # refract-rain-glass

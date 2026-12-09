@@ -1,6 +1,6 @@
 ---
 name: 3d-high-resolution-textures
-description: "High-detail texture pipelines."
+description: "Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset delivery. Use for detailed wood, stone, fabric, foliage, and architectural close-ups without excessive download or GPU memory costs."
 ---
 
 # 3d-high-resolution-textures

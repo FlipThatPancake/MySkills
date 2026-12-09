@@ -1,6 +1,6 @@
 ---
 name: mesh-gradient-dark-blue-clean
-description: "Dark-blue mesh gradient styling."
+description: "Create a futuristic, premium, clean dark-blue mesh-gradient design system across background rendering, hero shell, navigation, floating nodes, framed sections, CTAs, and motion. Use when the interface needs a near-black navy foundation, procedural blue mesh atmosphere, disciplined minimal structure, and infrastructural or planetary depth."
 ---
 
 # mesh-gradient-dark-blue-clean

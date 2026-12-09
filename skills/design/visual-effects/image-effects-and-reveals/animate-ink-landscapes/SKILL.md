@@ -1,6 +1,6 @@
 ---
 name: animate-ink-landscapes
-description: "Animate drawing of landscapes."
+description: "Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash. Use for illustrated hero and footer backgrounds."
 ---
 
 # animate-ink-landscapes

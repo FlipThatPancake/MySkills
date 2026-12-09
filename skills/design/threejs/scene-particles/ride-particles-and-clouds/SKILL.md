@@ -1,6 +1,6 @@
 ---
 name: ride-particles-and-clouds
-description: "Airborne particles beneath moving clouds."
+description: "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light."
 ---
 
 # ride-particles-and-clouds

@@ -1,6 +1,6 @@
 ---
 name: beam-glow-states
-description: "Traveling and breathing edge lights."
+description: "Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated edge glow. Use when a card, button, input, tab, option, task panel, or agent surface needs a restrained traveling or breathing beam; includes installation, imports, prop selection, state wiring, reduced motion, accessibility, and performance and layout guardrails."
 ---
 
 # beam-glow-states

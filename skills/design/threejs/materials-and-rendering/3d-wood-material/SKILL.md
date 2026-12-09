@@ -1,6 +1,6 @@
 ---
 name: 3d-wood-material
-description: "Procedural wood grain and finishes."
+description: "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood boards, benches, carved panels, tool handles, joinery, floors, and any request to make 3D wood look real, detailed, or less like a tiled photo or plastic."
 ---
 
 # 3d-wood-material

@@ -1,6 +1,6 @@
 ---
 name: blue-cloudy-clean-modern
-description: "Airy blue contemporary design."
+description: "Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing, and serene premium typography."
 ---
 
 # blue-cloudy-clean-modern

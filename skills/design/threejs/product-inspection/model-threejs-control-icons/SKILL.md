@@ -1,6 +1,6 @@
 ---
 name: model-threejs-control-icons
-description: "Miniature 3D control icons."
+description: "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas."
 ---
 
 # model-threejs-control-icons

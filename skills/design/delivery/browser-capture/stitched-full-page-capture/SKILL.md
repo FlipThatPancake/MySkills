@@ -1,6 +1,6 @@
 ---
 name: stitched-full-page-capture
-description: "Capture entire web pages."
+description: "Capture or repair reliable full-page screenshots for lazy-loaded, scroll-animated, Framer, WebGL/canvas, or reveal-heavy web pages. Use when full-page screenshots are blank, gray, white, sparse, show a tiny content strip, disagree with a working scroll video, or when article evidence/section crops must be derived from a trustworthy full-page image."
 ---
 
 # stitched-full-page-capture

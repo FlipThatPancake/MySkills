@@ -1,6 +1,6 @@
 ---
 name: project-surface-dot-grids
-description: "Perspective-correct surface scanning dots."
+description: "Create perspective-correct dotted scans on windows, walls and floors in Three.js or tracked footage. Use for an AR reveal that stays attached to the environment during camera motion."
 ---
 
 # project-surface-dot-grids

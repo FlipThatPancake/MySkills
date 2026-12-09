@@ -1,6 +1,6 @@
 ---
 name: model-procedural-3d-cars
-description: "Procedural vehicle modeling."
+description: "Model a playable fleet directly in Three.js from front, side and rear references. Fit body panels, wheel arches, glazing, lamps, cockpit and traffic detail levels on one measured chassis."
 ---
 
 # model-procedural-3d-cars

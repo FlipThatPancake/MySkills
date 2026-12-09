@@ -1,6 +1,6 @@
 ---
 name: agency-grid-layout-minimal
-description: "Minimal creative agency grid."
+description: "Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility labels, restrained image blocks, and subtle structural detail."
 ---
 
 # agency-grid-layout-minimal

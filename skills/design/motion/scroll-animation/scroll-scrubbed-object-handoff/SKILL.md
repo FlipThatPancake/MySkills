@@ -1,6 +1,6 @@
 ---
 name: scroll-scrubbed-object-handoff
-description: "Continuous object handoff between scenes."
+description: "Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving pieces that land in a second scene."
 ---
 
 # scroll-scrubbed-object-handoff

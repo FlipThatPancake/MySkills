@@ -1,6 +1,6 @@
 ---
 name: hover-particle-dissolve
-description: "Dissolve and reconstruct real meshes."
+description: "Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers."
 ---
 
 # hover-particle-dissolve

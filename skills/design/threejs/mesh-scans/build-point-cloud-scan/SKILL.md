@@ -1,6 +1,6 @@
 ---
 name: build-point-cloud-scan
-description: "Geometry-derived point-cloud scans."
+description: "Build animated 3D scans from actual mesh topology in Three.js or WebGL. Use for a city survey pulse, a staged construction reveal, or a character swap where dots and wireframe travel across the surface before it resolves."
 ---
 
 # build-point-cloud-scan

@@ -1,6 +1,6 @@
 ---
 name: endless-riding-parallax
-description: "Endless landscape movement."
+description: "Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range moves slowly."
 ---
 
 # endless-riding-parallax

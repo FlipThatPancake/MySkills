@@ -40,9 +40,7 @@ for (const name of Object.keys(summaries)) {
   if (!paths.has(name)) throw new Error('Unknown skill in index summaries: ' + name);
 }
 
-function summary(name, path) {
-  if (summaries[name]) return summaries[name];
-
+function fullDescription(name, path) {
   const descriptionFile = join(path, 'description.md');
   const skillFile = join(path, 'SKILL.md');
   let description = '';
@@ -53,12 +51,17 @@ function summary(name, path) {
     const match = frontmatter.match(/^description:[ \t]*(.*)((?:\r?\n[ \t]+.*)*)/m);
     description = match?.[1].trim() || '';
     if (/^[>|][-+]?\d?$/.test(description)) description = match[2].trim();
-    description = description.replace(/^(['"])(.*)\1$/, '$2');
+    description = description.replace(/^(['"])(.*)\1$/, '$2').replace(/\\"/g, '"');
   }
   description = description.replace(/\s+/g, ' ').trim();
   if (!description) throw new Error('Missing index description: ' + name);
-  const words = description.split(' ');
-  return words.length > 12 ? words.slice(0, 12).join(' ').replace(/[,;:]$/, '') + '…' : description.replace(/\.$/, '');
+  return description;
+}
+
+function summary(name, path) {
+  if (summaries[name]) return summaries[name];
+  const words = fullDescription(name, path).split(' ');
+  return words.length > 12 ? words.slice(0, 12).join(' ').replace(/[,;:]$/, '') + '…' : words.join(' ').replace(/\.$/, '');
 }
 
 function title(name) {
@@ -103,5 +106,35 @@ for (const [group, names] of [...groups].sort(([a], [b]) => a.localeCompare(b)))
   lines.push('## ' + group, ...[...names].sort().map(installEntry), '');
 }
 lines.push('-->', '');
-writeFileSync(join(root, 'INDEX.md'), lines.join('\n'));
-console.log('myskills-index: wrote INDEX.md (' + paths.size + ' skills)');
+writeFileSync(join(root, 'SKILL-INDEX.md'), lines.join('\n'));
+console.log('myskills-index: wrote SKILL-INDEX.md (' + paths.size + ' skills)');
+
+// SKILL-CATALOG.md: full descriptions for skill-router. Core skills load everywhere and
+// upkeep skills work only inside MySkills, so both stay out.
+const skipped = new Set([...(groups.get('skills/core-skills/') || []), ...JSON.parse(read('tools/catalog-skip.json'))]);
+for (const name of skipped) if (!paths.has(name)) throw new Error('Unknown skill in catalog skip list: ' + name);
+function arrival(path) {
+  if (existsSync(join(root, path, 'install.md'))) return 'command: `' + read(join(path, 'install.md')).trim() + '`';
+  if (existsSync(join(root, path, 'upstream.json'))) return 'pointer: `' + path + '`';
+  return 'folder: `' + path + '`';
+}
+const catalog = ['# MySkills skill catalog', '', '<!-- written by tools/myskills-index.mjs -->',
+  'Every skill except core and MySkills upkeep skills: name, how it arrives, full description.',
+  'Folder: copy it. Pointer: its SKILL.md links the upstream folder at a fixed commit. Command: run it.', ''];
+const byFolder = new Map();
+for (const [name, path] of paths) {
+  if (skipped.has(name)) continue;
+  if (!byFolder.has(dirname(path))) byFolder.set(dirname(path), []);
+  byFolder.get(dirname(path)).push([name, path]);
+}
+let listed = 0;
+for (const folder of [...byFolder.keys()].sort()) {
+  catalog.push('## ' + folder, '');
+  for (const [name, path] of byFolder.get(folder).sort(([a], [b]) => a.localeCompare(b))) {
+    catalog.push('- **' + name + '** · ' + arrival(path), '  ' + fullDescription(name, path));
+    listed++;
+  }
+  catalog.push('');
+}
+writeFileSync(join(root, 'SKILL-CATALOG.md'), catalog.join('\n'));
+console.log('myskills-index: wrote SKILL-CATALOG.md (' + listed + ' skills)');

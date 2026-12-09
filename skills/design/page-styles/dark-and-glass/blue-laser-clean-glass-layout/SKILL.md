@@ -1,6 +1,6 @@
 ---
 name: blue-laser-clean-glass-layout
-description: "Blue lighting and glass surfaces."
+description: "Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboard structure."
 ---
 
 # blue-laser-clean-glass-layout

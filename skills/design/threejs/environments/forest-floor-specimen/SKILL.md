@@ -1,6 +1,6 @@
 ---
 name: forest-floor-specimen
-description: "Procedural ferns, moss, soil, stones and wind."
+description: "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section."
 ---
 
 # forest-floor-specimen
