@@ -1,0 +1,43 @@
+{
+  "skills": [
+    {
+      "folder": "liquid-glass",
+      "repo": "bilalgursen/liquid-glass",
+      "path": "skills/liquid-glass",
+      "commit": "54339a38f2c8df4fd52243ece1e813cc4eeeaa86",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "refract-liquid-glass",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/ui/refract-liquid-glass",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "refract-rain-glass",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/refract-rain-glass",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

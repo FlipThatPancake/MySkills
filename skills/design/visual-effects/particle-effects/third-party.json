@@ -1,0 +1,82 @@
+{
+  "skills": [
+    {
+      "folder": "add-shader-cursor-trail",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/add-shader-cursor-trail",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "ambient-section-particles",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/ambient-section-particles",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "build-interactive-particle-trail",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-interactive-particle-trail",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "pointer-trail-emitter",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/pointer-trail-emitter",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "pollen-pointer-trail",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/pollen-pointer-trail",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "shaders-cursor-ripples",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/shaders-cursor-ripples",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

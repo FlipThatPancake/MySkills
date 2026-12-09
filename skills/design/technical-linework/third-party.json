@@ -10,6 +10,32 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "hairline-adopt",
+      "repo": "lucasmarkes/hairline",
+      "path": "skills/hairline-adopt",
+      "commit": "37d2e78dcb333ab30c3338e28ed4a690364ea014",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "hairline-create",
+      "repo": "lucasmarkes/hairline",
+      "path": "skills/hairline-create",
+      "commit": "37d2e78dcb333ab30c3338e28ed4a690364ea014",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

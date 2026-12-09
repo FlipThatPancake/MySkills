@@ -21,8 +21,7 @@ Thread-only until the user says to keep it:
 - Cloud container: install into `~/.claude/skills/<name>/`. It loads live, stays out of the repo and ends with the container.
 - User's own computer: its `~/.claude/skills` reaches every session there, so put the skill in a temporary folder and read its SKILL.md from there.
 - Folder: fetch only that folder from MySkills `main` (sparse checkout).
-- Upstream: fetch that folder at the linked commit.
-- Command: in the cloud add `-g`; on the user's computer run it from the temporary folder.
+- Command (setup beyond files): in the cloud add `-g`; on the user's computer run it from the temporary folder.
 - Keep it: install into the project with add-skill.
 
 Check: each pick's SKILL.md opens where it was put, and was read before use.

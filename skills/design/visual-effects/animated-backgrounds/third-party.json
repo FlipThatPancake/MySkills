@@ -1,0 +1,82 @@
+{
+  "skills": [
+    {
+      "folder": "atmosphere-background",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/atmosphere-background",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "background-grid-webgl",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/background-grid-webgl",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "corner-lasers",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/corner-lasers",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "dither-background",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/dither-background",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "falling-leaves",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/falling-leaves",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "webgl-laser",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/webgl-laser",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

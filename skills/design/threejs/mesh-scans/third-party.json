@@ -1,0 +1,82 @@
+{
+  "skills": [
+    {
+      "folder": "3d-survey-scan",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-survey-scan",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "build-point-cloud-scan",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-point-cloud-scan",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "build-wireframe-scan-reveal",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-wireframe-scan-reveal",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "project-scan-ui",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/project-scan-ui",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "project-surface-dot-grids",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/project-surface-dot-grids",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-mesh-survey",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-mesh-survey",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

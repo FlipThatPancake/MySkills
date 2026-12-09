@@ -64,6 +64,32 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "motion-prompt",
+      "repo": "showheyohtaki/motion-prompt",
+      "path": "skills/motion-prompt",
+      "commit": "258f5f35016d1e2104aac9201f24df7a521cbe52",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "transitions-dev",
+      "repo": "Jakubantalik/transitions.dev",
+      "path": "skills/transitions-dev",
+      "commit": "9f8db05e4df868e45392defb0e5a4a1cf75693c7",
+      "license": "Transitions.dev license (free to use; no republishing the collection as a competing library)",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

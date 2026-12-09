@@ -7,6 +7,71 @@
       "commit": "0e181866f095b5f06d005133876e926515390d95",
       "license": "MIT",
       "output": "threejs"
+    },
+    {
+      "folder": "3d-construction-sequence",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-construction-sequence",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-high-poly-models",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-high-poly-models",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "build-threejs-scroll-worlds",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-threejs-scroll-worlds",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "model-procedural-3d-cars",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/game-development/model-procedural-3d-cars",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "threejs-scene",
+      "repo": "Moh4696/open-3d-skills",
+      "path": "skills/threejs-scene",
+      "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

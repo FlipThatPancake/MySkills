@@ -1,0 +1,30 @@
+{
+  "skills": [
+    {
+      "folder": "design-motion-for-shot-transitions",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/design-motion-for-shot-transitions",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "direct-procedural-short-films",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/direct-procedural-short-films",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "skills": [
+    {
+      "folder": "hover-particle-dissolve",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/hover-particle-dissolve",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "ride-particles-and-clouds",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/ride-particles-and-clouds",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

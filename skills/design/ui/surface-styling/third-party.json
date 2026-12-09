@@ -43,6 +43,58 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "beam-glow-states",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/beam-glow-states",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "corner-diagonals",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/corner-diagonals",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "gradient-border-flashlight",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/gradient-border-flashlight",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "liquid-metal-border",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/liquid-metal-border",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

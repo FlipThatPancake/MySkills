@@ -1,0 +1,82 @@
+{
+  "skills": [
+    {
+      "folder": "illustration-halftone-line",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-halftone-line",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-ink-sketch",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-ink-sketch",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-isometric-mono",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-isometric-mono",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-line-interior",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-line-interior",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-one-line",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-one-line",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-outlined-cartoon",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-outlined-cartoon",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}
