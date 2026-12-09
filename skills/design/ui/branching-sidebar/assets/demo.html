@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- Contents: fixture styles, grouped sidebar, anchor targets. -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field guide sidebar</title>
+<link rel="stylesheet" href="sidebar.css">
+<script src="sidebar.js" defer></script>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f8faf7;
+    color: #1f2926;
+    font: 1rem/1.6 system-ui, sans-serif;
+  }
+
+  .guide {
+    display: grid;
+    grid-template-columns: 13.75rem minmax(0, 1fr);
+    gap: clamp(2rem, 7vw, 6rem);
+    width: min(58rem, 100% - 3rem);
+    margin: auto;
+  }
+
+  aside {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: auto;
+    padding: 1rem 0;
+  }
+
+  aside nav {
+    margin-block: auto;
+  }
+
+  main section {
+    min-height: 72vh;
+    padding: 3rem 0;
+    border-bottom: 1px solid #dfe6e1;
+    scroll-margin-top: 1rem;
+  }
+
+  h1, h2 { margin: 0; font: 400 clamp(2rem, 6vw, 3.25rem)/1.1 Georgia, serif; }
+  main p { max-width: 34ch; color: #58645e; }
+
+  @media (max-width: 42rem) {
+    .guide { grid-template-columns: 1fr; gap: 0; }
+    aside { position: static; height: auto; }
+  }
+</style>
+<div class="guide">
+  <aside>
+    <nav class="section-rail" data-section-rail aria-label="Field guide sections">
+      <div class="section-rail__group">
+        <p class="section-rail__label">
+          <span class="section-rail__icon" aria-hidden="true"></span>
+          Plan the route
+        </p>
+        <ul class="section-rail__links">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#map">Read the map</a></li>
+          <li><a href="#weather">Check the weather</a></li>
+          <li><a href="#gear">Pack your gear</a></li>
+        </ul>
+      </div>
+      <div class="section-rail__group" style="--rail-accent: #a05730">
+        <p class="section-rail__label">
+          <span class="section-rail__icon" aria-hidden="true" style="border-radius:50%"></span>
+          On the trail
+        </p>
+        <ul class="section-rail__links">
+          <li><a href="#pace">Set your pace</a></li>
+          <li><a href="#crossings">Choose a crossing with a clear exit</a></li>
+          <li><a href="#return">Plan the return</a></li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+  <main>
+    <section id="overview"><h1>Field guide</h1><p>Plan a route you can finish in daylight and leave room for a change in the weather.</p></section>
+    <section id="map"><h2>Read the map</h2><p>Mark turnoffs, water sources and places where the trail meets a road.</p></section>
+    <section id="weather"><h2>Check the weather</h2><p>Check the forecast for the highest and most exposed part of the route.</p></section>
+    <section id="gear"><h2>Pack your gear</h2><p>Keep the layers and water you expect to reach for near the top of your pack.</p></section>
+    <section id="pace"><h2>Set your pace</h2><p>Start at a pace you can hold while carrying your pack uphill.</p></section>
+    <section id="crossings"><h2>Choose a crossing</h2><p>Look at the approach and the exit before choosing where to cross.</p></section>
+    <section id="return"><h2>Plan the return</h2><p>Pick a time to turn around and tell someone when you expect to be back.</p></section>
+  </main>
+</div>
