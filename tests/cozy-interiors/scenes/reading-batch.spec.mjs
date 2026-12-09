@@ -1,6 +1,6 @@
 // The Reading corner batch, close up: PART=seats|seats2|lamps|small|shelf node reading-batch.spec.mjs; snap.mjs reading-batch.json out.png sheet 1500 800 (TX, DD env: view target x, distance).
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const PART = process.env.PART || 'seats', W = 5200;
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, W, 3200] });
 a.wall('back', [0, 0], 0, W, []);

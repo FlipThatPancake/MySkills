@@ -1,6 +1,6 @@
 // The Home office batch, close up: PART=desks|lamps|screens|small|files|wall node office-batch.spec.mjs; snap.mjs office-batch.json out.png sheet 1500 800 (TX, DD, TY env: view target x, distance, height).
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const PART = process.env.PART || 'desks', W = 5200;
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, W, 3200] });
 a.wall('back', [0, 0], 0, W, []);

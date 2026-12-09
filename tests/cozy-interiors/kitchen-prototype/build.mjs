@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // node build.mjs → kitchen-scene.html and shell-test.html next to this file: the original corner kitchen (test fixture), one self-contained page each.
 // Markers in src/index.html: <!-- @inline:file.css|.js --> (wrapped in <style>/<script>), <!-- @bundle:main.js -->
-// (esbuild bundles its imports, which reach into skills/threejs/cozy-interiors/scene/src), @asset:path (a base64 data URI, inside the inlined CSS too) and @build:datetime.
+// (esbuild bundles its imports, which reach into skills/design/threejs/environments/cozy-interiors/scene/src), @asset:path (a base64 data URI, inside the inlined CSS too) and @build:datetime.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { execSync } from 'node:child_process';

@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {
+      "folder": "3d-retina-resolution",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-retina-resolution",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "relight-painted-surfaces",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/relight-painted-surfaces",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

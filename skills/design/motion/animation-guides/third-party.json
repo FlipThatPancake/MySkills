@@ -1,0 +1,69 @@
+{
+  "skills": [
+    {
+      "folder": "vendor/gsap-skills",
+      "repo": "greensock/gsap-skills",
+      "path": "skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "output": "gsap-skills"
+    },
+    {
+      "folder": "vendor/motion",
+      "repo": "motiondivision/ai-kit",
+      "path": "skills",
+      "commit": "293de53a125d2f1626a5a315fe33d99b0b5349a6",
+      "license": "MIT (per the motion-ai npm package; the repo has no LICENSE file)",
+      "output": "motion"
+    },
+    {
+      "folder": "vendor/transitions-polish",
+      "repo": "Jakubantalik/transitions.dev",
+      "path": "skills/transitions-polish",
+      "commit": "0216a76779c8832d94ccc70de281a8314280a74a",
+      "license": "Transitions.dev license (free to use; no republishing the collection as a competing library)",
+      "output": "transitions-polish"
+    },
+    {
+      "folder": "animation-vocabulary",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animation-vocabulary",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "choreograph",
+      "repo": "emilkowalski/skills",
+      "path": "skills/choreograph",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "remove-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/remove-animations",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "animation-systems",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/animation-systems",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

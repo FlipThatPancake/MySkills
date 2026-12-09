@@ -1,6 +1,6 @@
 // The Dining batch, close up: PART=table|big|wall node dining-batch.spec.mjs; snap.mjs dining-batch.json out.png sheet 1500 800.
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const PART = process.env.PART || 'table', W = 5200;
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, W, 3600] });
 a.wall('back', [0, 0], 0, W, []);

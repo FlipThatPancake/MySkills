@@ -1,6 +1,6 @@
 // The Living batch on one sheet: node living-batch.spec.mjs; snap.mjs living-batch.json out.png sheet 1500 800
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, 10200, 3600] });
 a.wall('back', [0, 0], 0, 10200, []);
 const row = (z, list) => { let x = 600; for (const [id, asset, params, w = 900, o = {}] of list) { a.put(id, asset, [x, z], 0, { group: 'row', params, ...o }); x += w; } };

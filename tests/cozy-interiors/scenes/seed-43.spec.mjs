@@ -3,7 +3,7 @@
 //  kitchen: one wall, island, hero open shelves and a dresser, window first (fixed), accents stool, herbs, wall shelf with jars, cutting board, utensil crock, 1 plant, signs fallen leaf + table runner + scuffed floor
 //  living: wide-angle, hero two armchairs and a side table, window first + window second, accents book stack, mirror, vase of branches, cushion, floor lamp, record player, gallery wall, 3 plants, piece curtain, signs glasses on book + shoes askew + cloth dropped
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 43, floor: 'plain' });
 
 { // ---------- home office

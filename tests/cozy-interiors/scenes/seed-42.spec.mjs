@@ -3,7 +3,7 @@
 //  reading-corner: wide-angle, hero reading chair + footstool + floor lamp, window first, accents vase of branches, wall shelf, cushion, basket, wall sconce, plant stand, 3 plants, signs folded throw + mug
 //  hallway: one wall, hero coat hooks over a bench, door first, accents stool, bag on a hook, picture, hat on a hook, key bowl, wall sconce, wall clock, 3 plants, signs height chart + fallen leaf
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 42, floor: 'boards' });
 
 { // ---------- living

@@ -1,6 +1,6 @@
 // The Kitchen batch, close up: PART=top|wall|wall2 node kitchen-batch.spec.mjs; snap.mjs kitchen-batch.json out.png sheet 1500 800. top: two rows of worktop pieces; wall, wall2: wall pieces.
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const PART = process.env.PART || 'top', W = 4200;
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, W, 3200] });
 a.wall('back', [0, 0], 0, W, []);

@@ -1,8 +1,8 @@
 // An asset sheet: 8 dealt variants of one base asset on a bare floor, 4 by 2, for looking at close up.
-//   node variants.spec.mjs armchair [seed]  → variants-armchair.json;  node ../../../skills/threejs/cozy-interiors/scene/snap.mjs variants-armchair.json out.png sheet 1400 800
+//   node variants.spec.mjs armchair [seed]  → variants-armchair.json;  node ../../../skills/design/threejs/environments/cozy-interiors/scene/snap.mjs variants-armchair.json out.png sheet 1400 800
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
-import { ASSETS } from '../../../skills/threejs/cozy-interiors/scene/src/library/meta.js';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
+import { ASSETS } from '../../../skills/design/threejs/environments/cozy-interiors/scene/src/library/meta.js';
 const [asset, seed = '7', extra = '{}'] = process.argv.slice(2), m = ASSETS[asset];
 if (!m?.space) { console.log('usage: node variants.spec.mjs <asset with a space> [seed] [json params]; assets: ' + Object.keys(ASSETS).filter((k) => ASSETS[k].space).join(', ')); process.exit(1); }
 const H = new Home({ seed: Number(seed), floor: 'plain' }), small = m.size[0] < 600, step = small ? 650 : Math.max(m.size[0], 700) + 500, rowZ = small ? 700 : Math.max(m.size[1], 500) + (m.size[2] > 1200 ? 1500 : 700);

@@ -1,0 +1,34 @@
+{
+  "skills": [
+    {
+      "folder": "find-animation-opportunities",
+      "repo": "emilkowalski/skills",
+      "path": "skills/find-animation-opportunities",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "improve-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/improve-animations",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "review-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/review-animations",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    }
+  ]
+}

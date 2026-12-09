@@ -1,0 +1,60 @@
+{
+  "skills": [
+    {
+      "folder": "align-diagonal-guides",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/align-diagonal-guides",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "assets/preview.jpg",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "container-lines",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/container-lines",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "framed-grid-layout",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/framed-grid-layout",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "image-first-grid-layout",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/image-first-grid-layout",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "split-layout-technical",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/split-layout-technical",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}
