@@ -1,10 +1,10 @@
 // Test page for the room shell: two rooms (a kitchen with an alcove and a living room) joined by a door, with the view fade (blocking walls fade, edges thin out).
-import * as THREE from '../../../../skills/threejs/cozy-interiors/scene/src/vendor/three/three.module.js';
-import { OrbitControls } from '../../../../skills/threejs/cozy-interiors/scene/src/vendor/three/OrbitControls.js';
-import { createKit } from '../../../../skills/threejs/cozy-interiors/scene/src/kitchen3d.js';
-import { roomShell } from '../../../../skills/threejs/cozy-interiors/scene/src/shell.js';
-import { fridge } from '../../../../skills/threejs/cozy-interiors/scene/src/kitchen/fridge.js';
-import { plant } from '../../../../skills/threejs/cozy-interiors/scene/src/kitchen/plant.js';
+import * as THREE from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/vendor/three/three.module.js';
+import { OrbitControls } from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/vendor/three/OrbitControls.js';
+import { createKit } from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/kitchen3d.js';
+import { roomShell } from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/shell.js';
+import { fridge } from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/kitchen/fridge.js';
+import { plant } from '../../../../skills/design/threejs/environments/cozy-interiors/scene/src/kitchen/plant.js';
 
 const PLAN = {
   height: 2500, thickness: 120,

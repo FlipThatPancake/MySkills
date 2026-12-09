@@ -1,0 +1,15 @@
+{
+  "skills": [
+    {
+      "folder": "vendor/procedural-blender-nodes",
+      "repo": "gokayfem/video-to-blender",
+      "path": "skills/procedural-blender-nodes",
+      "commit": "bfeca3ff77d1468f3f9c6a801342cb6286e3f6b1",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ],
+      "output": "procedural-blender-nodes"
+    }
+  ]
+}

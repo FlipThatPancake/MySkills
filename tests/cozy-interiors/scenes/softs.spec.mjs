@@ -1,6 +1,6 @@
 // A close-up row of the soft things: coat and bag on hooks, shoes, pouf. node softs.spec.mjs; snap.mjs softs.json out.png sheet 1400 800
 import fs from 'node:fs';
-import { Home } from '../../../skills/threejs/cozy-interiors/scene/compose.mjs';
+import { Home } from '../../../skills/design/threejs/environments/cozy-interiors/scene/compose.mjs';
 const H = new Home({ seed: 3, floor: 'plain' }), a = H.area('sheet', 'Sheet', { O: [0, 0], rect: [0, 0, 5200, 1800] });
 a.wall('back', [0, 0], 0, 5200, []);
 a.put('hooks', 'coatHooks', [900, 100], 0, { mount: 'wall', y: 1500, group: 'row' });

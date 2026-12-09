@@ -73,7 +73,11 @@ bring_in() {
 
 run_checks() {
   local bad=0 seen="" c real run
-  for c in skills/*/ship-checks/* .agents/skills/*/ship-checks/* .claude/skills/*/ship-checks/* scripts/ship-checks/*; do
+  local nested=()
+  while IFS= read -r -d '' c; do
+    nested+=("$c")
+  done < <(find skills -type d -name vendor -prune -o -type f -path '*/ship-checks/*' -print0)
+  for c in ${nested[@]+"${nested[@]}"} .agents/skills/*/ship-checks/* .claude/skills/*/ship-checks/* scripts/ship-checks/*; do
     [ -f "$c" ] || continue
     real="$(cd "$(dirname "$c")" && pwd -P)/$(basename "$c")"
     case "$seen" in *"|$real|"*) continue;; esac
@@ -113,7 +117,7 @@ start() {
   rows=$(git for-each-ref --sort=-committerdate --no-merged=origin/main refs/remotes/origin \
     --format='%(refname:short)|%(committerdate:relative)|%(subject)' 2>/dev/null |
     while IFS='|' read -r r when subj; do
-      case "$r" in origin|origin/HEAD|origin/main|"origin/$BR") continue;; esac
+      if [ "$r" = origin ] || [ "$r" = origin/HEAD ] || [ "$r" = origin/main ] || [ "$r" = "origin/$BR" ]; then continue; fi
       echo "  ${r#origin/} — last commit $when: $subj"
     done | sed -n 1,10p)
   [ -n "$rows" ] && printf 'Branches with work not on main yet:\n%s\n' "$rows"

@@ -1,0 +1,15 @@
+{
+  "skills": [
+    {
+      "folder": "technical-wireframe-info-layout",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/technical-wireframe-info-layout",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

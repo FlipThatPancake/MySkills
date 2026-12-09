@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {
+      "folder": "audit-ai-design-slop",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/ui/audit-ai-design-slop",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "no-ai-design-slop",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/ui/no-ai-design-slop",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

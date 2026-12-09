@@ -1,0 +1,15 @@
+{
+  "skills": [
+    {
+      "folder": "add-mouse-driven-orbit",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/add-mouse-driven-orbit",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

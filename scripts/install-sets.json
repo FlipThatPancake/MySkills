@@ -1,0 +1,81 @@
+{
+  "skills/audio/": [
+    "earshot"
+  ],
+  "skills/blender/": [
+    "blend-along",
+    "blender-addon-development",
+    "blender-addons",
+    "blender-assets",
+    "blender-impostor-cards",
+    "blender-talkback",
+    "procedural-blender-nodes"
+  ],
+  "skills/core-skills/": [
+    "add-skill",
+    "grill-me",
+    "icon-box-spacing",
+    "propose-changes",
+    "ship",
+    "talkback",
+    "try-variants",
+    "wait-what",
+    "writing-skills"
+  ],
+  "skills/design-core/": [
+    "design-taste-frontend",
+    "find-icons",
+    "gsap-skills",
+    "motion",
+    "transitions-polish",
+    "animate"
+  ],
+  "skills/design/": [
+    "21st-components",
+    "aceternity",
+    "anatomy",
+    "awwwards",
+    "canvas-ui",
+    "displacement-map-transition",
+    "fonts",
+    "heritage-blueprint",
+    "impeccable",
+    "jury",
+    "lapa-ninja",
+    "magicui",
+    "motion-primitives",
+    "motion-prompt",
+    "octahedral-impostors",
+    "oil-motion",
+    "orev-kit",
+    "prompt-kit",
+    "react-bits",
+    "space-type",
+    "stageshow",
+    "threeui",
+    "transitions-dev",
+    "ui-sdk-setup",
+    "uiverse"
+  ],
+  "skills/threejs/": [
+    "cozy-interiors",
+    "exploded-view",
+    "frame-capture",
+    "glsl-studies",
+    "liquid-glass",
+    "mengto-skills",
+    "mesh3d",
+    "site-check",
+    "threejs",
+    "threejs-assets",
+    "threejs-scene",
+    "threejsai"
+  ],
+  "skills/wechat/": [
+    "wechat-cloudbase",
+    "wechat-devtools",
+    "wechat-devtools-automation",
+    "wechat-docs",
+    "wechat-miniprogram"
+  ]
+}

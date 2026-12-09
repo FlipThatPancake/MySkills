@@ -1,0 +1,56 @@
+{
+  "skills": [
+    {
+      "folder": "animation-performance",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animation-performance",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "break-ui",
+      "repo": "emilkowalski/skills",
+      "path": "skills/break-ui",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "fix-layout-shift",
+      "repo": "emilkowalski/skills",
+      "path": "skills/fix-layout-shift",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "optimize-web-animations",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/optimize-web-animations",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "performance-profiling",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/performance-profiling",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

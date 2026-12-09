@@ -1,0 +1,25 @@
+{
+  "skills": [
+    {
+      "folder": "emil-design-eng",
+      "repo": "emilkowalski/skills",
+      "path": "skills/emil-design-eng",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "skip": [
+        "LICENSE"
+      ]
+    },
+    {
+      "folder": "audit-reference-originality",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/audit-reference-originality",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "LICENSE"
+      ]
+    }
+  ]
+}

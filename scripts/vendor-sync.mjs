@@ -1,19 +1,22 @@
 #!/usr/bin/env node
-// Refreshes the skills built from stored third-party copies (skills/<folder>/vendor/, listed in that folder's third-party.json).
-// Run after update-skills swaps a vendor folder. Every other skill is edited by hand in its own folder.
-//   a vendor folder with its own SKILL.md is copied whole to <top>/<name>;
-//   a vendor folder holding several skills keeps its hand-written <top>/<name>/SKILL.md, and its references/ is rebuilt (one file per member).
-//   node scripts/vendor-sync.mjs
+// Refreshes generated skills from vendor mirrors listed in third-party.json.
 import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync, copyFileSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { scanSkillFolders } from './skill-folders.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const done = [];
-const pairs = readdirSync(join(ROOT, 'skills')).map(t => join('skills', t)).filter(t => existsSync(join(ROOT, t, 'vendor')))
-  .flatMap(t => readdirSync(join(ROOT, t, 'vendor')).map(name => [t, name]));
-for (const [top, name] of pairs) {
-  const src = join(ROOT, top, 'vendor', name), out = join(ROOT, top, name);
+const { categories } = scanSkillFolders(ROOT);
+const pairs = categories.flatMap(path => {
+  const manifest = join(ROOT, path, 'third-party.json');
+  if (!existsSync(manifest)) return [];
+  return JSON.parse(readFileSync(manifest, 'utf8')).skills
+    .filter(entry => entry.output)
+    .map(entry => ({ src: join(ROOT, path, entry.folder), out: join(ROOT, path, entry.output) }));
+});
+for (const { src, out } of pairs) {
+  const name = out.split('/').at(-1);
   if (existsSync(join(src, 'SKILL.md'))) { cpSync(src, out, { recursive: true }); done.push(name); continue; }
   const rdir = join(out, 'references');
   rmSync(rdir, { recursive: true, force: true });
