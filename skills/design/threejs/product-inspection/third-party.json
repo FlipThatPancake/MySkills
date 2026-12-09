@@ -23,7 +23,8 @@
         "demo/**",
         "**/demo.*",
         "**/preview*.jpg",
-        "PROMPT.md"
+        "PROMPT.md",
+        "assets/demo/**"
       ]
     },
     {
