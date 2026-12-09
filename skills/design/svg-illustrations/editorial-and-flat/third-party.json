@@ -1,0 +1,69 @@
+{
+  "skills": [
+    {
+      "folder": "illustration-bold-pop",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-bold-pop",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-flat",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-flat",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-flat-with-black",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-flat-with-black",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-framed-panel",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-framed-panel",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-teal-spot",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-teal-spot",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "skills": [
+    {
+      "folder": "animate-human-and-robot-hands",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/animate-human-and-robot-hands",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "design-spatial-ar-readouts",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/design-spatial-ar-readouts",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

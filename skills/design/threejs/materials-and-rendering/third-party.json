@@ -21,6 +21,110 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "3d-cloth-material",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-cloth-material",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-high-resolution-textures",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-high-resolution-textures",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-metal-material",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-metal-material",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-paper-material",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-paper-material",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-realism-with-dream-loop",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/mac-development/3d-realism-with-dream-loop",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-wood-material",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-wood-material",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "light-photorealistic-threejs-sets",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/light-photorealistic-threejs-sets",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "relight-windblown-portraits",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/relight-windblown-portraits",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

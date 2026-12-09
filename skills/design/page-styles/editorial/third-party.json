@@ -1,0 +1,69 @@
+{
+  "skills": [
+    {
+      "folder": "design-neoclassical-pages",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/design-neoclassical-pages",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "documentary-brutalist-agency",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/documentary-brutalist-agency",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "editorial-tech",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/editorial-tech",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "light-mode-paper-technical",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/light-mode-paper-technical",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "neoclassical-ledger-ui",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/neoclassical-ledger-ui",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

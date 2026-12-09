@@ -20,6 +20,32 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "dream-loop",
+      "repo": "achimala/dream-loop",
+      "path": "",
+      "commit": "9bddb901f7d071cfefdd21e264267c757177a9df",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "jury",
+      "repo": "juliobsz/skills",
+      "path": "jury",
+      "commit": "86a4076e6ce3d4587fded76fbb6919388cfc1d1f",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

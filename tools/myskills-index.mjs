@@ -115,12 +115,11 @@ const skipped = new Set([...(groups.get('skills/core-skills/') || []), ...JSON.p
 for (const name of skipped) if (!paths.has(name)) throw new Error('Unknown skill in catalog skip list: ' + name);
 function arrival(path) {
   if (existsSync(join(root, path, 'install.md'))) return 'command: `' + read(join(path, 'install.md')).trim() + '`';
-  if (existsSync(join(root, path, 'upstream.json'))) return 'pointer: `' + path + '`';
   return 'folder: `' + path + '`';
 }
 const catalog = ['# MySkills skill catalog', '', '<!-- written by tools/myskills-index.mjs -->',
   'Every skill except core and MySkills upkeep skills: name, how it arrives, full description.',
-  'Folder: copy it. Pointer: its SKILL.md links the upstream folder at a fixed commit. Command: run it.', ''];
+  'Folder: copy it. Command: run it.', ''];
 const byFolder = new Map();
 for (const [name, path] of paths) {
   if (skipped.has(name)) continue;

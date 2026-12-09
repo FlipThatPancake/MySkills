@@ -1,0 +1,43 @@
+{
+  "skills": [
+    {
+      "folder": "html-to-interaction-prompts",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/html-to-interaction-prompts",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "url-to-motion-design",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/media/url-to-motion-design",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "video-to-superprompt",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/video-to-superprompt",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

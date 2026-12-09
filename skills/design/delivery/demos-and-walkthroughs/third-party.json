@@ -1,0 +1,82 @@
+{
+  "skills": [
+    {
+      "folder": "html-demo",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/html-demo",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "html-reel",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/media/html-reel",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "landing-page-to-tutorial",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/video-editing/landing-page-to-tutorial",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "long-video-to-short",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/video-editing/long-video-to-short",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "making-of-film",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/video-editing/making-of-film",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "stageshow",
+      "repo": "benjitaylor/skills",
+      "path": "stageshow",
+      "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+      "license": "see the LICENSE in the skill folder",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

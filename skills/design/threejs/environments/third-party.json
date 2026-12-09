@@ -1,0 +1,173 @@
+{
+  "skills": [
+    {
+      "folder": "3d-falling-leaves",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-falling-leaves",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-four-seasons",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-four-seasons",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-sky-rays",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-sky-rays",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-ultra-realistic-water",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-ultra-realistic-water",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "3d-underwater-god-rays",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-underwater-god-rays",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "animate-procedural-birds",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/animate-procedural-birds",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "build-lens-raindrops",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-lens-raindrops",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "forest-floor-specimen",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/forest-floor-specimen",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "interactive-topography",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/interactive-topography",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "light-threejs-backgrounds",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/light-threejs-backgrounds",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "perching-butterfly",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/perching-butterfly",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "vantajs",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/vantajs",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "webgl-landing-steering",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/webgl-landing-steering",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

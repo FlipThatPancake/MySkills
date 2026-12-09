@@ -1,0 +1,56 @@
+{
+  "skills": [
+    {
+      "folder": "bright-green-tech-system-webgl",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/bright-green-tech-system-webgl",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "funky-purple-container-tech",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/funky-purple-container-tech",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "high-contrast-skeuomorphic-clean",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/high-contrast-skeuomorphic-clean",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "tech-green-dark-mode-modern",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/tech-green-dark-mode-modern",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

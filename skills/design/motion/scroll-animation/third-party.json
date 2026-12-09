@@ -10,6 +10,136 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "animation-on-scroll",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/animation-on-scroll",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "cinematic-gsap-lenis-motion-system",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/cinematic-gsap-lenis-motion-system",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "cinematic-scroll-storytelling",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/cinematic-scroll-storytelling",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "gsap-scrolltrigger-storytelling",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/gsap-scrolltrigger-storytelling",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "horizontal-scroll-scenes",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/horizontal-scroll-scenes",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-progress-timeline",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-progress-timeline",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-scrubbed-object-handoff",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-object-handoff",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-scrubbed-visual-sequence",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-visual-sequence",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-scrubbed-word-reveal",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-word-reveal",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-world-storytelling",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-world-storytelling",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

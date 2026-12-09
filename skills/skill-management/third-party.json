@@ -1,0 +1,17 @@
+{
+  "skills": [
+    {
+      "folder": "web-technique-to-skill",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/web-technique-to-skill",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

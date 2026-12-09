@@ -1,0 +1,43 @@
+{
+  "skills": [
+    {
+      "folder": "browser-video-recording",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/browser-video-recording",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "frame-capture",
+      "repo": "Moh4696/open-3d-skills",
+      "path": "skills/frame-capture",
+      "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "stitched-full-page-capture",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/codex/stitched-full-page-capture",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

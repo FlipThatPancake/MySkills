@@ -1,0 +1,108 @@
+{
+  "skills": [
+    {
+      "folder": "blue-laser-clean-glass-layout",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/blue-laser-clean-glass-layout",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "dark-blue-contrasting-clean",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/dark-blue-contrasting-clean",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "dark-glass-clean-layout",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/dark-glass-clean-layout",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "dither-laser-dark-mode",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/dither-laser-dark-mode",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "framed-tech-dark-border-gradient",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/framed-tech-dark-border-gradient",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "glass-dark-mode-clock",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/glass-dark-mode-clock",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "glass-dark-ui",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/glass-dark-ui",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "mesh-gradient-dark-blue-clean",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/mesh-gradient-dark-blue-clean",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "skills": [
+    {
+      "folder": "blue-cloudy-clean-modern",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/blue-cloudy-clean-modern",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "clean-minimal-beige-light-mode",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/clean-minimal-beige-light-mode",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "nested-container-clean-agency",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/nested-container-clean-agency",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "operational-enterprise-ai",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/operational-enterprise-ai",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "orange-clean-paper-saas",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/web-design/orange-clean-paper-saas",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

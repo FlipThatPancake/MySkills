@@ -10,6 +10,32 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "moss-glass-controls",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/ui/moss-glass-controls",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "shade-glass-button-press",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/ui/shade-glass-button-press",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

@@ -10,6 +10,71 @@
         "demo/**",
         "LICENSE"
       ]
+    },
+    {
+      "folder": "3d-orbit-inspect-demo",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-orbit-inspect-demo",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "block-first-person-camera-motion",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/procedural-film/block-first-person-camera-motion",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "control-camera-lenses",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/control-camera-lenses",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "endless-riding-parallax",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/endless-riding-parallax",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "scroll-fisheye-dolly-zoom",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/3d/scroll-fisheye-dolly-zoom",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "skills": [
+    {
+      "folder": "illustration-grainy-gouache",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-grainy-gouache",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-two-colour-brush",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-two-colour-brush",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    },
+    {
+      "folder": "illustration-vintage-emblem",
+      "repo": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-vintage-emblem",
+      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
+      "license": "MIT",
+      "skip": [
+        "demo/**",
+        "**/demo.*",
+        "**/preview*.jpg",
+        "PROMPT.md"
+      ]
+    }
+  ]
+}

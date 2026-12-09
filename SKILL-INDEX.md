@@ -475,26 +475,26 @@ Browse skills by folder. Select a skill to open its files.
 - 21st-components skills/design/ui/component-libraries/21st-components
 - aceternity skills/design/ui/component-libraries/aceternity
 - anatomy npx skills add wheresryan22/anatomy -a claude-code -a codex -y
-- awwwards npx skills add juliobsz/skills --skill awwwards -a claude-code -a codex -y
+- awwwards skills/design/website-planning/awwwards
 - canvas-ui skills/design/visual-effects/canvas-ui
 - displacement-map-transition skills/design/visual-effects/image-effects-and-reveals/displacement-map-transition
 - fonts skills/design/ui/fonts
 - heritage-blueprint npx skills add tanglele110-hash/heritage-blueprint-skill -a claude-code -a codex -y
 - impeccable skills/design/design-review/impeccable (pbakaus/impeccable)
-- jury npx skills add juliobsz/skills --skill jury -a claude-code -a codex -y
+- jury skills/design/design-review/jury
 - lapa-ninja skills/design/website-planning/lapa-ninja
 - magicui skills/design/ui/component-libraries/magicui
 - motion-primitives skills/design/ui/component-libraries/motion-primitives
-- motion-prompt npx skills add showheyohtaki/motion-prompt -a claude-code -a codex -y
+- motion-prompt skills/design/motion/animation-guides/motion-prompt
 - octahedral-impostors skills/design/threejs/materials-and-rendering/octahedral-impostors
 - oil-motion skills/design/motion/animation-guides/oil-motion (oil-oil/oil-motion)
 - orev-kit skills/design/ui/component-libraries/orev-kit
 - prompt-kit skills/design/ui/component-libraries/prompt-kit
 - react-bits skills/design/ui/component-libraries/react-bits
 - space-type skills/design/motion/text-and-marquees/space-type
-- stageshow npx skills add benjitaylor/skills --skill stageshow -a claude-code -a codex -y
+- stageshow skills/design/delivery/demos-and-walkthroughs/stageshow
 - threeui skills/design/threejs/examples-and-techniques/threeui
-- transitions-dev npx skills add Jakubantalik/transitions.dev -a claude-code -a codex -y
+- transitions-dev skills/design/motion/animation-guides/transitions-dev
 - ui-sdk-setup skills/design/ui/buttons-and-menus/ui-sdk-setup
 - uiverse skills/design/ui/component-libraries/uiverse
 
@@ -797,15 +797,15 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/threejs/
 - cozy-interiors skills/design/threejs/environments/cozy-interiors
-- exploded-view npx skills add Moh4696/open-3d-skills --skill exploded-view -a claude-code -a codex -y
-- frame-capture npx skills add Moh4696/open-3d-skills --skill frame-capture -a claude-code -a codex -y
+- exploded-view skills/design/threejs/product-inspection/exploded-view
+- frame-capture skills/design/delivery/browser-capture/frame-capture
 - glsl-studies skills/design/threejs/physics/glsl-studies
-- liquid-glass npx skills add bilalgursen/liquid-glass -a claude-code -a codex -y
+- liquid-glass skills/design/ui/glass/liquid-glass
 - mesh3d skills/design/threejs/examples-and-techniques/mesh3d
-- site-check npx skills add Moh4696/open-3d-skills --skill site-check -a claude-code -a codex -y
+- site-check skills/design/web-testing/site-check
 - threejs skills/design/threejs/scene-building/threejs
 - threejs-assets skills/design/threejs/scene-building/threejs-assets
-- threejs-scene npx skills add Moh4696/open-3d-skills --skill threejs-scene -a claude-code -a codex -y
+- threejs-scene skills/design/threejs/scene-building/threejs-scene
 - threejsai skills/design/threejs/examples-and-techniques/threejsai
 
 ## skills/wechat/
