@@ -25,7 +25,7 @@ function entry(name) {
   return '- ' + name + ' ' + path + (source ? ' (' + source + ')' : '');
 }
 
-const groups = new Map(Object.entries(JSON.parse(read('scripts/install-sets.json'))));
+const groups = new Map(Object.entries(JSON.parse(read('tools/install-sets.json'))));
 const legacyGroups = new Set(groups.keys());
 const bundled = new Set([...groups.values()].flat());
 for (const [name, path] of paths) {
@@ -35,7 +35,7 @@ for (const [name, path] of paths) {
   if (!groups.has(group)) groups.set(group, []);
   groups.get(group).push(name);
 }
-const lines = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs -->',
+const lines = ['# MySkills index', '', '<!-- written by tools/myskills-index.mjs -->',
   'Format: name, then the folder to copy, or the command to run, or the folder and its source in brackets (run the install steps in its SKILL.md instead of copying).', ''];
 for (const [group, names] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
   lines.push('## ' + group, ...[...names].sort().map(entry), '');

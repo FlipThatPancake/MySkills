@@ -35,7 +35,7 @@ The user's "ship to main" is the approval to merge, so do not ask again.
 5. Report the pull request link and whether main has the change.
 
 ## Checks
-Any skill can bring a `ship-checks/` folder, and the project can have its own `scripts/ship-checks/`. Each file there is `.mjs`, `.js`, `.py` or `.sh`. It runs from the project root with `--msg "<commit subject>"` and exits 0 to pass; any other exit stops the commit once every check has run. A check may write files, such as a generated index; they join the commit.
+Any skill can bring a `ship-checks/` folder, and the project can have its own `scripts/ship-checks/` or `tools/ship-checks/`. Each file there is `.mjs`, `.js`, `.py` or `.sh`. It runs from the project root with `--msg "<commit subject>"` and exits 0 to pass; any other exit stops the commit once every check has run. A check may write files, such as a generated index; they join the commit.
 
 ## Guardrails
 - Never force-push.
