@@ -1,6 +1,6 @@
 ---
 name: blender-addons
-description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface, dropping objects onto a surface. Also use when the user names an add-on, or adds or removes one."
+description: "Use when a Blender job could be done by one of the user's installed add-ons instead of a hand-written script: real-world light bulbs, studio lights, physical sky and sun, fog or god rays, oceans, liquid simulation, real-lens cameras, camera rigs and ready-made camera moves, animation layers, hard-surface booleans and sharpening, mirror-to-geometry, loop circles and relaxing, snapping to the ground, instanced arrays, ivy and vines, scattering objects over a surface, blending objects into the ground, damage and destruction (cracks, holes, rubble), untiling textures, packing UVs, wrapping a mesh onto a surface, dropping objects onto a surface. Also use when the user names an add-on, adds or removes one, asks to turn add-ons on or off, or a task needs an add-on that is off."
 ---
 
 # Blender add-ons
@@ -60,7 +60,7 @@ open that card before writing your own script for it: these add-ons bring measur
 
 Run `scripts/check_addons.py` once per session in the target Blender (set `CARDS` to this skill's `cards` folder). It says
 which cards are ready, which add-on versions changed since the card was verified, and which enabled add-ons have no card.
-- If a card's add-on is off, turn it on with `blender-addon-switch`.
+- If a card's add-on is off, turn it on: read [switching.md](switching.md).
 - If the version changed, test the card's command once in a scratch scene before using it on the user's scene.
 
 ## Using an add-on command
@@ -78,6 +78,10 @@ which cards are ready, which add-on versions changed since the card was verified
 ## Dropping objects onto a surface
 
 Use Blender's rigid body: `bpy.ops.rigidbody.object_add()` on the ground with `rigid_body.type = 'PASSIVE'` and on each dropped object with `'ACTIVE'`, step with `scene.frame_set`, then select the dropped objects and run `bpy.ops.rigidbody.bake_to_keyframes(frame_start=1, frame_end=N)`. The bake needs a 3D-view context: wrap it in `bpy.context.temp_override(window=..., area=<VIEW_3D>, region=<WINDOW>, selected_objects=[...])`. Cloth uses the built-in cloth modifier the same way. Check: the objects rest on the ground (a cube's z equals half its height) and carry keyframes.
+
+## Turning add-ons on and off
+
+Add-ons that are off are available. To turn add-ons on or off, read [switching.md](switching.md).
 
 ## Adding or removing an add-on
 

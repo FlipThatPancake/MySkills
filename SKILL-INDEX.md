@@ -27,7 +27,6 @@ Browse skills by folder. Select a skill to open its files.
 
 - [blend-along](skills/design/blender/blend-along) — Plan, build, and revise Blender scenes
 - [blender-addon-development](skills/design/blender/blender-addon-development) — Develop, package, and test Blender add-ons
-- [blender-addon-switch](skills/design/blender/blender-addon-switch) — Turn Blender add-ons on and off on demand
 - [blender-addons](skills/design/blender/blender-addons) — Choose an installed Blender add-on
 - [blender-assets](skills/design/blender/blender-assets) — Find Blender models, materials, and presets
 - [blender-impostor-cards](skills/design/blender/blender-impostor-cards) — Replace distant Blender geometry with image cards
@@ -509,7 +508,6 @@ Browse skills by folder. Select a skill to open its files.
 - elevenlabs-tts skills/design/audio/elevenlabs-tts
 
 ## skills/design/blender/
-- blender-addon-switch skills/design/blender/blender-addon-switch
 - rig-modular-characters skills/design/blender/rig-modular-characters
 
 ## skills/design/delivery/
