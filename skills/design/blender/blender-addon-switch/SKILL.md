@@ -1,11 +1,11 @@
 ---
 name: blender-addon-switch
-description: "Use when a Blender task needs an add-on or extension that is currently off, when the user asks to turn add-ons on or off, or to trim the add-ons Blender loads. Turns them on and off on demand, including an add-on whose job a task needs but is off."
+description: "Use when a Blender task needs an add-on or extension that is currently off, when the user asks to turn add-ons on or off, or to trim the add-ons Blender loads. Turns them on and off on demand."
 ---
 
 # Blender add-on switch
 
-The user keeps rarely used add-ons off. Every installed add-on is yours to turn on when a task calls for it.
+Add-ons that are off are available: turn one on when a task calls for it.
 
 Run `scripts/addon_switch.py` in Blender (`exec(open(PATH).read())`, with PATH set to the script's absolute path). It gives `status()`, `off(*names)`, `on(*names)` and `on_parked()`. A name is a module name, its last part, or the display name.
 

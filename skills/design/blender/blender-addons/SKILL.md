@@ -60,7 +60,7 @@ open that card before writing your own script for it: these add-ons bring measur
 
 Run `scripts/check_addons.py` once per session in the target Blender (set `CARDS` to this skill's `cards` folder). It says
 which cards are ready, which add-on versions changed since the card was verified, and which enabled add-ons have no card.
-- If a card's add-on is off, the user parked it; every card here is available. Turn it on with `blender-addon-switch` (turn it off again only when the user asks), or skip the card and use a script if that skill is not installed.
+- If a card's add-on is off, turn it on with `blender-addon-switch`.
 - If the version changed, test the card's command once in a scratch scene before using it on the user's scene.
 
 ## Using an add-on command
