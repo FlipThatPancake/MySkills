@@ -5,7 +5,7 @@ description: Build liquid glass buttons and panels over a moving scene with wet 
 
 # Refract Rain Glass
 
-![A live scene bends through a beveled edge under a moving film of water.](assets/preview.jpg)
+![A live scene bends through a beveled edge under a moving film of water.](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/refract-rain-glass/assets/preview.jpg)
 
 Use a clean copy of the live scene as the optical source. Keep labels, keyboard focus and hit areas in the DOM above the optical pass.
 

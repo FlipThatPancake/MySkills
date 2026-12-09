@@ -7,7 +7,7 @@ description: Reveal warm dither dots and ASCII marks beneath the pointer on an i
 
 Intersect a small repeating ink plate with a soft pointer-centred aperture. The plate stays fixed while the aperture moves across it. The stable registration makes the marks read as print already present in the picture.
 
-Extracted from the Folvra studio ledger. Open the [working example](demo/index.html) and its [recreation prompt](demo/PROMPT.md).
+Extracted from the Folvra studio ledger. Open the [working example](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/dither-ascii-ink-hover/demo/index.html) and its [recreation prompt](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/dither-ascii-ink-hover/demo/PROMPT.md).
 
 ## Make the plate
 

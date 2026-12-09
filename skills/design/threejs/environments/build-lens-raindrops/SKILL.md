@@ -7,7 +7,7 @@ description: Add camera-space water drops, rain on glass and windshield beads th
 
 Start with a moving scene containing one strong contrast edge, such as a lit sign against a dark wall. A convincing bead bends that edge inside its silhouette. To judge the motion, look at a stationary bead and a runner side by side.
 
-[Watch the lens comparison](assets/demo.mp4) or [inspect the taillight detail](assets/demo.jpg). Both sides use the same recorded game frame. The right side runs the two bundled shaders over it. The lower pair magnifies the same region in each render.
+[Watch the lens comparison](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/game-development/build-lens-raindrops/assets/demo.mp4) or [inspect the taillight detail](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/game-development/build-lens-raindrops/assets/demo.jpg). Both sides use the same recorded game frame. The right side runs the two bundled shaders over it. The lower pair magnifies the same region in each render.
 
 ## Wire the two passes
 

@@ -5,7 +5,7 @@ description: Align vertical guide lines to responsive content edges. Join them w
 
 # Align Diagonal Guides
 
-![Vertical rails follow the content edges and meet mirrored diagonals at small hollow squares.](assets/preview.jpg)
+![Vertical rails follow the content edges and meet mirrored diagonals at small hollow squares.](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/align-diagonal-guides/assets/preview.jpg)
 
 Anchor a small number of guides to elements that already form a grid. Align the first rail to the left edge of the header and lower controls, the last rail to their right edge, and the inner pair to the type or image column.
 

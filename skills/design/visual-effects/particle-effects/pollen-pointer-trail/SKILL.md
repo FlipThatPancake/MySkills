@@ -13,4 +13,4 @@ Use a fixed pool with position, velocity, birth time, lifetime and size. Batch t
 
 Check rapid zigzags, a stationary pointer and leaving across a button. Disable decorative emission under reduced motion and allow touch to scroll the page normally.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open [the interactive study](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/pollen-pointer-trail/demo/index.html) to inspect the technique.

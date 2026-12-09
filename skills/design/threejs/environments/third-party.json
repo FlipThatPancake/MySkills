@@ -76,6 +76,9 @@
         "**/demo.*",
         "**/preview*.jpg",
         "PROMPT.md"
+      ],
+      "keep": [
+        "demo/assets/wagtail.js"
       ]
     },
     {
@@ -128,6 +131,10 @@
         "**/demo.*",
         "**/preview*.jpg",
         "PROMPT.md"
+      ],
+      "keep": [
+        "demo/assets/city.js",
+        "demo/assets/district-light.js"
       ]
     },
     {

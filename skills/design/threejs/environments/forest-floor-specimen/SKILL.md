@@ -13,4 +13,4 @@ Use an orthographic camera for the editorial plate. Fit both width and height in
 
 Inspect from the side and below. Check the fern silhouette at phone scale, restore a still pose under reduced motion, and wake the renderer only while the specimen is visible or its selected stage has changed.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open [the interactive study](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/forest-floor-specimen/demo/index.html) to inspect the technique.

@@ -5,7 +5,7 @@ description: Add a pointer-driven flashlight across card groups that lights both
 
 # Gradient border flashlight
 
-Use one pointer as the light source for a whole group or page. In a gap, the two facing borders should catch the same light. The [working example](demo/index.html) includes functional disclosures so you can check hit testing.
+Use one pointer as the light source for a whole group or page. In a gap, the two facing borders should catch the same light. The [working example](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/gradient-border-flashlight/demo/index.html) includes functional disclosures so you can check hit testing.
 
 ## Build the layers
 

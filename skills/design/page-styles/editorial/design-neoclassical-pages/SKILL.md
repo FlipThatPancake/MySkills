@@ -19,6 +19,6 @@ Use an oversized, tightly spaced sans heading for the chapter, a book serif for 
 
 Let the horizon and subject carry one side of the image. Place the interface over a quiet area on the other side, using a solid enough surface that every account figure remains readable. Use native buttons and visible keyboard focus. Below the width where the panel covers the subject, let it join the normal flow. Check the arrangement at 320px, at desktop width and with increased text size.
 
-Open [the harbor ledger](demo/index.html). Change the quarter and compare the label, date and balance. The responsive example uses a single harbor plate, fine sepia rules, real buttons and selectable text.
+Open [the harbor ledger](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/design-neoclassical-pages/demo/index.html). Change the quarter and compare the label, date and balance. The responsive example uses a single harbor plate, fine sepia rules, real buttons and selectable text.
 
-![Preview of Neoclassical UI](demo/preview.jpg)
+![Preview of Neoclassical UI](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/design-neoclassical-pages/demo/preview.jpg)

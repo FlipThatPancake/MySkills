@@ -17,4 +17,4 @@ Keep the camera pose, focal length, focus distance and aperture as separate cont
 
 ## Check the image
 
-[Open the lens study](demo/index.html). Switch from 24 to 58 mm without moving the camera. The nearby twig grows against the sensor while its alignment with the distant marker holds. Shift focus from the twig to the far trees and back. Check that the sharp band follows the selected distance at both lens settings. Try a different frame aspect and inspect the output at native resolution. Run `node references/check-lens.cjs` for the projection and blur checks.
+[Open the lens study](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/control-camera-lenses/demo/index.html). Switch from 24 to 58 mm without moving the camera. The nearby twig grows against the sensor while its alignment with the distant marker holds. Shift focus from the twig to the far trees and back. Check that the sharp band follows the selected distance at both lens settings. Try a different frame aspect and inspect the output at native resolution. Run `node references/check-lens.cjs` for the projection and blur checks.

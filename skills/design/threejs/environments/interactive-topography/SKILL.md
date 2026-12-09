@@ -5,7 +5,7 @@ description: Create thin elevation contours for a historical map and a raised re
 
 # Interactive topography
 
-Saltmere uses contours in two ways. The history map locates years along a route. Field Access shows the landform in relief and sends a disturbance across the background on press. Build both from one reproducible height field. Switch views in the [runnable atlas](demo/index.html).
+Saltmere uses contours in two ways. The history map locates years along a route. Field Access shows the landform in relief and sends a disturbance across the background on press. Build both from one reproducible height field. Switch views in the [runnable atlas](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/interactive-topography/demo/index.html).
 
 ## Draw the land once
 

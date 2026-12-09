@@ -17,6 +17,6 @@ Pick a species and a world scale before you animate it. A Japanese wagtail reads
 
 ## Try the rig
 
-[Open the perch study](demo/index.html) and switch between Perch and Flight. The [reusable rig](demo/assets/wagtail.js) accepts your existing Three.js namespace. Add `makeWagtail(THREE).bird` to the scene, then call the returned `pose(seconds, flightWeight)` each frame. The weight ranges from folded (0) to open (1). The returned `eyes` are child objects in the animated head space.
+[Open the perch study](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/animate-procedural-birds/demo/index.html) and switch between Perch and Flight. The [reusable rig](demo/assets/wagtail.js) accepts your existing Three.js namespace. Add `makeWagtail(THREE).bird` to the scene, then call the returned `pose(seconds, flightWeight)` each frame. The weight ranges from folded (0) to open (1). The returned `eyes` are child objects in the animated head space.
 
 Pause with the wings half open. Inspect the layering from both sides, then watch where the feet meet the stone during a landing. Back the camera out until the silhouette is small. The long tail and pale wing bars should still identify the wagtail. Compare to the wide and perched shots in [Momiji Creek](https://threeui.com/momiji-creek).

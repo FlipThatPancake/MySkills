@@ -7,7 +7,7 @@ description: Build animated 3D scans from actual mesh topology in Three.js or We
 
 Choose the space the scanner belongs to. A district pulse stays where the player triggered it, even as the camera moves. A character scan stays attached to the turning body. Use a single signed distance to drive the dots, edges and solid surface. The sign tells every pass which side has been scanned.
 
-[Watch the scan demo](assets/demo.mp4) or [inspect its midpoint](assets/demo.jpg). It shows the packaged cage builder on a turning character, followed by the original game’s construction survey.
+[Watch the scan demo](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/game-development/build-point-cloud-scan/assets/demo.mp4) or [inspect its midpoint](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/game-development/build-point-cloud-scan/assets/demo.jpg). It shows the packaged cage builder on a turning character, followed by the original game’s construction survey.
 
 ## Character handoff
 

@@ -5,7 +5,7 @@ description: Animate a laser-like optical scan from a Three.js subject into a gl
 
 # Project Scan UI
 
-![A moving light reveals a panel with a measured stop, timed lettering and directional blur.](assets/preview.jpg)
+![A moving light reveals a panel with a measured stop, timed lettering and directional blur.](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/project-scan-ui/assets/preview.jpg)
 
 Use one clock for the subject's gaze, the light, the panel mask and its lettering. A second CSS timer can leave a bright line floating beyond a finished panel.
 

@@ -17,6 +17,6 @@ Place a soft mask over the ink impression. A dense center and a broken, feathere
 
 On pointer exit, let the ink recede. On a touchscreen, place it at the tap without capturing a scroll gesture. For keyboard users, provide a named control that switches between the two impressions. Render the final state directly for reduced motion. Leave captions, links and controls outside the decorative mask. Verify both tips of the object and the transparent area around it. A rectangular haze usually means the ink layer lost the original alpha.
 
-Inspect [the steel hand](demo/index.html). Move from the wrist to the fingertips, tap a joint, or use **Show ink drawing**.
+Inspect [the steel hand](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/reveal-ink-on-hover/demo/index.html). Move from the wrist to the fingertips, tap a joint, or use **Show ink drawing**.
 
-![Preview of Ink on hover](demo/preview.jpg)
+![Preview of Ink on hover](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/reveal-ink-on-hover/demo/preview.jpg)

@@ -5,7 +5,7 @@ description: Make rain visibly hit buttons, pills and navigation, gather on curv
 
 # Rain on Controls
 
-![Streaks meet the curved rim, then collect, run down the face and drop away.](assets/preview.jpg)
+![Streaks meet the curved rim, then collect, run down the face and drop away.](https://raw.githubusercontent.com/MengTo/Skills/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/rain-on-controls/assets/preview.jpg)
 
 Make each streak supply the water that appears on the control. A separate random splash emitter breaks the illusion when the control moves.
 

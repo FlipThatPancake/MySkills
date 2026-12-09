@@ -30,4 +30,4 @@ Here `t` runs from zero to one on release. Displace the backdrop along the outwa
 
 Use the same clock for the glass, icon, and lettering. A short displacement or split confined to the passing crest keeps the label readable. A fresh tap replaces that button’s previous wave. Under reduced motion, use a static held highlight and immediate state change.
 
-Try an off-center press in the [wave demo](demo/index.html). Test a long hold, a quick double-tap, keyboard activation and pointer cancellation. A release at the left edge should reach the right rim last.
+Try an off-center press in the [wave demo](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/ui/shade-glass-button-press/demo/index.html). Test a long hold, a quick double-tap, keyboard activation and pointer cancellation. A release at the left edge should reach the right rim last.

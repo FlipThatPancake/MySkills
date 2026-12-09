@@ -5,7 +5,7 @@ description: Animate existing Three.js architecture or equipment assembling from
 
 # 3D construction sequence
 
-Make each piece arrive at its designed final transform. In Shinonome Harbour the foundations settle first, market bays and upper floors follow, then the utilities switch on. The wire locates a piece before the material catches the light. Scrub the [working assembly](demo/index.html) to inspect the handoff.
+Make each piece arrive at its designed final transform. In Shinonome Harbour the foundations settle first, market bays and upper floors follow, then the utilities switch on. The wire locates a piece before the material catches the light. Scrub the [working assembly](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/3d-construction-sequence/demo/index.html) to inspect the handoff.
 
 ## Give every piece a stable identity
 

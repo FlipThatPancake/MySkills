@@ -7,7 +7,7 @@ description: Choreograph a reversible scroll handoff between layered illustratio
 
 Measure the giving hand, receiving hand and destination, then calculate every layer from a single normalized scroll position. A shared source and destination make seven separate coins read as the same transferred advance.
 
-Extracted from the Folvra studio ledger. Open the [working example](demo/index.html) and its [recreation prompt](demo/PROMPT.md).
+Extracted from the Folvra studio ledger. Open the [working example](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/scroll-scrubbed-object-handoff/demo/index.html) and its [recreation prompt](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/scroll-scrubbed-object-handoff/demo/PROMPT.md).
 
 ## Register the contact
 

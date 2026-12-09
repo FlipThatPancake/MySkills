@@ -124,6 +124,11 @@
         "**/demo.*",
         "**/preview*.jpg",
         "PROMPT.md"
+      ],
+      "keep": [
+        "demo/assets/flyaways.js",
+        "demo/assets/main.js",
+        "demo/assets/relight.js"
       ]
     }
   ]

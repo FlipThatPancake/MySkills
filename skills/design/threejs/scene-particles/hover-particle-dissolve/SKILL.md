@@ -5,7 +5,7 @@ description: Make a hovered 3D surface break into grains around the actual point
 
 # Hover particle dissolve
 
-In Saltmere, the pointer brushes material off the hero sculpture. The grains retain enough of its silhouette to tell where each piece came from. Use the [torus knot demo](demo/index.html) as a small working example with a different shape. Open it locally and try brushing across an edge, then through a hole.
+In Saltmere, the pointer brushes material off the hero sculpture. The grains retain enough of its silhouette to tell where each piece came from. Use the [torus knot demo](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/hover-particle-dissolve/demo/index.html) as a small working example with a different shape. Open it locally and try brushing across an edge, then through a hole.
 
 ## Build the handoff
 

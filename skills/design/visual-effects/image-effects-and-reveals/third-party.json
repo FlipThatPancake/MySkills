@@ -48,6 +48,9 @@
         "**/demo.*",
         "**/preview*.jpg",
         "PROMPT.md"
+      ],
+      "keep": [
+        "demo/assets/painted-drawings.js"
       ]
     },
     {

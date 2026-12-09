@@ -10,7 +10,7 @@ Compose the scene around a reserved area for the headline. Use depth to shape th
 ## Compose from the type outward
 
 1. Lay out real HTML text and buttons at desktop and mobile widths first. Mark the full bounding box including focus rings. Start with a 44% copy column inset 6% on desktop. Move the copy above the subject on mobile.
-2. Place a decorative canvas behind it in an isolated stacking context. Give the canvas `pointer-events: none` and listen on its parent. Set a matching still as the background until the first successful render. The [example layout](demo/index.html) keeps text independent of the renderer.
+2. Place a decorative canvas behind it in an isolated stacking context. Give the canvas `pointer-events: none` and listen on its parent. Set a matching still as the background until the first successful render. The [example layout](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/light-threejs-backgrounds/demo/index.html) keeps text independent of the renderer.
 3. Place crisp signs and dark foreground structures on the far edge. Use middle-distance wires, a train or an awning to reveal parallax. Recede into pale distant blocks around the vanishing point. Use instancing for repeated windows and railings. The [city module](demo/assets/city.js) shows the scene layout and the render loop. This technique assumes real depth layers. A sky-only scene can use a simpler gradient and clouds.
 
 ## Shape the light
@@ -29,6 +29,6 @@ Inspect the whole text box with the camera at both extremes and with moving geom
 
 ## Run the example
 
-From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](demo/preview.jpg) and [recreation prompts](demo/PROMPT.md).
+From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/light-threejs-backgrounds/demo/preview.jpg) and [recreation prompts](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/light-threejs-backgrounds/demo/PROMPT.md).
 
 Adapted from the Stillhertz landing page. Keep the host project's typography, subject and layout. Bring over only the relevant technique. The sample is a single page. For a routed application, cancel animation frames, remove listeners, disconnect observers and dispose GPU resources on unmount.
