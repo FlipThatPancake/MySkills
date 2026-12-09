@@ -1,6 +1,6 @@
 # MySkills index
 
-<!-- written by scripts/myskills-index.mjs -->
+<!-- written by tools/myskills-index.mjs -->
 Format: name, then the folder to copy, or the command to run, or the folder and its source in brackets (run the install steps in its SKILL.md instead of copying).
 
 ## skills/audio/
