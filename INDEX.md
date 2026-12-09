@@ -54,6 +54,7 @@ Format: name, then the folder to copy, or the command to run, or the folder and 
 - octahedral-impostors skills/design/octahedral-impostors
 - oil-motion skills/design/oil-motion (oil-oil/oil-motion)
 - orev-kit skills/design/orev-kit
+- pick-ui-library skills/design/pick-ui-library
 - prompt-kit skills/design/prompt-kit
 - react-bits skills/design/react-bits
 - space-type skills/design/space-type
