@@ -1,6 +1,6 @@
 # MySkills index
 
-<!-- written by scripts/myskills-index.mjs -->
+<!-- written by tools/myskills-index.mjs -->
 Browse skills by folder. Select a skill to open its files.
 
 ## [Core Skills](skills/core-skills)

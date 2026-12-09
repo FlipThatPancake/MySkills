@@ -25,7 +25,7 @@ function installEntry(name) {
   return '- ' + name + ' ' + path + (source ? ' (' + source + ')' : '');
 }
 
-const groups = new Map(Object.entries(JSON.parse(read('scripts/install-sets.json'))));
+const groups = new Map(Object.entries(JSON.parse(read('tools/install-sets.json'))));
 const legacyGroups = new Set(groups.keys());
 const bundled = new Set([...groups.values()].flat());
 for (const [name, path] of paths) {
@@ -35,7 +35,7 @@ for (const [name, path] of paths) {
   if (!groups.has(group)) groups.set(group, []);
   groups.get(group).push(name);
 }
-const summaries = JSON.parse(read('scripts/index-summaries.json'));
+const summaries = JSON.parse(read('tools/index-summaries.json'));
 for (const name of Object.keys(summaries)) {
   if (!paths.has(name)) throw new Error('Unknown skill in index summaries: ' + name);
 }
@@ -66,7 +66,7 @@ function title(name) {
   return name.split('-').map(word => spellings[word] || word[0].toUpperCase() + word.slice(1)).join(' ');
 }
 
-const lines = ['# MySkills index', '', '<!-- written by scripts/myskills-index.mjs -->',
+const lines = ['# MySkills index', '', '<!-- written by tools/myskills-index.mjs -->',
   'Browse skills by folder. Select a skill to open its files.', ''];
 
 const folderEntries = new Map();

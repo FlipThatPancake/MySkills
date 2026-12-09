@@ -22,7 +22,7 @@ Target: the repo the user names; if this session can't reach it, ask the user to
 - Record the MySkills commit in the project's lock file or sync list; if it has none, in `skills/myskills-source.txt`.
 
 ## Make threads read them
-- Copy `scripts/skill-index.mjs` and `scripts/ship-checks/skill-index.sh` into the target, then run the script to write `.agents/skills/index.md`.
+- Run `node skills/ship/scripts/skill-index.mjs` from the target root to write `.agents/skills/index.md`. The installed ship skill regenerates it on each ship.
 - `AGENTS.md` holds: "When a skill in `.agents/skills/index.md` fits the task, or the user names one, read its `SKILL.md` and follow it."
   If the file is missing, create it with only that line; if it exists, add the line and change nothing else.
 - Root `CLAUDE.md` holds `@AGENTS.md` and `@.agents/skills/index.md`.

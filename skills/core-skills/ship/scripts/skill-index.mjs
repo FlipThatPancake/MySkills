@@ -2,12 +2,12 @@
 // Writes .agents/skills/index.md: one line per skill in .agents/skills/ (name, description, SKILL.md path).
 // A skill loads in this repo when .agents/skills/ holds it or a link to it; nothing else is scanned.
 // CLAUDE.md imports it so sessions and threads that load no skills themselves still see them.
-//   node scripts/skill-index.mjs
+//   node skills/ship/scripts/skill-index.mjs
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = process.cwd();
 const SHARED = '.agents/skills';
 
 const field = (text, key) => {
@@ -25,5 +25,5 @@ const lines = found.map(({ n, file }) => {
   return `- \`${n}\`: ${field(text, 'description')} \`${SHARED}/${n}/SKILL.md\``;
 });
 writeFileSync(join(ROOT, SHARED, 'index.md'),
-  ['# Skills', '', '<!-- written by scripts/skill-index.mjs -->', ...lines, ''].join('\n'));
+  ['# Skills', '', '<!-- written by the ship skill index generator -->', ...lines, ''].join('\n'));
 console.log(`skill-index: wrote ${SHARED}/index.md (${names.length} skills)`);

@@ -77,7 +77,7 @@ run_checks() {
   while IFS= read -r -d '' c; do
     nested+=("$c")
   done < <(find skills -type d -name vendor -prune -o -type f -path '*/ship-checks/*' -print0)
-  for c in ${nested[@]+"${nested[@]}"} .agents/skills/*/ship-checks/* .claude/skills/*/ship-checks/* scripts/ship-checks/*; do
+  for c in ${nested[@]+"${nested[@]}"} .agents/skills/*/ship-checks/* .claude/skills/*/ship-checks/* scripts/ship-checks/* tools/ship-checks/*; do
     [ -f "$c" ] || continue
     real="$(cd "$(dirname "$c")" && pwd -P)/$(basename "$c")"
     case "$seen" in *"|$real|"*) continue;; esac
