@@ -29,6 +29,6 @@ Click a recognizable edge such as the glasses. It should bend as the dots pass a
 
 ## Run the example
 
-From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/create-photo-grid-ripples/demo/preview.jpg) and [recreation prompts](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/create-photo-grid-ripples/demo/PROMPT.md).
+Open the [upstream demo source](https://github.com/MengTo/Skills/tree/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/web-design/create-photo-grid-ripples/demo) to inspect the technique.
 
 Adapted from the Stillhertz landing page. Keep the host project's typography, subject and layout. Bring over only the relevant technique. The sample is a single page. For a routed application, cancel animation frames, remove listeners, disconnect observers and dispose GPU resources on unmount.
