@@ -309,6 +309,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ### [UI](skills/design/ui)
 
+- [branching-sidebar](skills/design/ui/branching-sidebar) — Use when a docs sidebar or table of contents should track the…
 - [find-icons](skills/design/ui/find-icons) — Choose icons, logos, and emoji
 - [fonts](skills/design/ui/fonts) — Choose and pair typefaces
 - [icon-box-spacing](skills/design/ui/icon-box-spacing) — Align icons and text inside interface controls
@@ -709,6 +710,7 @@ Browse skills by folder. Select a skill to open its files.
 - ride-particles-and-clouds skills/design/threejs/scene-particles/ride-particles-and-clouds
 
 ## skills/design/ui/
+- branching-sidebar skills/design/ui/branching-sidebar
 - number-details skills/design/ui/number-details
 
 ## skills/design/ui/buttons-and-menus/
