@@ -31,14 +31,29 @@ A domain workflow can be valuable: one algebra step at a time may be essential t
 - Give an exception its own "if" line. "X unless it matters" invites the agent to argue its way out.
 - Match strictness to the consequence of getting that part wrong. Keep exact steps or schemas when necessary; leave judgment where several methods work.
 - End a step with a check the agent can verify ("every changed file named", not "understood").
-- Use complete sentences and consistent terms. Remove generic advice, duplication, and rules whose original reason no longer applies. State the rule, not the story of how it arose; add half a sentence of why only where the rule would look arbitrary.
+- Structure: Prefer `label: instruction` for independent rules, tables for comparisons, and numbered steps when order matters.
+- Prose: Use short paragraphs to explain a mechanism, dependency, or tradeoff.
+- Precision: Preserve conditions, exceptions, units, and required outputs when shortening.
+- Editing: Keep terms consistent and remove generic advice, duplication, and rules whose reason no longer applies.
+- Rationale: State the rule directly and explain why only where it would otherwise look arbitrary.
+- Decision questions: Ask what the agent needs to notice, then state how the answer changes its action.
+- Keep those questions internal unless the answer belongs in the requested output.
+- Organization: Choose the body's structure from the skill's job, using the patterns reference when useful.
+- Sections: Include only sections that carry useful instructions or knowledge.
+- Revision: Preserve an existing structure when it serves the task well.
 - Prefer a well-known term over a sentence that describes it. Leave out what a file or command already shows; write the convention or trap that no file shows.
 - Keep reusable knowledge separate from incidental project names, helpers, and paths. Preserve dependencies the task genuinely requires and identify their prerequisites.
 - When improving an existing skill, preserve useful user preferences and expertise. Treat repeated failure as a reason to examine the cause, not automatically to add another prohibition.
 
 ## Keep the package small and portable
 
-Start with the smallest useful package. Add references for conditional detail, scripts for repeated or fragile operations, and assets for material used in the output. Link resources from the main file with a clear reason to load or run them, never from another resource. A resource over 100 lines opens with a contents list. Keep each rule in one authoritative place.
+- Support: Identify where reusable code, executable checks, or output templates would improve consistency, then supply the useful ones.
+- Delivery: Include the useful support files in the package rather than merely suggesting that a future agent write them.
+- Scope: Respect task-specific limits on scaffolding, testing, and throwaway work.
+- A small textual correction needs only the verification appropriate to that correction.
+- Resources: Link each resource from the main file with a clear reason to load or run it, never from another resource.
+- Length: A resource over 100 lines opens with a contents list.
+- Ownership: Keep each rule in one authoritative place.
 
 Separate the shared procedure from host-specific metadata and capabilities. Do not require one host's tools or assume a portable folder guarantees identical execution. Keep sibling project instructions as a loader for the canonical skill rather than another copy of its workflow.
 
@@ -52,10 +67,13 @@ When assessing benefit, compare representative outcomes with the previous versio
 
 Read only what the task needs:
 
-- [patterns.md](references/patterns.md): choosing between outcome guidance, a conditional rule, a template, and an exact procedure.
-- [evaluation.md](references/evaluation.md): designing an evaluation when the host's normal checks leave a relevant question unanswered.
+- [patterns.md](references/patterns.md): choosing instruction structures, decision questions, reusable code, and templates.
+- [evaluation.md](references/evaluation.md): testing bundled helpers and deciding whether the skill improves outcomes.
 - [platforms.md](references/platforms.md): when the skill must run on more than one host, or a project loads it.
 - [sources.md](references/sources.md): official guidance behind these choices; recheck changing platform details when implementation depends on them.
+- [check_placeholders.py](scripts/check_placeholders.py): after filling a template that uses the required-field convention, run `python3 <skill>/scripts/check_placeholders.py OUTPUT [OUTPUT ...]`.
+  The checker needs Python 3, changes no files, and checks only unfinished required fields.
+- [test_check_placeholders.py](tests/test_check_placeholders.py): after changing the checker, run `python3 -m unittest discover -s <skill>/tests -p 'test_*.py'`.
 
 ## Before showing a draft
 
@@ -63,3 +81,6 @@ Read only what the task needs:
 - Does every line add something the host or always-loaded context lacks?
 - Does each rule say what to do, with any exception on its own "if" line?
 - Did I read each reference whose case applies?
+- What must stay consistent across runs? Supply the appropriate code, template, or check.
+- What still needs judgment? Identify the evidence the reviewer should inspect.
+- What did the checks actually establish? Report that result and leave untested claims explicit.

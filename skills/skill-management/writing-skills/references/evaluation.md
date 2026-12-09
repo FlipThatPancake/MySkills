@@ -2,6 +2,19 @@
 
 Use this reference when a question about the skill remains after the host's normal checks, or when the user requests evaluation. It offers methods, not a mandatory test cycle.
 
+## Test bundled support
+
+- Helpers: Exercise a normal input, a meaningful boundary, and the failure the helper exists to prevent.
+- Fixtures: Use small inputs with independently determined expected results.
+- Failure tests: Verify the diagnostic and exit status as well as the successful output.
+- Templates: Fill one representative instance and check its required fields and structure.
+- Regression: Preserve useful cases that exposed a defect.
+- Execution: Run the checks after changing the corresponding code and report the command and result.
+
+## Separate checks from quality
+
+Package checks establish properties such as valid metadata, available resources, executable helpers, and completed templates. Behavioral evaluation establishes what happens when an agent uses the skill on representative work. Artifact review establishes qualities that the executable checks do not measure. Use evidence appropriate to each claim rather than treating one kind of success as proof of another.
+
 ## Match evidence to the question
 
 | Question | Useful evidence |
