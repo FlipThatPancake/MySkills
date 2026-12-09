@@ -42,7 +42,7 @@ for name in sorted(os.listdir(CARDS)):
     module = head.get("addon", "")
     covered.add(module)
     if module not in enabled:
-        print(f"{name}: add-on not enabled, skip this card")
+        print(f"{name}: add-on is off; turn it on with blender-addon-switch to use this card")
         continue
     ver = installed_version(module)
     tested = head.get("verified", "").rsplit("add-on", 1)[-1].strip()

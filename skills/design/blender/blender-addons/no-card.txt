@@ -29,7 +29,6 @@ bl_ext.user_default.NGonLoopSelect  mouse-started select tool
 Realtime_Materials_Free  asset library, not a tool
 bl_ext.user_default.lazy_decals  asset bundle; needs a node material and panel setup
 bl_ext.user_default.RanTools  asset bundle; exposes no commands
-wd-blender-tools-main  exposes no commands
 bl_ext.user_default.blenderkit  asset library, not a tool
 poliigon-addon-blender  asset library, not a tool
 polyhavenassets-main  asset library, not a tool
