@@ -1,5 +1,5 @@
 ---
-name: ride-particles-and-clouds
+name: travel-through-particles
 description: Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light.
 ---
 

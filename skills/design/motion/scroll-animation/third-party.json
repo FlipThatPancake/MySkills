@@ -1,17 +1,6 @@
 {
   "skills": [
     {
-      "folder": "masked-reveal",
-      "repo": "MengTo/Skills",
-      "path": "agent-skills/web-design/masked-reveal",
-      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
-      "license": "MIT",
-      "skip": [
-        "demo/**",
-        "LICENSE"
-      ]
-    },
-    {
       "folder": "animation-on-scroll",
       "repo": "MengTo/Skills",
       "path": "agent-skills/web-design/animation-on-scroll",
@@ -106,19 +95,6 @@
       "folder": "scroll-scrubbed-visual-sequence",
       "repo": "MengTo/Skills",
       "path": "agent-skills/web-design/scroll-scrubbed-visual-sequence",
-      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
-      "license": "MIT",
-      "skip": [
-        "demo/**",
-        "**/demo.*",
-        "**/preview*.jpg",
-        "PROMPT.md"
-      ]
-    },
-    {
-      "folder": "scroll-scrubbed-word-reveal",
-      "repo": "MengTo/Skills",
-      "path": "agent-skills/web-design/scroll-scrubbed-word-reveal",
       "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
       "license": "MIT",
       "skip": [

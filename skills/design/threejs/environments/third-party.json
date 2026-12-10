@@ -82,19 +82,6 @@
       ]
     },
     {
-      "folder": "build-lens-raindrops",
-      "repo": "MengTo/Skills",
-      "path": "agent-skills/game-development/build-lens-raindrops",
-      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
-      "license": "MIT",
-      "skip": [
-        "demo/**",
-        "**/demo.*",
-        "**/preview*.jpg",
-        "PROMPT.md"
-      ]
-    },
-    {
       "folder": "forest-floor-specimen",
       "repo": "MengTo/Skills",
       "path": "agent-skills/3d/forest-floor-specimen",
