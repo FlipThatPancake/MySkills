@@ -63,7 +63,7 @@ try {
   const sets = JSON.parse(readFileSync(join(root, 'tools/install-sets.json'), 'utf8'));
   const coreSet = sets['skills/core-skills/'];
   if (!Array.isArray(coreSet) || !coreSet.length) throw new Error('Missing core install set');
-  const core = new Set(coreSet);
+  const projectSkills = new Set([...coreSet, 'writing-skills']);
   const { packages } = scanSkillFolders(root);
   const source = new Map();
   for (const path of packages) {
@@ -71,11 +71,11 @@ try {
     if (source.has(name)) throw new Error('Duplicate skill: ' + name);
     source.set(name, path);
   }
-  for (const name of core) {
-    if (!source.has(name)) throw new Error('Unknown core skill: ' + name);
+  for (const name of projectSkills) {
+    if (!source.has(name)) throw new Error('Unknown MySkills discovery skill: ' + name);
     const file = join(root, source.get(name), 'SKILL.md');
     if (!lstatSync(file, { throwIfNoEntry: false })?.isFile()) {
-      throw new Error('Core skill needs a SKILL.md: ' + file);
+      throw new Error('MySkills discovery skill needs a SKILL.md: ' + file);
     }
   }
 
@@ -92,10 +92,10 @@ try {
       if (host === '.agents/skills' && entry.name === 'index.md' && entry.isFile()) continue;
       const path = join(dir, entry.name);
       if (!entry.isSymbolicLink()) throw new Error('Review non-symlink entry: ' + path);
-      const expected = core.has(entry.name) ? relative(dir, join(root, source.get(entry.name))) : null;
+      const expected = projectSkills.has(entry.name) ? relative(dir, join(root, source.get(entry.name))) : null;
       if (readlinkSync(path) !== expected) changes.push({ path, expected, replace: true });
     }
-    for (const name of core) {
+    for (const name of projectSkills) {
       if (entries.some(entry => entry.name === name)) continue;
       changes.push({ path: join(dir, name), expected: relative(dir, join(root, source.get(name))) });
     }
