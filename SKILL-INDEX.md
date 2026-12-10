@@ -312,6 +312,7 @@ Browse skills by folder. Select a skill to open its files.
 ### [UI](skills/design/ui)
 
 - [branching-sidebar](skills/design/ui/branching-sidebar) — Use when a docs sidebar or table of contents should track the…
+- [contour-cutout](skills/design/ui/contour-cutout) — Use when a surface should curve inward around another object, creating a…
 - [find-icons](skills/design/ui/find-icons) — Choose icons, logos, and emoji
 - [fonts](skills/design/ui/fonts) — Choose and pair typefaces
 - [icon-box-spacing](skills/design/ui/icon-box-spacing) — Align icons and text inside interface controls
@@ -420,6 +421,7 @@ Browse skills by folder. Select a skill to open its files.
 - [install-design-skills](skills/skill-management/install-design-skills) — Install or update the design skill bundle
 - [install-threejs-skills](skills/skill-management/install-threejs-skills) — Install or update the Three.js skill bundle
 - [install-wechat-skills](skills/skill-management/install-wechat-skills) — Install or update the WeChat skill bundle
+- [register-myskills-skill](skills/skill-management/register-myskills-skill) — Use when adding a supplied skill to MySkills or creating a skill…
 - [update-skills](skills/skill-management/update-skills) — Check and update vendored third-party skills
 - [web-technique-to-skill](skills/skill-management/web-technique-to-skill) — Turn a visual or interaction technique you already built into a reusable…
 - [writing-skills](skills/skill-management/writing-skills) — Write and revise reusable agent skills
@@ -716,6 +718,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/ui/
 - branching-sidebar skills/design/ui/branching-sidebar
+- contour-cutout skills/design/ui/contour-cutout
 - number-details skills/design/ui/number-details
 
 ## skills/design/ui/buttons-and-menus/
@@ -793,6 +796,7 @@ Browse skills by folder. Select a skill to open its files.
 - install-design-skills skills/skill-management/install-design-skills
 - install-threejs-skills skills/skill-management/install-threejs-skills
 - install-wechat-skills skills/skill-management/install-wechat-skills
+- register-myskills-skill skills/skill-management/register-myskills-skill
 - update-skills skills/skill-management/update-skills
 - web-technique-to-skill skills/skill-management/web-technique-to-skill
 
