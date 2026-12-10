@@ -500,8 +500,6 @@ Folder: copy it. Command: run it.
   Use when a docs sidebar or table of contents should track the current section with a branching line and a dot, as on Hairline’s Skills page.
 - **contour-cutout** · folder: `skills/design/ui/contour-cutout`
   Use when a surface should curve inward around another object, creating a notch or negative-space cutout along an edge or corner.
-- **find-icons** · folder: `skills/design/ui/find-icons`
-  Use when the user asks to find, pick, download or add icons, logos, emoji, 3D or animated icons for a project.
 - **fonts** · folder: `skills/design/ui/fonts`
   Use when choosing typefaces or font pairings for a page, brand or design direction, or when the user names Fontshare or Fontjoy.
 - **number-details** · folder: `skills/design/ui/number-details`
@@ -551,6 +549,13 @@ Folder: copy it. Command: run it.
   Build sharp, draggable liquid-glass panels that bend a live backdrop through a rounded glass lip. Use for scene-aware refraction, responsive rim reflections, and elastic panel motion.
 - **refract-rain-glass** · folder: `skills/design/ui/glass/refract-rain-glass`
   Build liquid glass buttons and panels over a moving scene with wet edges, chromatic refraction, press response and legible HTML labels. Use when the glass must distort real background detail.
+
+## skills/design/ui/icons
+
+- **find-icons** · folder: `skills/design/ui/icons/find-icons`
+  Use when the user asks to find, pick, download or add icons, logos, emoji, 3D or animated icons for a project.
+- **icon-design** · command: `npx skills add Jaksenc/icon-design --skill icon-design -a claude-code -a codex -y`
+  Design, match, align, and audit product icons and custom SVG families.
 
 ## skills/design/ui/surface-styling
 
