@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contour cutout example</title>
+<style>
+  body { margin: 0; padding: 2rem; background: #111820; }
+  svg { display: block; width: min(100%, 600px); height: auto; }
+</style>
+<svg viewBox="0 0 400 200" role="img" aria-labelledby="title">
+  <title id="title">A circular object beside a cutout card</title>
+  <path
+    d="M 2 60
+       C 2 49, 9 46, 18 53
+       C 31 65, 52 65, 64 53
+       C 76 41, 76 22, 65 10
+       C 60 5, 64 2, 76 2
+       H 378 Q 398 2, 398 22
+       V 178 Q 398 198, 378 198
+       H 22 Q 2 198, 2 178 Z"
+    fill="#202f49" stroke="#4d93fa" stroke-width="3"/>
+  <circle cx="43" cy="31" r="17" fill="#4d93fa"/>
+  <path d="M 36 31 l 5 5 l 10 -11" fill="none"
+    stroke="white" stroke-width="3" stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>
+</html>

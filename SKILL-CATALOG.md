@@ -468,6 +468,8 @@ Folder: copy it. Command: run it.
 
 - **branching-sidebar** · folder: `skills/design/ui/branching-sidebar`
   Use when a docs sidebar or table of contents should track the current section with a branching line and a dot, as on Hairline’s Skills page.
+- **contour-cutout** · folder: `skills/design/ui/contour-cutout`
+  Use when a surface should curve inward around another object, creating a notch or negative-space cutout along an edge or corner.
 - **find-icons** · folder: `skills/design/ui/find-icons`
   Use when the user asks to find, pick, download or add icons, logos, emoji, 3D or animated icons for a project.
 - **fonts** · folder: `skills/design/ui/fonts`
