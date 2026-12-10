@@ -2,6 +2,7 @@
 addon: bl_ext.superhivemarket_com.flip_fluids_addon
 name: FLIP Fluids
 status: use
+group: Simulation and destruction
 jobs: liquid simulation, water pouring, splashes, viscous liquids
 beats: a dedicated fluid engine with ready domain, inflow, obstacle and water material setups
 verified: 2026-12-07, Blender 5.3.0, add-on 1.8.9

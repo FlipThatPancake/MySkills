@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.Cinepack_V4
 name: Cinepack
 status: on-demand
+group: Camera
 jobs: ready-made animated camera moves (running, handheld, chaotic, orbit)
 beats: a library of pre-animated camera moves
 verified: 2026-12-04, Blender 5.3.0, add-on 2.3.3

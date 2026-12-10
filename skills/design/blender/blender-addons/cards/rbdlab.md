@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.RBDLab
 name: RBDLab
 status: partial
+group: Simulation and destruction
 jobs: fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes
 beats: cell fracture with ready chunk, ground and rigid-body setup (248 commands)
 verified: 2026-12-07, Blender 5.3.0, add-on 1.7.0

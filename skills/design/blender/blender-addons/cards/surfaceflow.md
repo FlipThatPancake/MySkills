@@ -2,6 +2,7 @@
 addon: bl_ext.superhivemarket_com.surfaceflow
 name: SurfaceFlow
 status: partial
+group: Modelling and hard surface
 jobs: wrap or project a mesh (a decal, label, strip or patch) onto another object's surface
 beats: a ready-made geometry-nodes projection with wrap, flow, offset and smoothing controls
 verified: 2026-12-04, Blender 5.3.0, add-on 1.0.2

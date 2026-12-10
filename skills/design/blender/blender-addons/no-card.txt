@@ -1,40 +1,42 @@
 # Enabled add-ons judged not useful for an agent (2026-12-04). One module per line, then a reason. check_addons.py skips these.
+# A '| group | name | description' tail lists the add-on in the SKILL.md catalog.
 io_anim_bvh  built-in importer; call it directly
 io_curve_svg  built-in importer; call it directly
 io_mesh_uv_layout  built-in exporter
 io_scene_fbx  built-in importer/exporter
 io_scene_gltf2  built-in importer/exporter
 cycles  render engine, not a tool
-pose_library  asset-browser poses, interface
+pose_library  asset-browser poses, interface  | Animation and rigging | Pose Library | save and apply poses
 bl_pkg  extension manager
-node_wrangler  node-editor comfort for people
+node_wrangler  node-editor comfort for people  | Interface | Node Wrangler | node editor shortcuts
 blender_mcp  the agent's own connection
 bl_ext.astra_local.talkback  Talkback has its own skill
-bl_ext.user_default.colorist_pro  asset bundle; command names carry no meaning
+bl_ext.user_default.colorist_pro  asset bundle; command names carry no meaning  | Compositing and presentation | Colorist Pro | color grading asset bundle
 renderbeamer Blender  sends files to an outside render farm; never from an agent
-N-Panel Orchestrator  interface
-bl_ext.blender_org.Coloraide  colour picker interface
-bl_ext.blender_org.font_selector  interface
-bl_ext.user_default.Auto_Highlight_in_Outliner  interface, mouse only
-bl_ext.blender_org.align_tools  native transforms do the same
-bl_ext.blender_org.copy_attributes_menu  native data copy does the same
-bl_ext.blender_org.grease_pencil_tools  mostly mouse tools
-TORigUI  only for TOAnimate rigs
-bl_ext.user_default.graphkit  Graph Editor helpers; set keyframes directly
-bl_ext.user_default.animcopy  Graph Editor helpers
-bl_ext.user_default.keys  Graph Editor helpers
-bl_ext.user_default.delete_static_channels  Graph Editor helper
-bl_ext.user_default.key_selected_objects  native keyframe_insert does the same
-bl_ext.user_default.NGonLoopSelect  mouse-started select tool
-Realtime_Materials_Free  asset library, not a tool
-bl_ext.user_default.lazy_decals  asset bundle; needs a node material and panel setup
-bl_ext.user_default.RanTools  asset bundle; exposes no commands
-bl_ext.user_default.blenderkit  asset library, not a tool
-poliigon-addon-blender  asset library, not a tool
-polyhavenassets-main  asset library, not a tool
-bl_ext.user_default.abo_connect  asset library, not a tool
+N-Panel Orchestrator  interface  | Interface | N-Panel Orchestrator | organise sidebar tabs
+bl_ext.blender_org.Coloraide  colour picker interface  | Interface | Coloraide | advanced color picker
+bl_ext.blender_org.font_selector  interface  | Interface | Font Selector | browse fonts
+bl_ext.user_default.Auto_Highlight_in_Outliner  interface, mouse only  | Interface | Auto Highlight | highlight selection in Outliner
+bl_ext.blender_org.align_tools  native transforms do the same  | Modelling and hard surface | Align Tools | align selected objects
+bl_ext.blender_org.copy_attributes_menu  native data copy does the same  | Modelling and hard surface | Copy Attributes | copy settings between objects
+bl_ext.blender_org.grease_pencil_tools  mostly mouse tools  | Animation and rigging | Grease Pencil Tools | 2D drawing helpers
+TORigUI  only for TOAnimate rigs  | Animation and rigging | TORigUI | controls for TOAnimate rigs
+bl_ext.user_default.graphkit  Graph Editor helpers; set keyframes directly  | Animation and rigging | GraphKit | edit curves in Graph Editor
+bl_ext.user_default.animcopy  Graph Editor helpers  | Animation and rigging | AnimCopy | copy keyframes and easing
+bl_ext.user_default.keys  Graph Editor helpers  | Animation and rigging | Keys | Graph Editor helpers
+bl_ext.user_default.delete_static_channels  Graph Editor helper  | Animation and rigging | Delete Static Channels | remove unused animation channels
+bl_ext.user_default.key_selected_objects  native keyframe_insert does the same  | Animation and rigging | Key Selected Objects | keyframe many objects at once
+bl_ext.user_default.NGonLoopSelect  mouse-started select tool  | Modelling and hard surface | NGon Loop Select | select loops across n-gons
+Realtime_Materials_Free  asset library, not a tool  | Asset libraries | Realtime Materials | ready material library
+bl_ext.user_default.lazy_decals  asset bundle; needs a node material and panel setup  | Texturing, UV and baking | Lazy Decals | decal asset bundle
+bl_ext.user_default.RanTools  asset bundle; exposes no commands  | Modelling and hard surface | RanTools | hard-surface asset bundle
+bl_ext.user_default.blenderkit  asset library, not a tool  | Asset libraries | BlenderKit | online assets and materials
+poliigon-addon-blender  asset library, not a tool  | Asset libraries | Poliigon | online textures and models
+polyhavenassets-main  asset library, not a tool  | Asset libraries | Poly Haven | free HDRIs, textures, models
+bl_ext.user_default.abo_connect  asset library, not a tool  | Asset libraries | ABO Connect | asset connector library
 bl_ext.user_default.surfaceflow  duplicate of the Superhive SurfaceFlow install (same 1.0.2)
-Preview-IT  previews inside the Geometry Node Editor, for people
-Turbo Tools X  speeds up the compositor in the Node Editor for people; render natively
-bl_ext.astra_local.tachyon_screencast_keys  shows pressed keys for screen recordings
-bl_ext.superhivemarket_com.sanctus_library  asset library, not a tool
+Preview-IT  previews inside the Geometry Node Editor, for people  | Interface | Preview-IT | previews inside Geometry Nodes
+Turbo Tools X  speeds up the compositor in the Node Editor for people; render natively  | Compositing and presentation | Turbo Tools | faster compositing for people
+bl_ext.astra_local.tachyon_screencast_keys  shows pressed keys for screen recordings  | Interface | Screencast Keys | show pressed keys
+bl_ext.superhivemarket_com.sanctus_library  asset library, not a tool  | Asset libraries | Sanctus Library | procedural material library
+bl_ext.superhivemarket_com.ColorFrameRendersPro  no card yet  | Compositing and presentation | ColorFrame Renders | colored wireframe renders

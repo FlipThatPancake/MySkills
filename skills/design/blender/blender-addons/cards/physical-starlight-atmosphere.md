@@ -2,6 +2,8 @@
 addon: bl_ext.superhivemarket_com.physical_starlight_atmosphere
 name: Physical Starlight and Atmosphere (PSA)
 status: use
+group: Sky and weather
+label: Physical Starlight
 jobs: physically based sky, sun position, atmosphere, stars, clouds
 beats: couples a sun lamp with a physical sky, cloud and star node setup in one step
 verified: 2026-12-07, Blender 5.3.0, add-on 1.9.6

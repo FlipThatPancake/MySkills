@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.project_damage
 name: Project Damage
 status: use
+group: Simulation and destruction
 jobs: damage or destroy a mesh (cracked concrete with rebar, bullet holes, a breached brick wall, chipped edges, rust, glass hits, fabric tears, fractures for physics)
 beats: procedural damage with real inner structure (rebar, bricks, lath), materials and debris in one step
 verified: 2026-12-04, Blender 5.3.0, add-on 1.0.1

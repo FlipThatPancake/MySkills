@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.true_terrain
 name: True Terrain
 status: avoid
+group: Environment and scattering
 jobs: layered terrain with erosion, water, scatter and terrain materials (284 commands)
 beats: nothing from a script; its terrain commands run only from its own panel
 verified: 2026-12-07, Blender 5.3.0, add-on 5.2.5

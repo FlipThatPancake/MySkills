@@ -2,6 +2,7 @@
 addon: bl_ext.LightWranglerRepo.light_wrangler
 name: Light Wrangler
 status: partial
+group: Lighting
 jobs: studio lights with IES, gobo or HDRI textures, scrims
 beats: IES, gobo and HDRI libraries on lights
 verified: 2026-12-07, Blender 5.3.0, add-on 5.0.18

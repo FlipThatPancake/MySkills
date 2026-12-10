@@ -2,6 +2,7 @@
 addon: ivy_generator
 name: Ivy Generator
 status: use
+group: Environment and scattering
 jobs: ivy, creepers or flowering vines growing over a wall, ruin, tree or any mesh
 beats: 33 ready-made geometry-nodes ivy presets with leaves, flowers, gravity and wind
 verified: 2026-12-04, Blender 5.3.0, add-on 1.0.0

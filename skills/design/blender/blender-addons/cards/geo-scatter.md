@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.geo_scatter
 name: Geo-Scatter
 status: use
+group: Environment and scattering
 jobs: scatter rocks, grass, plants, trees or any objects over a surface; forests, meadows, rubble, crowds of props
 beats: a geometry-nodes scatter engine with density, masks, slope and elevation rules, LOD and biomes
 verified: 2026-12-04, Blender 5.3.0, add-on 5.6.5

@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.permablend
 name: PermaBlend
 status: use
+group: Environment and scattering
 jobs: blend where one object meets another (a rock into the ground, a wall into terrain) so the seam disappears
 beats: proximity-based material, colour and normal blending set up in one step
 verified: 2026-12-04, Blender 5.3.0, add-on 1.1.0

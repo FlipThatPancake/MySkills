@@ -5,55 +5,104 @@ description: "Use when a Blender job could be done by one of the user's installe
 
 # Blender add-ons
 
-Each add-on the user relies on has a card in `cards/`. The table below lists them by job. When a job in the table comes up,
+Each add-on the user relies on has a card in `cards/`. The catalog below lists the add-ons by role. When a job in the catalog comes up,
 open that card before writing your own script for it: these add-ons bring measured data, presets or engines a script lacks.
 
 <!-- INDEX:START -->
-**Use or partly use** (open the card before scripting the job yourself):
+`use`, `partial`: open the card before scripting the job yourself. `avoid`: tell the user and use the alternative in the card. `on-demand`: not installed; suggest it to the user, who installs it for the task. `no card`: can be turned on; no instructions.
 
-| Job | Add-on | Card |
-|---|---|---|
-| dolly, crane or 2D camera rig for animated camera moves | Add Camera Rigs | [add-camera-rigs](cards/add-camera-rigs.md) |
-| animation layers on top of existing animation, non-destructive tweaks | Animation Layers | [animation-layers](cards/animation-layers.md) |
-| fog, mist, god rays, smoke or cloud volumes | Easy Fog 2 | [easy-fog](cards/easy-fog.md) |
-| a light that matches a real bulb, lamp, candle, sun or moon | Extra Lights | [extra-lights](cards/extra-lights.md) |
-| liquid simulation, water pouring, splashes, viscous liquids | FLIP Fluids | [flip-fluids](cards/flip-fluids.md) |
-| scatter rocks, grass, plants, trees or any objects over a surface; forests, meadows, rubble, crowds of props | Geo-Scatter | [geo-scatter](cards/geo-scatter.md) |
-| keep an object sitting on the ground | Ground Modifier | [ground-modifier](cards/ground-modifier.md) |
-| hard-surface booleans, sharpening and smoothing, quick bevel, mirror and array setups | Hard Ops | [hard-ops](cards/hard-ops.md) |
-| ivy, creepers or flowering vines growing over a wall, ruin, tree or any mesh | Ivy Generator | [ivy-generator](cards/ivy-generator.md) |
-| hide the visible repeating pattern of a tiled texture (floors, grass, walls) | Lazy Untile | [lazy-untile](cards/lazy-untile.md) |
-| real camera lens look, lens distortion, bokeh, chromatic aberration | Lens Sim | [lens-sim](cards/lens-sim.md) |
-| make a loop circular, relax or evenly space vertices, flatten, bridge loops | LoopTools | [looptools](cards/looptools.md) |
-| blend where one object meets another (a rock into the ground, a wall into terrain) so the seam disappears | PermaBlend | [permablend](cards/permablend.md) |
-| physically based sky, sun position, atmosphere, stars, clouds | Physical Starlight and Atmosphere (PSA) | [physical-starlight-atmosphere](cards/physical-starlight-atmosphere.md) |
-| damage or destroy a mesh (cracked concrete with rebar, bullet holes, a breached brick wall, chipped edges, rust, glass hits, fabric tears, fractures for physics) | Project Damage | [project-damage](cards/project-damage.md) |
-| pack UV islands tightly, for texturing or baking | UVPackmaster 3 | [uvpackmaster](cards/uvpackmaster.md) |
-| studio lights with IES, gobo or HDRI textures, scrims | Light Wrangler | [light-wrangler](cards/light-wrangler.md) |
-| turn a mirror modifier into real mirrored geometry | MESHmachine | [meshmachine](cards/meshmachine.md) |
-| ocean, sea surface, underwater look, waterline | Physical Open Waters (POW) | [physical-open-waters](cards/physical-open-waters.md) |
-| planar remesh of flat parts | Quick Physics | [quick-physics](cards/quick-physics.md) |
-| fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes | RBDLab | [rbdlab](cards/rbdlab.md) |
-| bake material maps (PBR sets) from a Principled BSDF or Sanctus material to textures | Sanctus Bake | [sanctus-bake](cards/sanctus-bake.md) |
-| quick instanced straight or circular arrays | Secret Paint | [secret-paint](cards/secret-paint.md) |
-| wrap or project a mesh (a decal, label, strip or patch) onto another object's surface | SurfaceFlow | [surfaceflow](cards/surfaceflow.md) |
+**Modelling and hard surface**
 
-**Do not drive** (tell the user and use the alternative in the card):
+- Align Tools: align selected objects [no card]
+- Copy Attributes: copy settings between objects [no card]
+- Ground Modifier: keep an object sitting on the ground [use] → [card](cards/ground-modifier.md)
+- Hard Ops: hard-surface booleans, sharpening and smoothing, quick bevel, mirror and array setups [use] → [card](cards/hard-ops.md)
+- LoopTools: make a loop circular, relax or evenly space vertices, flatten, bridge loops [use] → [card](cards/looptools.md)
+- MESHmachine: turn a mirror modifier into real mirrored geometry [partial] → [card](cards/meshmachine.md)
+- NGon Loop Select: select loops across n-gons [no card]
+- RanTools: hard-surface asset bundle [no card]
+- Secret Paint: quick instanced straight or circular arrays [partial] → [card](cards/secret-paint.md)
+- SurfaceFlow: wrap or project a mesh (a decal, label, strip or patch) onto another object's surface [partial] → [card](cards/surfaceflow.md)
+- Synced Modifiers: same modifiers on many objects [avoid] → [card](cards/synced-modifiers.md)
 
-| Job | Add-on | Card |
-|---|---|---|
-| camera path from an existing camera move | AutoCam | [autocam](cards/autocam.md) |
-| animated parent switching | Dynamic Parent | [dynamic-parent](cards/dynamic-parent.md) |
-| film emulation in the compositor | Lazy Composer 2 | [lazy-composer](cards/lazy-composer.md) |
-| same modifiers on many objects | Synced Modifiers | [synced-modifiers](cards/synced-modifiers.md) |
-| layered terrain with erosion, water, scatter and terrain materials (284 commands) | True Terrain | [true-terrain](cards/true-terrain.md) |
-| depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief | TrueDepth | [truedepth](cards/truedepth.md) |
+**Environment and scattering**
 
-**On demand** (not installed; suggest it to the user, who installs it for the task):
+- Geo-Scatter: scatter rocks, grass, plants, trees or any objects over a surface; forests, meadows, rubble, crowds of props [use] → [card](cards/geo-scatter.md)
+- Ivy Generator: ivy, creepers or flowering vines growing over a wall, ruin, tree or any mesh [use] → [card](cards/ivy-generator.md)
+- PermaBlend: blend where one object meets another (a rock into the ground, a wall into terrain) so the seam disappears [use] → [card](cards/permablend.md)
+- True Terrain: layered terrain with erosion, water, scatter and terrain materials (284 commands) [avoid] → [card](cards/true-terrain.md)
+- TrueDepth: depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief [avoid] → [card](cards/truedepth.md)
 
-| Job | Add-on | Card |
-|---|---|---|
-| ready-made animated camera moves (running, handheld, chaotic, orbit) | Cinepack | [cinepack](cards/cinepack.md) |
+**Sky and weather**
+
+- Easy Fog: fog, mist, god rays, smoke or cloud volumes [use] → [card](cards/easy-fog.md)
+- Physical Open Waters: ocean, sea surface, underwater look, waterline [partial] → [card](cards/physical-open-waters.md)
+- Physical Starlight: physically based sky, sun position, atmosphere, stars, clouds [use] → [card](cards/physical-starlight-atmosphere.md)
+
+**Simulation and destruction**
+
+- FLIP Fluids: liquid simulation, water pouring, splashes, viscous liquids [use] → [card](cards/flip-fluids.md)
+- Project Damage: damage or destroy a mesh (cracked concrete with rebar, bullet holes, a breached brick wall, chipped edges, rust, glass hits, fabric tears, fractures for physics) [use] → [card](cards/project-damage.md)
+- Quick Physics: planar remesh of flat parts [partial] → [card](cards/quick-physics.md)
+- RBDLab: fracture a mesh into chunks, rigid-body destruction, bake destruction to keyframes [partial] → [card](cards/rbdlab.md)
+
+**Lighting**
+
+- Extra Lights: a light that matches a real bulb, lamp, candle, sun or moon [use] → [card](cards/extra-lights.md)
+- Light Wrangler: studio lights with IES, gobo or HDRI textures, scrims [partial] → [card](cards/light-wrangler.md)
+
+**Camera**
+
+- Add Camera Rigs: dolly, crane or 2D camera rig for animated camera moves [use] → [card](cards/add-camera-rigs.md)
+- AutoCam: camera path from an existing camera move [avoid] → [card](cards/autocam.md)
+- Cinepack: ready-made animated camera moves (running, handheld, chaotic, orbit) [on-demand] → [card](cards/cinepack.md)
+- Lens Sim: real camera lens look, lens distortion, bokeh, chromatic aberration [use] → [card](cards/lens-sim.md)
+
+**Animation and rigging**
+
+- Animation Layers: animation layers on top of existing animation, non-destructive tweaks [use] → [card](cards/animation-layers.md)
+- AnimCopy: copy keyframes and easing [no card]
+- Delete Static Channels: remove unused animation channels [no card]
+- Dynamic Parent: animated parent switching [avoid] → [card](cards/dynamic-parent.md)
+- GraphKit: edit curves in Graph Editor [no card]
+- Grease Pencil Tools: 2D drawing helpers [no card]
+- Key Selected Objects: keyframe many objects at once [no card]
+- Keys: Graph Editor helpers [no card]
+- Pose Library: save and apply poses [no card]
+- TORigUI: controls for TOAnimate rigs [no card]
+
+**Texturing, UV and baking**
+
+- Lazy Decals: decal asset bundle [no card]
+- Lazy Untile: hide the visible repeating pattern of a tiled texture (floors, grass, walls) [use] → [card](cards/lazy-untile.md)
+- Sanctus Bake: bake material maps (PBR sets) from a Principled BSDF or Sanctus material to textures [partial] → [card](cards/sanctus-bake.md)
+- UVPackmaster: pack UV islands tightly, for texturing or baking [use] → [card](cards/uvpackmaster.md)
+
+**Asset libraries**
+
+- ABO Connect: asset connector library [no card]
+- BlenderKit: online assets and materials [no card]
+- Poliigon: online textures and models [no card]
+- Poly Haven: free HDRIs, textures, models [no card]
+- Realtime Materials: ready material library [no card]
+- Sanctus Library: procedural material library [no card]
+
+**Compositing and presentation**
+
+- ColorFrame Renders: colored wireframe renders [no card]
+- Colorist Pro: color grading asset bundle [no card]
+- Lazy Composer 2: film emulation in the compositor [avoid] → [card](cards/lazy-composer.md)
+- Turbo Tools: faster compositing for people [no card]
+
+**Interface**
+
+- Auto Highlight: highlight selection in Outliner [no card]
+- Coloraide: advanced color picker [no card]
+- Font Selector: browse fonts [no card]
+- N-Panel Orchestrator: organise sidebar tabs [no card]
+- Node Wrangler: node editor shortcuts [no card]
+- Preview-IT: previews inside Geometry Nodes [no card]
+- Screencast Keys: show pressed keys [no card]
 <!-- INDEX:END -->
 
 ## Before using a card

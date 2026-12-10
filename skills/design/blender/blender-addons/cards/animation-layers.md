@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.animation_layers
 name: Animation Layers
 status: use
+group: Animation and rigging
 jobs: animation layers on top of existing animation, non-destructive tweaks
 beats: a layer system over the NLA editor that a script would otherwise have to rebuild
 verified: 2026-12-07, Blender 5.3.0, add-on 2.4.5

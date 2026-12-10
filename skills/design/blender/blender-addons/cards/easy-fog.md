@@ -2,6 +2,8 @@
 addon: bl_ext.user_default.easy_fog
 name: Easy Fog 2
 status: use
+group: Sky and weather
+label: Easy Fog
 jobs: fog, mist, god rays, smoke or cloud volumes
 beats: ready-made volume presets and VDB packs instead of hand-built volume shaders
 verified: 2026-12-04, Blender 5.3.0, add-on 2.5.0

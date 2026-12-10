@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.lens_sim
 name: Lens Sim
 status: use
+group: Camera
 jobs: real camera lens look, lens distortion, bokeh, chromatic aberration
 beats: simulates real lens designs with a ray-portal lens material
 verified: 2026-12-04, Blender 5.3.0, add-on 2.3.3
