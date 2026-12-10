@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.lazy_composer_2
 name: Lazy Composer 2
 status: avoid
+group: Compositing and presentation
 jobs: film emulation in the compositor
 beats: one-click film looks
 verified: 2026-12-04, Blender 5.3.0, add-on 2.0.0

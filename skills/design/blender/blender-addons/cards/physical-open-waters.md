@@ -2,6 +2,8 @@
 addon: physical-open-waters
 name: Physical Open Waters (POW)
 status: partial
+group: Sky and weather
+label: Physical Open Waters
 jobs: ocean, sea surface, underwater look, waterline
 beats: full ocean with surface, border, particles and waterline materials and underwater setup
 verified: 2026-12-07, Blender 5.3.0, add-on 1.2.4

@@ -2,6 +2,7 @@
 addon: bl_ext.blender_org.add_camera_rigs
 name: Add Camera Rigs
 status: use
+group: Camera
 jobs: dolly, crane or 2D camera rig for animated camera moves
 beats: a ready rig with aim and offset controls instead of hand-built constraints
 verified: 2026-12-04, Blender 5.3.0, add-on 1.9.1

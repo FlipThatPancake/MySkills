@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.QuickPhysics
 name: Quick Physics
 status: partial
+group: Simulation and destruction
 jobs: planar remesh of flat parts
 beats: remesh tuned for flat panels
 verified: 2026-12-04, Blender 5.3.0, add-on 2.1.0

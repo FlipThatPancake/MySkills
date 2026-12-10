@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.truedepth
 name: TrueDepth
 status: avoid
+group: Environment and scattering
 jobs: depth map from a photo or video, photo to 3D relief, 2.5D projection, HDRI dome, 3D-print relief
 beats: an AI depth model (Depth Anything V2) inside Blender
 verified: 2026-12-04, Blender 5.3.0, add-on 3.6.5

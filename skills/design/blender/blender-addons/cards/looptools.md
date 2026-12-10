@@ -2,6 +2,7 @@
 addon: bl_ext.blender_org.looptools
 name: LoopTools
 status: use
+group: Modelling and hard surface
 jobs: make a loop circular, relax or evenly space vertices, flatten, bridge loops
 beats: fiddly geometry maths (circle fitting, relaxing) in one command
 verified: 2026-12-04, Blender 5.3.0, add-on 4.7.7

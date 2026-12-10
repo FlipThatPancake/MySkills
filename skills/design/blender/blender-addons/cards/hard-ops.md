@@ -2,6 +2,7 @@
 addon: bl_ext.superhivemarket_com.hardops
 name: Hard Ops
 status: use
+group: Modelling and hard surface
 jobs: hard-surface booleans, sharpening and smoothing, quick bevel, mirror and array setups
 beats: one command sets up the boolean with cutter display and sorting, or marks sharps with auto-smooth and bevel settings
 verified: 2026-12-04, Blender 5.3.0, add-on 26.1.7

@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.sanctus_bake
 name: Sanctus Bake
 status: partial
+group: Texturing, UV and baking
 jobs: bake material maps (PBR sets) from a Principled BSDF or Sanctus material to textures
 beats: setting up Blender's native bake node by node, when the user wants a PBR set
 verified: 2026-12-07, Blender 5.3.0, add-on 1.2.3

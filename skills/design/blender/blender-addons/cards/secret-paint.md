@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.secret_paint
 name: Secret Paint
 status: partial
+group: Modelling and hard surface
 jobs: quick instanced straight or circular arrays
 beats: instanced arrays via geometry nodes in one step
 verified: 2026-12-04, Blender 5.3.0, add-on 2.1.12

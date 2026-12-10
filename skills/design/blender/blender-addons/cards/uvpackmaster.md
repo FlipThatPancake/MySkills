@@ -2,6 +2,8 @@
 addon: bl_ext.superhivemarket_com.uvpackmaster3
 name: UVPackmaster 3
 status: use
+group: Texturing, UV and baking
+label: UVPackmaster
 jobs: pack UV islands tightly, for texturing or baking
 beats: a dedicated packing engine (3.4.4 PRO) that fills far more of the tile than native Pack Islands
 verified: 2026-12-04, Blender 5.3.0, add-on 3.4.4

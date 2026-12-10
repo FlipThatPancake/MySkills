@@ -23,12 +23,16 @@ def _enabled():
     return set(bpy.context.preferences.addons.keys())
 
 
+def _norm(text):
+    return "".join(c for c in str(text).lower() if c.isalnum())
+
+
 def _find(q, mods):
-    q = q.lower().strip()
-    for test in (lambda n, m: q in (n.lower(), n.lower().rsplit(".", 1)[-1],
-                                    str(m.bl_info.get("name", "")).lower()),
-                 lambda n, m: q in n.lower() or q in str(m.bl_info.get("name", "")).lower()):
-        hits = [n for n, m in mods.items() if test(n, m)]
+    q = _norm(q)
+    def keys(n, m):
+        return (_norm(n), _norm(n.rsplit(".", 1)[-1]), _norm(m.bl_info.get("name", "")))
+    for test in (lambda k: q in k, lambda k: any(q in part for part in k)):
+        hits = [n for n, m in mods.items() if test(keys(n, m))]
         if hits:
             return hits
     return []

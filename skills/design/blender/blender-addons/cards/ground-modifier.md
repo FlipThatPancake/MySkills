@@ -2,6 +2,7 @@
 addon: bl_ext.user_default.ground_modifier
 name: Ground Modifier
 status: use
+group: Modelling and hard surface
 jobs: keep an object sitting on the ground
 beats: a snap-to-ground geometry-nodes modifier in one step
 verified: 2026-12-04, Blender 5.3.0, add-on 1.2.0

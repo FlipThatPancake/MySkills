@@ -2,6 +2,7 @@
 addon: bl_ext.astra_local.lazy_untiler
 name: Lazy Untile
 status: use
+group: Texturing, UV and baking
 jobs: hide the visible repeating pattern of a tiled texture (floors, grass, walls)
 beats: a ready-made untiling node group wired in one step
 verified: 2026-12-04, Blender 5.3.0, add-on 1.1.0

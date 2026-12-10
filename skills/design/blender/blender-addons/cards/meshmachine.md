@@ -2,6 +2,7 @@
 addon: MESHmachine
 name: MESHmachine
 status: partial
+group: Modelling and hard surface
 jobs: turn a mirror modifier into real mirrored geometry
 beats: Real Mirror keeps correct origins and mirrored custom normals
 verified: 2026-12-04, Blender 5.3.0, add-on 0.20.1
