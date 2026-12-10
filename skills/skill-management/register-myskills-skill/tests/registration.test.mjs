@@ -24,10 +24,11 @@ function fixture(t) {
     mkdirSync(dirname(join(root, file)), { recursive: true });
     copyFileSync(join(repo, file), join(root, file));
   }
-  write('tools/install-sets.json', '{"skills/core-skills/":["writing-skills"]}');
+  write('tools/install-sets.json', '{"skills/core-skills/":["ship"]}');
   write('tools/index-summaries.json', '{}');
   write('tools/catalog-skip.json', '[]');
   write('skills-browser.html', '<!-- skills-tree:start --><!-- skills-tree:end -->');
+  write('skills/core-skills/ship/SKILL.md', '---\nname: ship\ndescription: Ship changes.\n---\n');
   write('skills/skill-management/writing-skills/SKILL.md', '---\nname: writing-skills\ndescription: Write skills.\n---\n');
   write('skills/design/ui/contour-cutout/SKILL.md', '---\nname: contour-cutout\ndescription: Cut a contour.\n---\n');
   return {
@@ -37,7 +38,7 @@ function fixture(t) {
   };
 }
 
-test('sync loads only core skills and lists an individually installable skill', t => {
+test('sync loads the core set and writing-skills while preserving individual installs', t => {
   const { root, run, read } = fixture(t);
   for (const host of ['.agents/skills', '.claude/skills']) {
     mkdirSync(join(root, host), { recursive: true });
@@ -48,12 +49,17 @@ test('sync loads only core skills and lists an individually installable skill', 
   assert.equal(result.status, 0, result.stderr);
   for (const host of ['.agents/skills', '.claude/skills']) {
     assert.equal(existsSync(join(root, host, 'contour-cutout')), false);
+    assert.equal(readlinkSync(join(root, host, 'ship')), '../../skills/core-skills/ship');
     assert.equal(readlinkSync(join(root, host, 'writing-skills')), '../../skills/skill-management/writing-skills');
   }
   assert.doesNotMatch(read('.agents/skills/index.md'), /contour-cutout/);
   for (const file of ['SKILL-CATALOG.md', 'SKILL-INDEX.md', 'skills-browser.html']) {
     assert.match(read(file), /contour-cutout/);
   }
+  const registry = read('SKILL-INDEX.md').split('<!-- MySkills install registry.')[1];
+  assert.doesNotMatch(registry.split('## skills/core-skills/\n')[1].split('\n\n')[0], /writing-skills/);
+  assert.match(registry, /- writing-skills skills\/skill-management\/writing-skills/);
+  assert.match(read('SKILL-CATALOG.md'), /\*\*writing-skills\*\*/);
   const check = run('check');
   assert.equal(check.status, 0, check.stderr);
   unlinkSync(join(root, '.claude/skills/writing-skills'));

@@ -470,7 +470,6 @@ Browse skills by folder. Select a skill to open its files.
 - talkback skills/core-skills/talkback
 - try-variants skills/core-skills/try-variants
 - wait-what skills/core-skills/wait-what
-- writing-skills skills/skill-management/writing-skills
 
 ## skills/design-core/
 - animate skills/design/design-core/animate
@@ -801,6 +800,7 @@ Browse skills by folder. Select a skill to open its files.
 - register-myskills-skill skills/skill-management/register-myskills-skill
 - update-skills skills/skill-management/update-skills
 - web-technique-to-skill skills/skill-management/web-technique-to-skill
+- writing-skills skills/skill-management/writing-skills
 
 ## skills/software-development/
 - write-swift skills/software-development/write-swift
