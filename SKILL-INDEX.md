@@ -86,6 +86,7 @@ Browse skills by folder. Select a skill to open its files.
 ### [Image Generation](skills/design/image-generation)
 
 - [codex-gpt-image-2-5-flare](skills/design/image-generation/codex-gpt-image-2-5-flare) — Generate or edit artwork with built-in Codex image gen, especially transparent PNG…
+- [image-perception-maps](skills/design/image-generation/image-perception-maps) — Generate depth, surface-normal, segmentation, and animation masks from an image for rendering…
 
 ### [Interaction](skills/design/interaction)
 
@@ -568,6 +569,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/image-generation/
 - codex-gpt-image-2-5-flare skills/design/image-generation/codex-gpt-image-2-5-flare
+- image-perception-maps skills/design/image-generation/image-perception-maps
 
 ## skills/design/interaction/
 - apple-design skills/design/interaction/apple-design

@@ -23,6 +23,9 @@ For independent control of existing photographed lights, use separate-photo-ligh
 Register features in the depth, normal, and roughness maps to the source image. Their resolutions may differ.
 Keep the original paint and alpha for the resting image.
 
+For image-derived maps, use image-perception-maps when available.
+Match imported map encodings and normal space to the chosen renderer; the bundled example expects the conventions below.
+
 | Texture | Interpretation | Detail to check |
 | --- | --- | --- |
 | Paint | sRGB colour and a straight-alpha silhouette | Keep the wrist and gaps between fingers transparent where the illustration is cut out. |
