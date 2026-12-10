@@ -80,6 +80,7 @@ Browse skills by folder. Select a skill to open its files.
 
 - [find-animation-opportunities](skills/design/design-review/motion-audits/find-animation-opportunities) — Find UI elements that would benefit from motion
 - [improve-animations](skills/design/design-review/motion-audits/improve-animations) — Audit motion and plan improvements
+- [interrupt-ui](skills/design/design-review/motion-audits/interrupt-ui) — Make every animation interruptible — interrupt each one halfway, find the ones…
 - [review-animations](skills/design/design-review/motion-audits/review-animations) — Critique motion design and animation code
 
 ### [Image Generation](skills/design/image-generation)
@@ -543,6 +544,7 @@ Browse skills by folder. Select a skill to open its files.
 ## skills/design/design-review/motion-audits/
 - find-animation-opportunities skills/design/design-review/motion-audits/find-animation-opportunities
 - improve-animations skills/design/design-review/motion-audits/improve-animations
+- interrupt-ui skills/design/design-review/motion-audits/interrupt-ui
 - review-animations skills/design/design-review/motion-audits/review-animations
 
 ## skills/design/image-generation/
