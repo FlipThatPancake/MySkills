@@ -135,6 +135,8 @@ Folder: copy it. Command: run it.
   Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and restrained technical overlays.
 - **image-to-code** · folder: `skills/design/layout/image-to-code`
   Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.
+- **layout-reflow** · folder: `skills/design/layout/layout-reflow`
+  Animate nearby content as a featured item changes size or slot, or as an independent object passes through it. Use for layouts that make room for a changing item or shift text, cards, and labels around a moving object.
 - **split-layout-technical** · folder: `skills/design/layout/split-layout-technical`
   Create a technical split-screen design system with dual panels, fine frame lines, mono metadata, quiet editorial typography, and premium inset surfaces.
 
@@ -172,6 +174,13 @@ Folder: copy it. Command: run it.
   Rig and repair believable first-person human, gloved and mechanical hand performances. Use for grip contact, thumb opposition, excess finger length and wrist-to-cuff continuity.
 - **design-spatial-ar-readouts** · folder: `skills/design/motion/first-person-scenes/design-spatial-ar-readouts`
   Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person footage. Use when a label needs to track a real object and remain legible.
+
+## skills/design/motion/reveals
+
+- **pixel-noise-text-reveal** · folder: `skills/design/motion/reveals/pixel-noise-text-reveal`
+  Create a pixelated text entrance that resolves into sharp type. Use for a rising pixel reveal on a headline or a reveal that follows multiline reading order.
+- **refractive-text-reveal** · folder: `skills/design/motion/reveals/refractive-text-reveal`
+  Reveal a headline through a moving band that bends, stretches, and softens letter strokes. Use for glass-like, lens, or optical text reveals that settle into sharp text.
 
 ## skills/design/motion/scroll-animation
 
