@@ -7,8 +7,8 @@ import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const repo = fileURLToPath(new URL('../../../../', import.meta.url));
-const script = 'skills/skill-management/register-myskills-skill/scripts/registration.mjs';
-const shipCheck = 'skills/skill-management/register-myskills-skill/ship-checks/registration.sh';
+const script = 'skills/skill-management/register-skill/scripts/registration.mjs';
+const shipCheck = 'skills/skill-management/register-skill/ship-checks/registration.sh';
 
 function fixture(t) {
   const root = mkdtempSync(join(tmpdir(), 'myskills-registration-test-'));

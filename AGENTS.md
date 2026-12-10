@@ -2,7 +2,7 @@
 
 When a skill in `.agents/skills/index.md` fits the task, or the user names one, read its `SKILL.md` and follow it.
 
-When adding a supplied skill to MySkills or creating a skill here, read `skills/skill-management/register-myskills-skill/SKILL.md`.
+When creating or adding a skill in MySkills, follow `skills/skill-management/register-skill/SKILL.md` through verification.
 
 Skills here are shared with other projects and must work in Claude Code and in ChatGPT/Codex. Create and edit skills in their named folders under skills/. The install sets in tools/install-sets.json control bulk installation. `.agents/skills` and `.claude/skills` hold links to the skills that load in this repo. Before drafting a new skill or a change to any file in `skills/`, read `skills/skill-management/writing-skills/SKILL.md` and follow it.
 
