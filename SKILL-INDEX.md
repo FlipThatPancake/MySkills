@@ -329,7 +329,6 @@ Browse skills by folder. Select a skill to open its files.
 
 - [branching-sidebar](skills/design/ui/branching-sidebar) — Use when a docs sidebar or table of contents should track the…
 - [contour-cutout](skills/design/ui/contour-cutout) — Use when a surface should curve inward around another object, creating a…
-- [find-icons](skills/design/ui/find-icons) — Choose icons, logos, and emoji
 - [fonts](skills/design/ui/fonts) — Choose and pair typefaces
 - [icon-box-spacing](skills/design/ui/icon-box-spacing) — Align icons and text inside interface controls
 - [number-details](skills/design/ui/number-details) — Add decorative 01, 02, 03 numeric detail markers
@@ -360,6 +359,11 @@ Browse skills by folder. Select a skill to open its files.
 - [liquid-glass](skills/design/ui/glass/liquid-glass) — Build refractive WebGL controls for React
 - [refract-liquid-glass](skills/design/ui/glass/refract-liquid-glass) — Build sharp, draggable liquid-glass panels that bend a live backdrop through a…
 - [refract-rain-glass](skills/design/ui/glass/refract-rain-glass) — Build liquid glass buttons and panels over a moving scene with wet…
+
+#### [Icons](skills/design/ui/icons)
+
+- [find-icons](skills/design/ui/icons/find-icons) — Choose icons, logos, and emoji
+- [icon-design](skills/design/ui/icons/icon-design) — Design, match, align, and audit product icons and custom SVG families
 
 #### [Surface Styling](skills/design/ui/surface-styling)
 
@@ -490,7 +494,7 @@ Browse skills by folder. Select a skill to open its files.
 ## skills/design-core/
 - animate skills/design/design-core/animate
 - design-taste-frontend npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -a claude-code -a codex -y
-- find-icons skills/design/ui/find-icons
+- find-icons skills/design/ui/icons/find-icons
 - gsap-skills skills/design/motion/animation-guides/gsap-skills
 - motion skills/design/motion/animation-guides/motion
 - transitions-polish skills/design/motion/animation-guides/transitions-polish
@@ -766,6 +770,9 @@ Browse skills by folder. Select a skill to open its files.
 ## skills/design/ui/glass/
 - refract-liquid-glass skills/design/ui/glass/refract-liquid-glass
 - refract-rain-glass skills/design/ui/glass/refract-rain-glass
+
+## skills/design/ui/icons/
+- icon-design npx skills add Jaksenc/icon-design --skill icon-design -a claude-code -a codex -y
 
 ## skills/design/ui/surface-styling/
 - beam-glow-states skills/design/ui/surface-styling/beam-glow-states
