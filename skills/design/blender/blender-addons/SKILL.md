@@ -139,4 +139,5 @@ Add-ons that are off are available. To turn add-ons on or off, read [switching.m
   and write a card in the shape of the existing ones. Header fields: `addon` (module name as in
   `bpy.context.preferences.addons`), `name`, `status` (`use`, `partial`, `avoid` or `on-demand`), `jobs`, `beats`, `verified`
   (date, Blender version, add-on version). Then run `build_index.py`.
-- An add-on that is not useful to an agent gets a line in `no-card.txt` instead of a card.
+- An add-on that is not useful to an agent gets a line in `no-card.txt` instead of a card; end the line with `| group | name | description` to list it in the catalog.
+- Each card's header also needs `group`, one of the catalog headings.
