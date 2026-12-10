@@ -100,6 +100,7 @@ Browse skills by folder. Select a skill to open its files.
 - [framed-grid-layout](skills/design/layout/framed-grid-layout) — Build structured grids with thin visible frames
 - [image-first-grid-layout](skills/design/layout/image-first-grid-layout) — Build grids around full-bleed photography
 - [image-to-code](skills/design/layout/image-to-code) — Elite website image-to-code skill for Codex. For visually important web tasks, it…
+- [layout-reflow](skills/design/layout/layout-reflow) — Animate nearby content as a featured item changes size or slot, or…
 - [split-layout-technical](skills/design/layout/split-layout-technical) — Build two-panel layouts with technical framing
 
 ### [Mobile](skills/design/mobile)
@@ -125,6 +126,11 @@ Browse skills by folder. Select a skill to open its files.
 
 - [animate-human-and-robot-hands](skills/design/motion/first-person-scenes/animate-human-and-robot-hands) — Rig and repair believable first-person human, gloved and mechanical hand performances. Use…
 - [design-spatial-ar-readouts](skills/design/motion/first-person-scenes/design-spatial-ar-readouts) — Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person…
+
+#### [Reveals](skills/design/motion/reveals)
+
+- [pixel-noise-text-reveal](skills/design/motion/reveals/pixel-noise-text-reveal) — Create a pixelated text entrance that resolves into sharp type. Use for…
+- [refractive-text-reveal](skills/design/motion/reveals/refractive-text-reveal) — Reveal a headline through a moving band that bends, stretches, and softens…
 
 #### [Scroll Animation](skills/design/motion/scroll-animation)
 
@@ -560,6 +566,7 @@ Browse skills by folder. Select a skill to open its files.
 - framed-grid-layout skills/design/layout/framed-grid-layout
 - image-first-grid-layout skills/design/layout/image-first-grid-layout
 - image-to-code skills/design/layout/image-to-code
+- layout-reflow skills/design/layout/layout-reflow
 - split-layout-technical skills/design/layout/split-layout-technical
 
 ## skills/design/mobile/
@@ -574,6 +581,10 @@ Browse skills by folder. Select a skill to open its files.
 ## skills/design/motion/first-person-scenes/
 - animate-human-and-robot-hands skills/design/motion/first-person-scenes/animate-human-and-robot-hands
 - design-spatial-ar-readouts skills/design/motion/first-person-scenes/design-spatial-ar-readouts
+
+## skills/design/motion/reveals/
+- pixel-noise-text-reveal skills/design/motion/reveals/pixel-noise-text-reveal
+- refractive-text-reveal skills/design/motion/reveals/refractive-text-reveal
 
 ## skills/design/motion/scroll-animation/
 - animation-on-scroll skills/design/motion/scroll-animation/animation-on-scroll
