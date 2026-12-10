@@ -113,6 +113,8 @@ Folder: copy it. Command: run it.
 
 - **codex-gpt-image-2-5-flare** · folder: `skills/design/image-generation/codex-gpt-image-2-5-flare`
   Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare, /codex-gpt-image-2-5-flare, or this built-in transparent-asset workflow. Includes alpha verification, prompt preservation, and optional project integration.
+- **image-perception-maps** · folder: `skills/design/image-generation/image-perception-maps`
+  Generate depth, surface-normal, segmentation, and animation masks from an image for rendering, compositing, or interaction.
 
 ## skills/design/interaction
 
