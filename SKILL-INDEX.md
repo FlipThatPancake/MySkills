@@ -422,7 +422,7 @@ Browse skills by folder. Select a skill to open its files.
 - [install-design-skills](skills/skill-management/install-design-skills) — Install or update the design skill bundle
 - [install-threejs-skills](skills/skill-management/install-threejs-skills) — Install or update the Three.js skill bundle
 - [install-wechat-skills](skills/skill-management/install-wechat-skills) — Install or update the WeChat skill bundle
-- [register-myskills-skill](skills/skill-management/register-myskills-skill) — Use when adding a supplied skill to MySkills or creating a skill…
+- [register-skill](skills/skill-management/register-skill) — Use when adding a supplied skill to MySkills or creating a skill…
 - [update-skills](skills/skill-management/update-skills) — Check and update vendored third-party skills
 - [web-technique-to-skill](skills/skill-management/web-technique-to-skill) — Turn a visual or interaction technique you already built into a reusable…
 - [writing-skills](skills/skill-management/writing-skills) — Write and revise reusable agent skills
@@ -797,7 +797,7 @@ Browse skills by folder. Select a skill to open its files.
 - install-design-skills skills/skill-management/install-design-skills
 - install-threejs-skills skills/skill-management/install-threejs-skills
 - install-wechat-skills skills/skill-management/install-wechat-skills
-- register-myskills-skill skills/skill-management/register-myskills-skill
+- register-skill skills/skill-management/register-skill
 - update-skills skills/skill-management/update-skills
 - web-technique-to-skill skills/skill-management/web-technique-to-skill
 - writing-skills skills/skill-management/writing-skills

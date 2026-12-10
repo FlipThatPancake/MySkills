@@ -1,5 +1,5 @@
 ---
-name: register-myskills-skill
+name: register-skill
 description: Use when adding a supplied skill to MySkills or creating a skill in this repository.
 ---
 
@@ -12,8 +12,8 @@ A skill is individually installable by default. Edit `tools/install-sets.json` w
 Include the expected catalog, index, browser, and discovery-link changes in the Markdown proposal. After approval, run the bundled [registration script](scripts/registration.mjs) from the MySkills root with Node.js.
 
 ```sh
-node skills/skill-management/register-myskills-skill/scripts/registration.mjs sync
-node skills/skill-management/register-myskills-skill/scripts/registration.mjs check
+node skills/skill-management/register-skill/scripts/registration.mjs sync
+node skills/skill-management/register-skill/scripts/registration.mjs check
 ```
 
 `sync` updates both hosts' discovery links and refreshes the generated listings. `check` verifies both without changing the checkout. For the new skill, verify its expected listings and report its path and any bulk installer it joined.
