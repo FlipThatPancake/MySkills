@@ -1,8 +1,3 @@
----
-name: build-lens-raindrops
-description: Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked driving camera, a wet intro lens, speed-responsive runoff or a performant WebGL refraction pass.
----
-
 # Build lens raindrops
 
 Start with a moving scene containing one strong contrast edge, such as a lit sign against a dark wall. A convincing bead bends that edge inside its silhouette. To judge the motion, look at a stationary bead and a runner side by side.
@@ -12,8 +7,8 @@ Start with a moving scene containing one strong contrast edge, such as a lit sig
 ## Wire the two passes
 
 1. Finish rendering the 3D scene, including the lights you want refracted, to a sampleable color target. Give it clamp-to-edge sampling. Keep the HUD in a later pass or DOM layer so speed, messages and buttons stay readable.
-2. Draw [drop-field.frag](assets/drop-field.frag) on a fullscreen triangle into a separate, linearly filtered RGBA8 target at half the scene's width and height. The red and green channels store biased signed slopes. Blue carries droplet height. Treat this field as linear data, with blending, tone mapping, color conversion and mipmaps off.
-3. Draw [refract.frag](assets/refract.frag) to a different target using the scene color and field. Feed both passes a bottom-left-origin `vUv` in [0,1]. Give `uAspect` the scene's width divided by height. In the field pass, set `uFieldSize` to the actual field target size in pixels. Resize targets when viewport or render scale changes. Apply the output color transform once in the host pipeline.
+2. Draw [drop-field.frag](../assets/drop-field.frag) on a fullscreen triangle into a separate, linearly filtered RGBA8 target at half the scene's width and height. The red and green channels store biased signed slopes. Blue carries droplet height. Treat this field as linear data, with blending, tone mapping, color conversion and mipmaps off.
+3. Draw [refract.frag](../assets/refract.frag) to a different target using the scene color and field. Feed both passes a bottom-left-origin `vUv` in [0,1]. Give `uAspect` the scene's width divided by height. In the field pass, set `uFieldSize` to the actual field target size in pixels. Resize targets when viewport or render scale changes. Apply the output color transform once in the host pipeline.
 4. Feed `uIntensity` (0–1) and `uPhase` (accumulated animation time) to the field. Feed `uAmount` (0–1) and `uBend` to the composite. Try 0.005 for `uBend` in viewport-height units. Both shaders use WebGL 2. In a node-material pipeline the same stages are a data render target followed by a displaced scene-color lookup.
 
 The sample combines fine pinned beads with larger runners. Per-column timing breaks up parallel movement. Each moving bead has a round head and thinner tail extending upward. Taking differences of the scalar field produces a slope which bends the underlying image. Reversing the UV origin reverses the apparent fall; correct the coordinate convention at the pass boundary.

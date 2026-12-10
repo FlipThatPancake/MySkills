@@ -1,6 +1,6 @@
 ---
 name: relight-painted-surfaces
-description: Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.
+description: Add interactive lighting to a photograph, painting, sprite, or holographic card using surface maps while the image stays registered.
 ---
 
 # Relight painted surfaces
@@ -11,9 +11,17 @@ This technique works on a flat painted layer with an existing light baked into i
 
 Extracted from the articulated steel hand in Folvra’s *Commission* hero, with the pointer-controlled studio light from [Meng To’s Dark Souls Holo Card](https://threeui.com/hero/dark-souls-holo-card). The local [demo](https://github.com/MengTo/Skills/blob/6f5ed48224e2ae56f5f9b18cbbd804dbfc233076/agent-skills/3d/relight-painted-surfaces/demo/index.html) runs Three.js r187, WebGL 2 and a custom GLSL shader. Select **Depth**, **Normals** or **Roughness** to inspect the inputs under the hand.
 
+## Relight a photograph or scene
+
+Preserve the photograph’s character while adding responsive light over its baked-in lighting.
+Explore depth-based ray marching or screen-space occlusion for approximate shadows; normals alone do not establish whether another surface blocks the light.
+The bundled implementation is one option; use a suitable approach for the project.
+For independent control of existing photographed lights, use separate-photo-lights when available.
+
 ## Prepare the surface
 
-Use matching crops, orientation and aspect ratios for all four textures. Their resolutions may differ. Keep the original paint and alpha for the resting image.
+Register features in the depth, normal, and roughness maps to the source image. Their resolutions may differ.
+Keep the original paint and alpha for the resting image.
 
 | Texture | Interpretation | Detail to check |
 | --- | --- | --- |

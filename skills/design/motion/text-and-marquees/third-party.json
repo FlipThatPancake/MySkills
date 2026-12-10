@@ -1,17 +1,6 @@
 {
   "skills": [
     {
-      "folder": "staggered-word-reveal",
-      "repo": "MengTo/Skills",
-      "path": "agent-skills/web-design/staggered-word-reveal",
-      "commit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
-      "license": "MIT",
-      "skip": [
-        "demo/**",
-        "LICENSE"
-      ]
-    },
-    {
       "folder": "marquee-loop",
       "repo": "MengTo/Skills",
       "path": "agent-skills/web-design/marquee-loop",

@@ -177,10 +177,18 @@ Folder: copy it. Command: run it.
 
 ## skills/design/motion/reveals
 
+- **masked-reveal** · folder: `skills/design/motion/reveals/masked-reveal`
+  Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or editorial text should reveal word-by-word through an overflow mask as they enter the viewport.
 - **pixel-noise-text-reveal** · folder: `skills/design/motion/reveals/pixel-noise-text-reveal`
   Create a pixelated text entrance that resolves into sharp type. Use for a rising pixel reveal on a headline or a reveal that follows multiline reading order.
 - **refractive-text-reveal** · folder: `skills/design/motion/reveals/refractive-text-reveal`
   Reveal a headline through a moving band that bends, stretches, and softens letter strokes. Use for glass-like, lens, or optical text reveals that settle into sharp text.
+- **scroll-scrubbed-word-reveal** · folder: `skills/design/motion/reveals/scroll-scrubbed-word-reveal`
+  Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, responsive line wrapping, and reduced-motion readability. Use for headlines, quotes, manifestos, product statements, onboarding messages, or editorial passages where scrolling should pace comprehension rather than simulate typing.
+- **staggered-list-reveal** · folder: `skills/design/motion/reveals/staggered-list-reveal`
+  Use when a vertical list should enter with a top-to-bottom stagger.
+- **staggered-word-reveal** · folder: `skills/design/motion/reveals/staggered-word-reveal`
+  Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy, section intros, and short marketing text that needs a cinematic staggered reveal with IntersectionObserver or in-view detection.
 
 ## skills/design/motion/scroll-animation
 
@@ -194,21 +202,19 @@ Folder: copy it. Command: run it.
   Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced animation, smooth interpolation, and immersive section transitions.
 - **horizontal-scroll-scenes** · folder: `skills/design/motion/scroll-animation/horizontal-scroll-scenes`
   Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with native scroll as the only input. One pure function turns scrollY into scene, dwell and move, so forward, reverse, scrollbar drags, fast skips and reload at depth all land on the right frame. Covers dwell versus transition budgets, a burn-wipe or pan between scenes, chapter index and progress UI, glide-to-scene links that skip intermediate scenes, keyboard and reduced-motion behaviour. Use for horizontal scrollytelling, multi-scene product tours, "scroll down to travel sideways", chapter carousels driven by the wheel, or any piece where a wheel-jacked slider keeps breaking on touch, keys, refresh or back.
-- **masked-reveal** · folder: `skills/design/motion/scroll-animation/masked-reveal`
-  Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or editorial text should reveal word-by-word through an overflow mask as they enter the viewport.
 - **scroll-progress-timeline** · folder: `skills/design/motion/scroll-animation/scroll-progress-timeline`
   Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active step states, responsive collapse, semantic fallback, and reduced-motion behavior. Use for onboarding, checkout, roadmaps, recipes, case studies, service processes, histories, or narratives where progress through the sequence should become visible while scrolling.
 - **scroll-scrubbed-object-handoff** · folder: `skills/design/motion/scroll-animation/scroll-scrubbed-object-handoff`
   Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving pieces that land in a second scene.
 - **scroll-scrubbed-visual-sequence** · folder: `skills/design/motion/scroll-animation/scroll-scrubbed-visual-sequence`
   Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams, or photo sequences that must move forward and backward with native scrolling.
-- **scroll-scrubbed-word-reveal** · folder: `skills/design/motion/scroll-animation/scroll-scrubbed-word-reveal`
-  Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, responsive line wrapping, and reduced-motion readability. Use for headlines, quotes, manifestos, product statements, onboarding messages, or editorial passages where scrolling should pace comprehension rather than simulate typing.
 - **scroll-world-storytelling** · folder: `skills/design/motion/scroll-animation/scroll-world-storytelling`
   Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing page using one of three renderers: scrubbed video, a real-time Three.js world, or semantic HTML/SVG data and typography. Use when the user asks for a scroll world, fly-through landing page, article-to-website transformation, animated planet, data scrollytelling, video-scrubbed page, connected visual journey, or story-led alternative to ordinary stacked sections.
 
 ## skills/design/motion/shot-design
 
+- **cinematic-visual-transformation** · folder: `skills/design/motion/shot-design/cinematic-visual-transformation`
+  Create cinematic visual transformations for websites and interactive experiences. Use for product transformations, scene reveals, or authored motion sequences that need to play on a page.
 - **design-motion-for-shot-transitions** · folder: `skills/design/motion/shot-design/design-motion-for-shot-transitions`
   Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, directional blur and chromatic aberration in an edited film.
 - **direct-procedural-short-films** · folder: `skills/design/motion/shot-design/direct-procedural-short-films`
@@ -220,8 +226,6 @@ Folder: copy it. Command: run it.
   Apply seamless infinite marquee loops using duplicated items.
 - **space-type** · folder: `skills/design/motion/text-and-marquees/space-type`
   Use when a design wants animated or generative type (title cards, hero words, posters, motion typography) or the user names Space Type Generator.
-- **staggered-word-reveal** · folder: `skills/design/motion/text-and-marquees/staggered-word-reveal`
-  Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy, section intros, and short marketing text that needs a cinematic staggered reveal with IntersectionObserver or in-view detection.
 
 ## skills/design/page-styles/dark-and-glass
 
@@ -338,6 +342,11 @@ Folder: copy it. Command: run it.
 - **technical-wireframe-info-layout** · folder: `skills/design/technical-linework/technical-wireframe-info-layout`
   Create a monochrome technical wireframe design system with exploded 3D structure, connector annotations, sparse information labels, and precise dark diagnostic framing.
 
+## skills/design/threejs
+
+- **ultra-text** · command: `npx skills add Makio64/ultra-text --skill ultra-text -a claude-code -a codex -y`
+  Use when rendering HTML and CSS text in a Three.js WebGPU scene with ultra-text, or when the user names ultra-text.
+
 ## skills/design/threejs/cameras-and-orbits
 
 - **3d-orbit-inspect-demo** · folder: `skills/design/threejs/cameras-and-orbits/3d-orbit-inspect-demo`
@@ -367,10 +376,10 @@ Folder: copy it. Command: run it.
   Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution so the light shafts converge on the sun, parallax with the camera and carry rippling caustic streaks, with a shimmering surface underside, a sun that wobbles through the ripples, and the same light dappling fish as they swim through the beams. Use for underwater scenes, oceans seen from below, aquariums, reefs, kelp forests, diving and shipwreck scenes, schools of fish, sunbeams or light shafts through water, caustics, "rays of light shining through the ocean", or watery ripples on a background. Includes a reusable module and the Blue Hour sardine-school demo.
 - **animate-procedural-birds** · folder: `skills/design/threejs/environments/animate-procedural-birds`
   Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes.
-- **build-lens-raindrops** · folder: `skills/design/threejs/environments/build-lens-raindrops`
-  Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked driving camera, a wet intro lens, speed-responsive runoff or a performant WebGL refraction pass.
 - **cozy-interiors** · folder: `skills/design/threejs/environments/cozy-interiors`
   Use when the user asks for a cozy interactive 3D interior as a web page (a kitchen, a living room, a mixed space, any room), or for changes to one built with this skill.
+- **depth-atmosphere** · folder: `skills/design/threejs/environments/depth-atmosphere`
+  Add depth-dependent fog, haze, or illuminated atmosphere to a 3D scene or photograph.
 - **forest-floor-specimen** · folder: `skills/design/threejs/environments/forest-floor-specimen`
   Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section.
 - **interactive-topography** · folder: `skills/design/threejs/environments/interactive-topography`
@@ -379,6 +388,8 @@ Folder: copy it. Command: run it.
   Build a real Three.js background with directional light, atmospheric depth and restrained pointer parallax while keeping live foreground headings and controls readable. Use for cinematic landing page backgrounds.
 - **perching-butterfly** · folder: `skills/design/threejs/environments/perching-butterfly`
   Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed.
+- **threejs-rain** · folder: `skills/design/threejs/environments/threejs-rain`
+  Add falling rain to a Three.js scene or photograph, water on the camera lens, or rain hitting interface controls.
 - **vantajs** · folder: `skills/design/threejs/environments/vantajs`
   Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js).
 - **webgl-landing-steering** · folder: `skills/design/threejs/environments/webgl-landing-steering`
@@ -395,6 +406,8 @@ Folder: copy it. Command: run it.
 
 ## skills/design/threejs/materials-and-rendering
 
+- **2-5d-image** · folder: `skills/design/threejs/materials-and-rendering/2-5d-image`
+  Give a still image apparent depth and limited viewpoint movement for an interactive object, illustration, or scene.
 - **3d-cloth-material** · folder: `skills/design/threejs/materials-and-rendering/3d-cloth-material`
   Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds that never stretch the texture, hems with thickness, stitches, seams, frayed edges, fold occlusion, dye and wear variation, and light passing through thin fabric. Use for linen, silk, wool, canvas, curtains, banners, cloaks, tablecloths, tapestries or any 3D drape that currently looks like a plastic sheet, a stretched texture, or a flat coloured plane.
 - **3d-high-resolution-textures** · folder: `skills/design/threejs/materials-and-rendering/3d-high-resolution-textures`
@@ -411,12 +424,18 @@ Folder: copy it. Command: run it.
   Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood boards, benches, carved panels, tool handles, joinery, floors, and any request to make 3D wood look real, detailed, or less like a tiled photo or plastic.
 - **light-photorealistic-threejs-sets** · folder: `skills/design/threejs/materials-and-rendering/light-photorealistic-threejs-sets`
   Bring a Three.js film set toward photographic realism through scale, geometry, material wear, grounding and lighting. Use when props or background surfaces look synthetic in the final camera.
+- **multi-view-2-5d-image** · folder: `skills/design/threejs/materials-and-rendering/multi-view-2-5d-image`
+  Create interactive viewpoint changes from multiple images of the same object or scene.
 - **octahedral-impostors** · folder: `skills/design/threejs/materials-and-rendering/octahedral-impostors`
   Use when the user wants a 3D mesh drawn cheaply in the web as an octahedral impostor, billboard or flat-card stand-in: many distant trees, rocks, buildings or props in three.js.
+- **paint-on-surfaces** · folder: `skills/design/threejs/materials-and-rendering/paint-on-surfaces`
+  Create interactive paint, ivy, moss, goo, or other effects that adhere to a moving or image-derived surface.
 - **relight-painted-surfaces** · folder: `skills/design/threejs/materials-and-rendering/relight-painted-surfaces`
-  Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.
+  Add interactive lighting to a photograph, painting, sprite, or holographic card using surface maps while the image stays registered.
 - **relight-windblown-portraits** · folder: `skills/design/threejs/materials-and-rendering/relight-windblown-portraits`
   Create a portrait with Seedream 5.5, isolate a true transparent PNG, relight it on pointer movement and animate windblown strands with anchored roots. Use for interactive photo heroes and still character art.
+- **separate-photo-lights** · folder: `skills/design/threejs/materials-and-rendering/separate-photo-lights`
+  Make individual lights in a photograph independently dimmable or switchable using edited image variants.
 
 ## skills/design/threejs/mesh-scans
 
@@ -472,7 +491,7 @@ Folder: copy it. Command: run it.
 
 - **hover-particle-dissolve** · folder: `skills/design/threejs/scene-particles/hover-particle-dissolve`
   Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers.
-- **ride-particles-and-clouds** · folder: `skills/design/threejs/scene-particles/ride-particles-and-clouds`
+- **travel-through-particles** · folder: `skills/design/threejs/scene-particles/travel-through-particles`
   Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light.
 
 ## skills/design/ui
@@ -505,6 +524,8 @@ Folder: copy it. Command: run it.
   Use when a React page needs a ready-made section, card or theme from 21st.dev, or when the user names 21st.dev.
 - **aceternity** · folder: `skills/design/ui/component-libraries/aceternity`
   Use when a React page needs an animated Aceternity UI piece (spotlight, 3D card, beams, bento grid), or when the user names Aceternity.
+- **fancy-components** · folder: `skills/design/ui/component-libraries/fancy-components`
+  Use when a React page needs cursor-reactive typography, physics effects, image trails, SVG filters or animated marquees, or when the user names Fancy Components.
 - **magicui** · folder: `skills/design/ui/component-libraries/magicui`
   Use when a React page needs an animated Magic UI piece (marquee, bento grid, border beam, text animation, device mock, animated background), or when the user names Magic UI.
 - **motion-primitives** · folder: `skills/design/ui/component-libraries/motion-primitives`
@@ -556,8 +577,8 @@ Folder: copy it. Command: run it.
   Use when a page needs a shader or WebGL effect over real HTML (liquid, glass, ripple, ASCII, dither, glitch, fire, frost), or when the user names Canvas UI.
 - **create-photo-grid-ripples** · folder: `skills/design/visual-effects/create-photo-grid-ripples`
   Give a flat photograph a 3D appearance using a depth-warped triangular grid, hover highlights and a click or tap that scatters dots and refracts the photograph. Use for image interactions without a 3D model.
-- **rain-on-controls** · folder: `skills/design/visual-effects/rain-on-controls`
-  Make rain visibly hit buttons, pills and navigation, gather on curved edges and release as moving drops. Use for contact with UI geometry, including opaque controls.
+- **puddle-ripples** · folder: `skills/design/visual-effects/puddle-ripples`
+  Animate rain impacts and ripples on puddles or other shallow water in a 3D scene or photograph.
 - **render-eyewear-and-lens-distortion** · folder: `skills/design/visual-effects/render-eyewear-and-lens-distortion`
   Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use when putting on glasses should visibly change the view through the lenses.
 

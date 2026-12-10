@@ -129,8 +129,12 @@ Browse skills by folder. Select a skill to open its files.
 
 #### [Reveals](skills/design/motion/reveals)
 
+- [masked-reveal](skills/design/motion/reveals/masked-reveal) — Reveal staggered words through a scroll-driven mask
 - [pixel-noise-text-reveal](skills/design/motion/reveals/pixel-noise-text-reveal) — Create a pixelated text entrance that resolves into sharp type. Use for…
 - [refractive-text-reveal](skills/design/motion/reveals/refractive-text-reveal) — Reveal a headline through a moving band that bends, stretches, and softens…
+- [scroll-scrubbed-word-reveal](skills/design/motion/reveals/scroll-scrubbed-word-reveal) — Reveal marked-up text word by word as scroll progress advances, while preserving…
+- [staggered-list-reveal](skills/design/motion/reveals/staggered-list-reveal) — Use when a vertical list should enter with a top-to-bottom stagger
+- [staggered-word-reveal](skills/design/motion/reveals/staggered-word-reveal) — Reveal editorial text one word at a time
 
 #### [Scroll Animation](skills/design/motion/scroll-animation)
 
@@ -139,15 +143,14 @@ Browse skills by folder. Select a skill to open its files.
 - [cinematic-scroll-storytelling](skills/design/motion/scroll-animation/cinematic-scroll-storytelling) — Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked…
 - [gsap-scrolltrigger-storytelling](skills/design/motion/scroll-animation/gsap-scrolltrigger-storytelling) — Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced…
 - [horizontal-scroll-scenes](skills/design/motion/scroll-animation/horizontal-scroll-scenes) — Build scene-by-scene chapters that advance left to right on one fixed stage…
-- [masked-reveal](skills/design/motion/scroll-animation/masked-reveal) — Reveal staggered words through a scroll-driven mask
 - [scroll-progress-timeline](skills/design/motion/scroll-animation/scroll-progress-timeline) — Turn any ordered process into a data-driven vertical or horizontal scroll story…
 - [scroll-scrubbed-object-handoff](skills/design/motion/scroll-animation/scroll-scrubbed-object-handoff) — Choreograph a reversible scroll handoff between layered illustrations, transforming a held object…
 - [scroll-scrubbed-visual-sequence](skills/design/motion/scroll-animation/scroll-scrubbed-visual-sequence) — Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized…
-- [scroll-scrubbed-word-reveal](skills/design/motion/scroll-animation/scroll-scrubbed-word-reveal) — Reveal marked-up text word by word as scroll progress advances, while preserving…
 - [scroll-world-storytelling](skills/design/motion/scroll-animation/scroll-world-storytelling) — Turn an article, case study, brand narrative, product journey, or long-form story…
 
 #### [Shot Design](skills/design/motion/shot-design)
 
+- [cinematic-visual-transformation](skills/design/motion/shot-design/cinematic-visual-transformation) — Create cinematic visual transformations for websites and interactive experiences. Use for product…
 - [design-motion-for-shot-transitions](skills/design/motion/shot-design/design-motion-for-shot-transitions) — Design motion graphics and shot transitions driven by a prop, reflection, silhouette…
 - [direct-procedural-short-films](skills/design/motion/shot-design/direct-procedural-short-films) — Plan and edit a code-rendered 3D short around character intent, visual motifs…
 
@@ -155,7 +158,6 @@ Browse skills by folder. Select a skill to open its files.
 
 - [marquee-loop](skills/design/motion/text-and-marquees/marquee-loop) — Apply seamless infinite marquee loops using duplicated items
 - [space-type](skills/design/motion/text-and-marquees/space-type) — Create animated and generative typography
-- [staggered-word-reveal](skills/design/motion/text-and-marquees/staggered-word-reveal) — Reveal editorial text one word at a time
 
 ### [Page Styles](skills/design/page-styles)
 
@@ -234,6 +236,8 @@ Browse skills by folder. Select a skill to open its files.
 
 ### [Three.js](skills/design/threejs)
 
+- [ultra-text](skills/design/threejs/ultra-text) — Use when rendering HTML and CSS text in a Three.js WebGPU scene…
+
 #### [Cameras And Orbits](skills/design/threejs/cameras-and-orbits)
 
 - [3d-orbit-inspect-demo](skills/design/threejs/cameras-and-orbits/3d-orbit-inspect-demo) — Make a 3D object lean around on hover and open a full…
@@ -251,12 +255,13 @@ Browse skills by folder. Select a skill to open its files.
 - [3d-ultra-realistic-water](skills/design/threejs/environments/3d-ultra-realistic-water) — Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum…
 - [3d-underwater-god-rays](skills/design/threejs/environments/3d-underwater-god-rays) — Add volumetric underwater god rays to a Three.js scene, marching one drifting…
 - [animate-procedural-birds](skills/design/threejs/environments/animate-procedural-birds) — Build and animate a small bird in Three.js with a recognizable species…
-- [build-lens-raindrops](skills/design/threejs/environments/build-lens-raindrops) — Add camera-space water drops, rain on glass and windshield beads that bend…
 - [cozy-interiors](skills/design/threejs/environments/cozy-interiors) — Build interactive furnished Three.js rooms
+- [depth-atmosphere](skills/design/threejs/environments/depth-atmosphere) — Add depth-dependent fog, haze, or illuminated atmosphere to a 3D scene or…
 - [forest-floor-specimen](skills/design/threejs/environments/forest-floor-specimen) — Model an animated 3D botanical study with fern fronds, folded pinnae, a…
 - [interactive-topography](skills/design/threejs/environments/interactive-topography) — Create thin elevation contours for a historical map and a raised relief…
 - [light-threejs-backgrounds](skills/design/threejs/environments/light-threejs-backgrounds) — Build a real Three.js background with directional light, atmospheric depth and restrained…
 - [perching-butterfly](skills/design/threejs/environments/perching-butterfly) — Animate a small 3D butterfly that banks in flight, approaches an actual…
+- [threejs-rain](skills/design/threejs/environments/threejs-rain) — Add falling rain to a Three.js scene or photograph, water on the…
 - [vantajs](skills/design/threejs/environments/vantajs) — Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing…
 - [webgl-landing-steering](skills/design/threejs/environments/webgl-landing-steering) — Use when creating or refining WebGL-heavy landing pages and you need to…
 
@@ -268,6 +273,7 @@ Browse skills by folder. Select a skill to open its files.
 
 #### [Materials And Rendering](skills/design/threejs/materials-and-rendering)
 
+- [2-5d-image](skills/design/threejs/materials-and-rendering/2-5d-image) — Give a still image apparent depth and limited viewpoint movement for an…
 - [3d-cloth-material](skills/design/threejs/materials-and-rendering/3d-cloth-material) — Build convincing woven cloth in Three.js, with a thread-level weave normal map…
 - [3d-high-resolution-textures](skills/design/threejs/materials-and-rendering/3d-high-resolution-textures) — Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR…
 - [3d-metal-material](skills/design/threejs/materials-and-rendering/3d-metal-material) — Build hyperrealistic PBR metal in Three.js: steel, brass, gold, copper and iron…
@@ -276,9 +282,12 @@ Browse skills by folder. Select a skill to open its files.
 - [3d-retina-resolution](skills/design/threejs/materials-and-rendering/3d-retina-resolution) — Sharp Three.js rendering on high-DPI displays
 - [3d-wood-material](skills/design/threejs/materials-and-rendering/3d-wood-material) — Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings…
 - [light-photorealistic-threejs-sets](skills/design/threejs/materials-and-rendering/light-photorealistic-threejs-sets) — Bring a Three.js film set toward photographic realism through scale, geometry, material…
+- [multi-view-2-5d-image](skills/design/threejs/materials-and-rendering/multi-view-2-5d-image) — Create interactive viewpoint changes from multiple images of the same object or…
 - [octahedral-impostors](skills/design/threejs/materials-and-rendering/octahedral-impostors) — Render distant geometry as cheap Three.js impostors
+- [paint-on-surfaces](skills/design/threejs/materials-and-rendering/paint-on-surfaces) — Create interactive paint, ivy, moss, goo, or other effects that adhere to…
 - [relight-painted-surfaces](skills/design/threejs/materials-and-rendering/relight-painted-surfaces) — Add interactive lighting to 2D artwork
 - [relight-windblown-portraits](skills/design/threejs/materials-and-rendering/relight-windblown-portraits) — Create a portrait with Seedream 5.5, isolate a true transparent PNG, relight…
+- [separate-photo-lights](skills/design/threejs/materials-and-rendering/separate-photo-lights) — Make individual lights in a photograph independently dimmable or switchable using edited…
 
 #### [Mesh Scans](skills/design/threejs/mesh-scans)
 
@@ -314,7 +323,7 @@ Browse skills by folder. Select a skill to open its files.
 #### [Scene Particles](skills/design/threejs/scene-particles)
 
 - [hover-particle-dissolve](skills/design/threejs/scene-particles/hover-particle-dissolve) — Make a hovered 3D surface break into grains around the actual pointer…
-- [ride-particles-and-clouds](skills/design/threejs/scene-particles/ride-particles-and-clouds) — Use for forward motion through pollen, seeds or rain below moving 3D…
+- [travel-through-particles](skills/design/threejs/scene-particles/travel-through-particles) — Use for forward motion through pollen, seeds or rain below moving 3D…
 
 ### [UI](skills/design/ui)
 
@@ -336,6 +345,7 @@ Browse skills by folder. Select a skill to open its files.
 
 - [21st-components](skills/design/ui/component-libraries/21st-components) — Ready-made React sections and components
 - [aceternity](skills/design/ui/component-libraries/aceternity) — Animated React components and layout effects
+- [fancy-components](skills/design/ui/component-libraries/fancy-components) — Use when a React page needs cursor-reactive typography, physics effects, image trails…
 - [magicui](skills/design/ui/component-libraries/magicui) — Find animated Magic UI components
 - [motion-primitives](skills/design/ui/component-libraries/motion-primitives) — Find animated React text, surface, and interaction primitives
 - [orev-kit](skills/design/ui/component-libraries/orev-kit) — Find interactive React widgets in Orev Kit
@@ -366,7 +376,7 @@ Browse skills by folder. Select a skill to open its files.
 
 - [canvas-ui](skills/design/visual-effects/canvas-ui) — Compose shader and WebGL effects over HTML
 - [create-photo-grid-ripples](skills/design/visual-effects/create-photo-grid-ripples) — Add depth and refractive ripples to photos
-- [rain-on-controls](skills/design/visual-effects/rain-on-controls) — Make rain visibly hit buttons, pills and navigation, gather on curved edges…
+- [puddle-ripples](skills/design/visual-effects/puddle-ripples) — Animate rain impacts and ripples on puddles or other shallow water in…
 - [render-eyewear-and-lens-distortion](skills/design/visual-effects/render-eyewear-and-lens-distortion) — Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use…
 
 #### [Animated Backgrounds](skills/design/visual-effects/animated-backgrounds)
@@ -583,8 +593,12 @@ Browse skills by folder. Select a skill to open its files.
 - design-spatial-ar-readouts skills/design/motion/first-person-scenes/design-spatial-ar-readouts
 
 ## skills/design/motion/reveals/
+- masked-reveal skills/design/motion/reveals/masked-reveal
 - pixel-noise-text-reveal skills/design/motion/reveals/pixel-noise-text-reveal
 - refractive-text-reveal skills/design/motion/reveals/refractive-text-reveal
+- scroll-scrubbed-word-reveal skills/design/motion/reveals/scroll-scrubbed-word-reveal
+- staggered-list-reveal skills/design/motion/reveals/staggered-list-reveal
+- staggered-word-reveal skills/design/motion/reveals/staggered-word-reveal
 
 ## skills/design/motion/scroll-animation/
 - animation-on-scroll skills/design/motion/scroll-animation/animation-on-scroll
@@ -592,20 +606,18 @@ Browse skills by folder. Select a skill to open its files.
 - cinematic-scroll-storytelling skills/design/motion/scroll-animation/cinematic-scroll-storytelling
 - gsap-scrolltrigger-storytelling skills/design/motion/scroll-animation/gsap-scrolltrigger-storytelling
 - horizontal-scroll-scenes skills/design/motion/scroll-animation/horizontal-scroll-scenes
-- masked-reveal skills/design/motion/scroll-animation/masked-reveal
 - scroll-progress-timeline skills/design/motion/scroll-animation/scroll-progress-timeline
 - scroll-scrubbed-object-handoff skills/design/motion/scroll-animation/scroll-scrubbed-object-handoff
 - scroll-scrubbed-visual-sequence skills/design/motion/scroll-animation/scroll-scrubbed-visual-sequence
-- scroll-scrubbed-word-reveal skills/design/motion/scroll-animation/scroll-scrubbed-word-reveal
 - scroll-world-storytelling skills/design/motion/scroll-animation/scroll-world-storytelling
 
 ## skills/design/motion/shot-design/
+- cinematic-visual-transformation skills/design/motion/shot-design/cinematic-visual-transformation
 - design-motion-for-shot-transitions skills/design/motion/shot-design/design-motion-for-shot-transitions
 - direct-procedural-short-films skills/design/motion/shot-design/direct-procedural-short-films
 
 ## skills/design/motion/text-and-marquees/
 - marquee-loop skills/design/motion/text-and-marquees/marquee-loop
-- staggered-word-reveal skills/design/motion/text-and-marquees/staggered-word-reveal
 
 ## skills/design/page-styles/dark-and-glass/
 - blue-laser-clean-glass-layout skills/design/page-styles/dark-and-glass/blue-laser-clean-glass-layout
@@ -667,6 +679,9 @@ Browse skills by folder. Select a skill to open its files.
 - hairline-create skills/design/technical-linework/hairline-create
 - technical-wireframe-info-layout skills/design/technical-linework/technical-wireframe-info-layout
 
+## skills/design/threejs/
+- ultra-text npx skills add Makio64/ultra-text --skill ultra-text -a claude-code -a codex -y
+
 ## skills/design/threejs/cameras-and-orbits/
 - 3d-orbit-inspect-demo skills/design/threejs/cameras-and-orbits/3d-orbit-inspect-demo
 - add-mouse-driven-orbit skills/design/threejs/cameras-and-orbits/add-mouse-driven-orbit
@@ -682,15 +697,17 @@ Browse skills by folder. Select a skill to open its files.
 - 3d-ultra-realistic-water skills/design/threejs/environments/3d-ultra-realistic-water
 - 3d-underwater-god-rays skills/design/threejs/environments/3d-underwater-god-rays
 - animate-procedural-birds skills/design/threejs/environments/animate-procedural-birds
-- build-lens-raindrops skills/design/threejs/environments/build-lens-raindrops
+- depth-atmosphere skills/design/threejs/environments/depth-atmosphere
 - forest-floor-specimen skills/design/threejs/environments/forest-floor-specimen
 - interactive-topography skills/design/threejs/environments/interactive-topography
 - light-threejs-backgrounds skills/design/threejs/environments/light-threejs-backgrounds
 - perching-butterfly skills/design/threejs/environments/perching-butterfly
+- threejs-rain skills/design/threejs/environments/threejs-rain
 - vantajs skills/design/threejs/environments/vantajs
 - webgl-landing-steering skills/design/threejs/environments/webgl-landing-steering
 
 ## skills/design/threejs/materials-and-rendering/
+- 2-5d-image skills/design/threejs/materials-and-rendering/2-5d-image
 - 3d-cloth-material skills/design/threejs/materials-and-rendering/3d-cloth-material
 - 3d-high-resolution-textures skills/design/threejs/materials-and-rendering/3d-high-resolution-textures
 - 3d-metal-material skills/design/threejs/materials-and-rendering/3d-metal-material
@@ -699,8 +716,11 @@ Browse skills by folder. Select a skill to open its files.
 - 3d-retina-resolution skills/design/threejs/materials-and-rendering/3d-retina-resolution
 - 3d-wood-material skills/design/threejs/materials-and-rendering/3d-wood-material
 - light-photorealistic-threejs-sets skills/design/threejs/materials-and-rendering/light-photorealistic-threejs-sets
+- multi-view-2-5d-image skills/design/threejs/materials-and-rendering/multi-view-2-5d-image
+- paint-on-surfaces skills/design/threejs/materials-and-rendering/paint-on-surfaces
 - relight-painted-surfaces skills/design/threejs/materials-and-rendering/relight-painted-surfaces
 - relight-windblown-portraits skills/design/threejs/materials-and-rendering/relight-windblown-portraits
+- separate-photo-lights skills/design/threejs/materials-and-rendering/separate-photo-lights
 
 ## skills/design/threejs/mesh-scans/
 - 3d-survey-scan skills/design/threejs/mesh-scans/3d-survey-scan
@@ -726,7 +746,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/threejs/scene-particles/
 - hover-particle-dissolve skills/design/threejs/scene-particles/hover-particle-dissolve
-- ride-particles-and-clouds skills/design/threejs/scene-particles/ride-particles-and-clouds
+- travel-through-particles skills/design/threejs/scene-particles/travel-through-particles
 
 ## skills/design/ui/
 - branching-sidebar skills/design/ui/branching-sidebar
@@ -739,6 +759,7 @@ Browse skills by folder. Select a skill to open its files.
 - shade-glass-button-press skills/design/ui/buttons-and-menus/shade-glass-button-press
 
 ## skills/design/ui/component-libraries/
+- fancy-components skills/design/ui/component-libraries/fancy-components
 - pick-ui-library skills/design/ui/component-libraries/pick-ui-library
 - thinking-orbs skills/design/ui/component-libraries/thinking-orbs
 
@@ -758,7 +779,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/visual-effects/
 - create-photo-grid-ripples skills/design/visual-effects/create-photo-grid-ripples
-- rain-on-controls skills/design/visual-effects/rain-on-controls
+- puddle-ripples skills/design/visual-effects/puddle-ripples
 - render-eyewear-and-lens-distortion skills/design/visual-effects/render-eyewear-and-lens-distortion
 
 ## skills/design/visual-effects/animated-backgrounds/

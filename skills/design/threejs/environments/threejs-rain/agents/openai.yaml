@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js Rain"
+  short_description: "Add scene rain, lens droplets or rain on controls"
+  default_prompt: "Use $threejs-rain to add the requested rain, lens droplets or control impacts."
