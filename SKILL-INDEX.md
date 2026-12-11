@@ -105,6 +105,7 @@ Browse skills by folder. Select a skill to open its files.
 
 #### [Reflow](skills/design/layout/reflow)
 
+- [grid-to-stack](skills/design/layout/reflow/grid-to-stack) — Create or refine fluid UI transitions that transform a grid of tiles…
 - [layout-reflow](skills/design/layout/reflow/layout-reflow) — Animate nearby content as a featured item changes size or slot, or…
 - [reflow-cluster](skills/design/layout/reflow/reflow-cluster) — Build expandable clusters of round items whose neighbors make room for focus…
 
@@ -589,6 +590,7 @@ Browse skills by folder. Select a skill to open its files.
 - split-layout-technical skills/design/layout/split-layout-technical
 
 ## skills/design/layout/reflow/
+- grid-to-stack skills/design/layout/reflow/grid-to-stack
 - layout-reflow skills/design/layout/reflow/layout-reflow
 - reflow-cluster skills/design/layout/reflow/reflow-cluster
 
