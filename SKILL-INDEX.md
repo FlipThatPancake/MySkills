@@ -101,8 +101,12 @@ Browse skills by folder. Select a skill to open its files.
 - [framed-grid-layout](skills/design/layout/framed-grid-layout) — Build structured grids with thin visible frames
 - [image-first-grid-layout](skills/design/layout/image-first-grid-layout) — Build grids around full-bleed photography
 - [image-to-code](skills/design/layout/image-to-code) — Elite website image-to-code skill for Codex. For visually important web tasks, it…
-- [layout-reflow](skills/design/layout/layout-reflow) — Animate nearby content as a featured item changes size or slot, or…
 - [split-layout-technical](skills/design/layout/split-layout-technical) — Build two-panel layouts with technical framing
+
+#### [Reflow](skills/design/layout/reflow)
+
+- [layout-reflow](skills/design/layout/reflow/layout-reflow) — Animate nearby content as a featured item changes size or slot, or…
+- [reflow-cluster](skills/design/layout/reflow/reflow-cluster) — Build expandable clusters of round items whose neighbors make room for focus…
 
 ### [Mobile](skills/design/mobile)
 
@@ -582,8 +586,11 @@ Browse skills by folder. Select a skill to open its files.
 - framed-grid-layout skills/design/layout/framed-grid-layout
 - image-first-grid-layout skills/design/layout/image-first-grid-layout
 - image-to-code skills/design/layout/image-to-code
-- layout-reflow skills/design/layout/layout-reflow
 - split-layout-technical skills/design/layout/split-layout-technical
+
+## skills/design/layout/reflow/
+- layout-reflow skills/design/layout/reflow/layout-reflow
+- reflow-cluster skills/design/layout/reflow/reflow-cluster
 
 ## skills/design/mobile/
 - mobile-native skills/design/mobile/mobile-native
