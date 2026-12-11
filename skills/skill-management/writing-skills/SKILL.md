@@ -15,7 +15,7 @@ A user's request for the skill is enough grounding. If the idea is your own and 
 
 For each proposed instruction, consider:
 
-- Does the current host already provide this behavior? If so, omit it unless a task-specific difference matters.
+- Does the current host already provide this behavior? If so, omit it. If a task-specific difference matters, state only that difference.
 - Is it already stated in context loaded every session, such as project instructions or an index? If so, point to it instead of restating it.
 - Is this a durable preference, domain decision, required output, or known failure the skill needs to address?
 - Would stating the desired result leave useful freedom? Prescribe the method only when the method is necessary for correctness or a stated preference.
@@ -30,14 +30,13 @@ A domain workflow can be valuable: one algebra step at a time may be essential t
 - State the wanted behavior. Use "never" or "don't" only for a hard guardrail, and pair it with what to do instead.
 - Give an exception its own "if" line. "X unless it matters" invites the agent to argue its way out.
 - Match strictness to the consequence of getting that part wrong. Keep exact steps or schemas when necessary; leave judgment where several methods work.
-- End a step with a check the agent can verify ("every changed file named", not "understood").
+- Done: State the finished result as a check the agent can verify ("every changed file named", not "understood"). Put a check inside a step only where a later step depends on it.
 - Structure: Prefer `label: instruction` for independent rules, tables for comparisons, and numbered steps when order matters.
 - Prose: Use short paragraphs to explain a mechanism, dependency, or tradeoff.
 - Precision: Preserve conditions, exceptions, units, and required outputs when shortening.
 - Editing: Keep terms consistent and remove generic advice, duplication, and rules whose reason no longer applies.
-- Rationale: State the rule directly and explain why only where it would otherwise look arbitrary.
-- Decision questions: Ask what the agent needs to notice, then state how the answer changes its action.
-- Keep those questions internal unless the answer belongs in the requested output.
+- Rationale: Give each rule its reason in a clause, so the agent can judge cases the rule doesn't name.
+- Decision questions: Ask what the agent needs to notice, then state how the answer changes its action. Keep the questions internal. If an answer belongs in the requested output, include it there.
 - Organization: Choose the body's structure from the skill's job, using the patterns reference when useful.
 - Sections: Include only sections that carry useful instructions or knowledge.
 - Revision: Preserve an existing structure when it serves the task well.
