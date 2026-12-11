@@ -142,6 +142,8 @@ Folder: copy it. Command: run it.
 
 ## skills/design/layout/reflow
 
+- **grid-to-stack** · folder: `skills/design/layout/reflow/grid-to-stack`
+  Create or refine fluid UI transitions that transform a grid of tiles, cards, or discs into a layered stack.
 - **layout-reflow** · folder: `skills/design/layout/reflow/layout-reflow`
   Animate nearby content as a featured item changes size or slot, or as an independent object passes through it. Use for layouts that make room for a changing item or shift text, cards, and labels around a moving object.
 - **reflow-cluster** · folder: `skills/design/layout/reflow/reflow-cluster`
