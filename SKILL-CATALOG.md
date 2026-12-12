@@ -109,6 +109,11 @@ Folder: copy it. Command: run it.
 - **review-animations** · folder: `skills/design/design-review/motion-audits/review-animations`
   Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.
 
+## skills/design/design-review/web-fixes
+
+- **fix-overscroll-border** · folder: `skills/design/design-review/web-fixes/fix-overscroll-border`
+  Use when a page border moves or breaks during elastic overscroll.
+
 ## skills/design/image-generation
 
 - **codex-gpt-image-2-5-flare** · folder: `skills/design/image-generation/codex-gpt-image-2-5-flare`

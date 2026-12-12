@@ -33,6 +33,8 @@ The description decides whether the skill loads. List its triggers, most common 
 
 ## Package
 
+- Focused skills: Read [focused-skills.md](references/focused-skills.md)
+  when a skill captures one small fix, technique, or convention.
 - Main file: the whole job, one topic per file. Link each resource from it with when to load it, never from another resource. Move edge-case detail into its own on-demand reference; a resource over 100 lines opens with a contents list.
 - Support files: bundle a script, template or check when it makes a repeated or fragile part consistent, or holds a boundary the job must not cross. Keep its interface general, since a script that settles every case in advance caps what the agent can do. Ship it working, with its inputs, outputs and an actionable error.
 - One place per fact: point to context that loads every session, such as project instructions or an index, rather than restating it. Related skills from one source become one skill with references.
