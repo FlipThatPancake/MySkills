@@ -45,6 +45,8 @@ Keep the user's preferences and expertise. When a failure repeats, find its caus
 
 ## Before showing a draft
 
+Review the finished draft in a fresh agent, not as its author, with the host's skill-authoring and prompt-audit helpers where it has them (`skill-creator`, `/doctor prompt-audit`): an author reads past their own lines. Then answer these and propose.
+
 - Would the agent do worse without each line?
 - Does every rule carry its reason, and every exception its own "if" line?
 - Is the method open wherever order doesn't matter?
