@@ -536,10 +536,22 @@ Folder: copy it. Command: run it.
   Use when a React page needs a ready-made section, card or theme from 21st.dev, or when the user names 21st.dev.
 - **aceternity** · folder: `skills/design/ui/component-libraries/aceternity`
   Use when a React page needs an animated Aceternity UI piece (spotlight, 3D card, beams, bento grid), or when the user names Aceternity.
+- **base-ui** · folder: `skills/design/ui/component-libraries/base-ui`
+  Use when building accessible, unstyled React controls or a custom design system, or when the user names Base UI.
+- **coss-ui** · folder: `skills/design/ui/component-libraries/coss-ui`
+  Use when building styled React application controls on Base UI and Tailwind, or when the user names coss ui.
+- **craftwork-components** · folder: `skills/design/ui/component-libraries/craftwork-components`
+  Use when searching across multiple React component libraries for a visual or interaction, or when the user names Craftwork components.
+- **dice-ui** · folder: `skills/design/ui/component-libraries/dice-ui`
+  Use when a React app needs a data grid, file upload, color picker, stepper or other composable shadcn/ui control, or when the user names Dice UI.
 - **fancy-components** · folder: `skills/design/ui/component-libraries/fancy-components`
   Use when a React page needs cursor-reactive typography, physics effects, image trails, SVG filters or animated marquees, or when the user names Fancy Components.
+- **kokonut-ui** · folder: `skills/design/ui/component-libraries/kokonut-ui`
+  Use when building a React AI chat, agent interface or surrounding app controls, or when the user names Kokonut UI.
 - **magicui** · folder: `skills/design/ui/component-libraries/magicui`
   Use when a React page needs an animated Magic UI piece (marquee, bento grid, border beam, text animation, device mock, animated background), or when the user names Magic UI.
+- **motion-brew** · folder: `skills/design/ui/component-libraries/motion-brew`
+  Use when a React app needs animated cards, forms, charts, menus or buttons, or when the user names Motion Brew.
 - **motion-primitives** · folder: `skills/design/ui/component-libraries/motion-primitives`
   Use when a React page needs animated text, border trail, spotlight, tilt, dock, morphing dialog or progressive blur effects, or when the user names Motion-Primitives.
 - **orev-kit** · folder: `skills/design/ui/component-libraries/orev-kit`
@@ -550,10 +562,16 @@ Folder: copy it. Command: run it.
   Use when building or restyling an AI chat or agent interface (prompt input, messages, streaming text, reasoning, tool calls, sources, loaders), or when the user names prompt-kit.
 - **react-bits** · folder: `skills/design/ui/component-libraries/react-bits`
   Use when a React page needs an animated text, cursor, hover, card or background effect, or when the user names React Bits.
+- **skiper-ui** · folder: `skills/design/ui/component-libraries/skiper-ui`
+  Use when a React page needs an unusual animated interaction such as a dynamic island, image reveal or cursor effect, or when the user names Skiper UI.
+- **tailark** · folder: `skills/design/ui/component-libraries/tailark`
+  Use when building a marketing site from React sections or pages with shadcn/ui, or when the user names Tailark.
 - **thinking-orbs** · folder: `skills/design/ui/component-libraries/thinking-orbs`
   Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, copilot, voice, search, generation, or tool-running interface needs a semantic working, searching, solving, listening, composing, or shaping state; when replacing a generic spinner with an AI activity orb; or when implementing the library's size, theme, speed, pause, reduced-motion, and canvas behavior.
 - **uiverse** · folder: `skills/design/ui/component-libraries/uiverse`
   Use when a page needs an animated micro-interaction (button, loader, toggle, checkbox, card, input) or the user wants ideas from Uiverse.
+- **velora-ui** · folder: `skills/design/ui/component-libraries/velora-ui`
+  Use when a React landing page needs animated components or complete marketing sections, or when the user names Velora UI.
 
 ## skills/design/ui/glass
 

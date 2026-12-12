@@ -27,6 +27,11 @@ Do not provide any other information until the user asks a question.
 | Task | Library |
 | --- | --- |
 | Unstyled, accessible UI components (dialogs, popovers, menus, selects…) | [base-ui](https://base-ui.com) |
+| Styled Base UI controls for React applications | [coss ui](https://coss.com/ui) |
+| Composable app controls such as data grids, file uploads and color pickers | [Dice UI](https://diceui.com/) |
+| AI chat and agent interface components | [Kokonut UI](https://kokonutui.com/) |
+| Marketing sections and pages | [Tailark](https://tailark.com/) |
+| Search across components from multiple libraries | [Craftwork](https://craftwork.design/components) |
 | Command menus (⌘K palettes) | [cmdk](https://cmdk.paco.me) |
 | Toasts / notifications | [Sonner](https://sonner.emilkowal.ski) |
 | Drawers / bottom sheets | [Base UI Drawer](https://base-ui.com/react/components/drawer) |
@@ -38,6 +43,10 @@ Do not provide any other information until the user asks a question.
 | Task | Library |
 | --- | --- |
 | General-purpose animation (springs, layout animations, enter/exit) | [motion](https://motion.dev) (Framer Motion) |
+| Animated product cards, forms, charts and menus | [Motion Brew](https://motion-brew.com/) |
+| Animated components and marketing blocks | [Velora UI](https://velora.colorlib.com/) |
+| Animated text, dialogs and small interaction primitives | [Motion Primitives](https://motion-primitives.com/) |
+| Unusual animated interactions, including dynamic islands | [Skiper UI](https://skiper-ui.com/) |
 | Animating numbers (counters, prices, stats) | [NumberFlow](https://number-flow.barvian.me) |
 | Animated text components | [torph](https://torph.lochie.me/) |
 | Cursor-reactive typography, physics effects, image trails and animated marquees | [Fancy Components](https://www.fancycomponents.dev/) |
