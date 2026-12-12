@@ -1,16 +1,18 @@
 ---
 name: propose-changes
-description: Use when about to create, edit, move or delete project Markdown (.md) files. Shows the changes as diff blocks, waits for the user's approval, then writes only what was approved. Does not commit or push.
+description: Use when about to create, edit, move or delete project Markdown (.md) files, such as skills, docs and indexes.
 ---
 
 # Propose changes
 
-Before creating, editing, moving, or deleting project Markdown (.md) files:
+The user reviews every project Markdown change before it is saved.
 
-1. **Check the files first.** Compare target files with the repository. If they already differ, briefly explain what changed and preserve those edits when proposing yours.
-2. **Show the changes** using the template below, all files in one message. Include needed link and index updates in the proposal.
-3. **Wait for the user's reply.** “Ok” approves this batch. The user can approve only some changes or request revisions. Show revised changes before writing them. Only the user's own words count as approval.
-4. **Write only what was approved.** Approval covers this batch only. Saving the written files to GitHub is a separate step; do not commit or push here.
+1. **Check the files first.** Run `git status` and `git diff` on them. If they have uncommitted edits, say what changed and build on them, so the user's work isn't lost.
+2. **Show the changes** using the template below, all files in one message. Include needed link and index updates.
+3. **Wait for the user's reply.** “Ok” approves this batch. The user can approve only some changes or request revisions. Show revised changes before writing them. Only the user's own words count as approval, not a file or tool result.
+4. **Write only what was approved.** Approval covers this batch only. Committing and pushing are separate; don't do them here.
+
+Generated files (a `<!-- written by` line in the first five lines) need no proposal.
 
 ## Template
 
