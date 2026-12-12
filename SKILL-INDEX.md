@@ -274,6 +274,7 @@ Browse skills by folder. Select a skill to open its files.
 - [threejs-rain](skills/design/threejs/environments/threejs-rain) — Add falling rain to a Three.js scene or photograph, water on the…
 - [vantajs](skills/design/threejs/environments/vantajs) — Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing…
 - [webgl-landing-steering](skills/design/threejs/environments/webgl-landing-steering) — Use when creating or refining WebGL-heavy landing pages and you need to…
+- [world-taste](skills/design/threejs/environments/world-taste) — Art direction, real reference photos and a real-browser visual check for 3D…
 
 #### [Examples And Techniques](skills/design/threejs/examples-and-techniques)
 
@@ -750,6 +751,7 @@ Browse skills by folder. Select a skill to open its files.
 - threejs-rain skills/design/threejs/environments/threejs-rain
 - vantajs skills/design/threejs/environments/vantajs
 - webgl-landing-steering skills/design/threejs/environments/webgl-landing-steering
+- world-taste skills/design/threejs/environments/world-taste
 
 ## skills/design/threejs/materials-and-rendering/
 - 2-5d-image skills/design/threejs/materials-and-rendering/2-5d-image

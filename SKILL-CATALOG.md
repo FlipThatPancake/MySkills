@@ -408,6 +408,8 @@ Folder: copy it. Command: run it.
   Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js).
 - **webgl-landing-steering** · folder: `skills/design/threejs/environments/webgl-landing-steering`
   Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium, technical, playful, cinematic) while balancing conversion clarity, performance, and implementation complexity.
+- **world-taste** · folder: `skills/design/threejs/environments/world-taste`
+  Art direction, real reference photos and a real-browser visual check for 3D worlds built in three.js, react-three-fiber or WebGPU, so a scene reads as a real place at a real time of day instead of a tech demo. Covers terrain, sky and light, water, grass, trees, props, characters, motion, audio and shipping a recording. Use whenever building, improving or reviewing a 3D scene, browser game world, environment, landscape, city, level, cinematic or diorama. Not for 2D UI, charts or flat illustration.
 
 ## skills/design/threejs/examples-and-techniques
 
