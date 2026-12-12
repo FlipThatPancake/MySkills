@@ -8,6 +8,6 @@
 - `ship`: Use when the user says "ship it", "ship to main", "PR to main", "push now", "save my work", "sync", "pull" or "update from GitHub", and at the start of a session. `.agents/skills/ship/SKILL.md`
 - `skill-router`: Use when the user says "find a skill" or asks which skills could help, when a task needs a skill this project lacks, or when briefing a new thread. `.agents/skills/skill-router/SKILL.md`
 - `talkback`: Use when any HTML page or web app the user will look at, such as a website, prototype or tool, should let them leave Figma-style pinned comments (Talkback) and export them as JSON to paste into the chat. `.agents/skills/talkback/SKILL.md`
-- `try-variants`: Use when the user asks for prototypes, variants, or "a few ideas" of a screen, or wants to try how some logic feels before building it. Builds throwaway versions to compare; any worth comparing again become a setting in the real product. `.agents/skills/try-variants/SKILL.md`
+- `try-variants`: Use when the user asks for prototypes, variants, mockups, "a few ideas" or options for a screen, or wants to try how some logic feels before building it. `.agents/skills/try-variants/SKILL.md`
 - `wait-what`: Use when the user says /wait-what, "I don't understand that", "what?" or otherwise shows a reply did not land. `.agents/skills/wait-what/SKILL.md`
 - `writing-skills`: Use before writing, editing or reviewing any skill or file in a skill's folder, including turning a workflow into a skill or editing project instructions that load one. `.agents/skills/writing-skills/SKILL.md`
