@@ -11,12 +11,13 @@ A user's request is reason enough to write a skill. If the skill is your own ide
 
 ## What to write
 
-- Goal: what the job is for and what done looks like, as a check the agent can verify ("every changed file named", not "understood").
+- Goal: what the job is for and what done looks like, as a check the agent can verify ("every changed file named", not "understood"). Where done is a matter of taste, name what the result is held against, such as a reference page or image, since otherwise the agent decides alone when it is finished.
 - Reasons: each rule with its reason in a clause, so the agent can judge cases the rule doesn't name.
 - Knowledge: decisions, conventions, facts and traps the agent can't read from files or tools. A well-known term beats a sentence that describes it.
-- Method: steps only where their order or completeness matters, and exact commands only where one sequence is safe. Elsewhere the agent's own plan usually beats a script.
+- Method: steps only where their order or completeness matters, and exact commands only where one sequence is safe. Elsewhere the agent's own plan usually beats a script, and phases or handoffs that existed because the work was slow by hand only add stops.
 - Output: what a result must contain and keep consistent. The agent picks the layout, since hosts render differently. If a person or tool parses the result, give the exact format.
-- Limits: a real time, token or spend limit, sized to the work, and whether to finish fast or use what is available.
+- Limits: a real time, token or spend limit, sized to the whole job, and whether to finish fast or use what is available. A limit too small for the job makes the agent stop and hand off work that nothing picks up.
+- Blockers: on a long or unattended job, say where to record what stopped it, such as a missing file, a credential that fails or a tool that returns nothing, so a person sees it and the next revision has evidence.
 - Examples: labelled as examples, so they show one case without narrowing the skill to it.
 - Exceptions: each on its own "if" line. "X unless it matters" invites the agent to argue its way out.
 
@@ -24,8 +25,7 @@ A user's request is reason enough to write a skill. If the skill is your own ide
 
 - Write the wanted behavior at normal volume. Keep "never" for a hard guardrail and pair it with what to do instead. IMPORTANT, MUST, CRITICAL and "be extra careful" raise cost without raising care; the host's effort setting controls depth.
 - Leave to the host: "think step by step", "double-check your work", a review after each step, required sub-agents or specialist roles, and fixed planning or test cycles. In Anthropic's tests these lines added cost and no accuracy.
-- Keep lines short: `label: rule` for independent rules, a short paragraph where reasoning connects them.
-- State the current rule only; git keeps the history.
+- Keep lines short, and state the current rule only; git keeps the history.
 
 ## Description
 
@@ -34,14 +34,14 @@ The description decides whether the skill loads. List its triggers, most common 
 ## Package
 
 - Main file: the whole job, one topic per file. Link each resource from it with when to load it, never from another resource. Move edge-case detail into its own on-demand reference; a resource over 100 lines opens with a contents list.
-- Support files: bundle a script, template or check when it makes a repeated or fragile part consistent. Ship it working, with its inputs, outputs and an actionable error.
+- Support files: bundle a script, template or check when it makes a repeated or fragile part consistent, or holds a boundary the job must not cross. Keep its interface general, since a script that settles every case in advance caps what the agent can do. Ship it working, with its inputs, outputs and an actionable error.
 - One place per fact: point to context that loads every session, such as project instructions or an index, rather than restating it. Related skills from one source become one skill with references.
 - Self-contained: name another skill only if it is always installed alongside, as ship and propose-changes are, since the reader may have no other.
 - Portable: the same folder works in Claude Code and ChatGPT/Codex. Read [platforms.md](references/platforms.md) when a skill uses a host-specific feature or a project loads it. [sources.md](references/sources.md) lists the guidance behind this skill.
 
 ## Revising a skill
 
-Keep the user's preferences and expertise. When a failure repeats, find its cause, such as missing knowledge, an unclear goal or a missing tool, and fix that rather than adding another rule. Remove rules whose reason no longer holds, and re-check old rules when a new model arrives. In Claude Code, `/doctor prompt-audit` flags lines written for older models.
+Keep the user's preferences and expertise. When a failure repeats, find its cause, such as missing knowledge, an unclear goal or a missing tool, and fix that rather than adding another rule. Remove rules whose reason no longer holds, and re-check old rules when a new model arrives. When the output is thin rather than wrong, raise the host's effort before adding lines. A new model is also the time to retry what the last one couldn't do, with a clearer request and a way to check the result. In Claude Code, `/doctor prompt-audit` flags lines written for older models.
 
 ## Before showing a draft
 
