@@ -83,6 +83,10 @@ Browse skills by folder. Select a skill to open its files.
 - [interrupt-ui](skills/design/design-review/motion-audits/interrupt-ui) — Make every animation interruptible — interrupt each one halfway, find the ones…
 - [review-animations](skills/design/design-review/motion-audits/review-animations) — Critique motion design and animation code
 
+#### [Web Fixes](skills/design/design-review/web-fixes)
+
+- [fix-overscroll-border](skills/design/design-review/web-fixes/fix-overscroll-border) — Use when a page border moves or breaks during elastic overscroll
+
 ### [Image Generation](skills/design/image-generation)
 
 - [codex-gpt-image-2-5-flare](skills/design/image-generation/codex-gpt-image-2-5-flare) — Generate or edit artwork with built-in Codex image gen, especially transparent PNG…
@@ -571,6 +575,9 @@ Browse skills by folder. Select a skill to open its files.
 - improve-animations skills/design/design-review/motion-audits/improve-animations
 - interrupt-ui skills/design/design-review/motion-audits/interrupt-ui
 - review-animations skills/design/design-review/motion-audits/review-animations
+
+## skills/design/design-review/web-fixes/
+- fix-overscroll-border skills/design/design-review/web-fixes/fix-overscroll-border
 
 ## skills/design/image-generation/
 - codex-gpt-image-2-5-flare skills/design/image-generation/codex-gpt-image-2-5-flare
