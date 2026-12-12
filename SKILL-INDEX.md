@@ -459,6 +459,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## [Software Development](skills/software-development)
 
+- [security-audit](skills/software-development/security-audit) — Use when asked to audit an app for security before launch, check…
 - [write-swift](skills/software-development/write-swift) — Write and review modern Swift
 
 ### [Device Integrations](skills/software-development/device-integrations)
@@ -860,6 +861,7 @@ Browse skills by folder. Select a skill to open its files.
 - writing-skills skills/skill-management/writing-skills
 
 ## skills/software-development/
+- security-audit skills/software-development/security-audit
 - write-swift skills/software-development/write-swift
 
 ## skills/software-development/device-integrations/
