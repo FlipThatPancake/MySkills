@@ -1,60 +1,38 @@
 ---
 name: grill-me
-description: Interviews the user about plans, issues, and open decisions when they say "grill me". A shared plan alone does not start an interview.
+description: Use when the user says "grill me", or explicitly asks to be interviewed, challenged or stress-tested on a plan, an issue list or open decisions.
 ---
 
 # Grill me
 
-Interview the user relentlessly until you reach a shared understanding. Challenge the plan: press on vague answers, flag contradictions with what's settled, ask what would make it fail and whether a completely different approach would beat it. Don't manufacture disagreement when their reasoning is sound.
-
-## Prepare
-
-Grill whatever the user gives you: pasted issues, a project vision, project files (read as the project's instructions direct), a saved grill file (see `references/saving.md`), or open questions from earlier in this conversation. First organize it: group what overlaps, conflicts, or depends on each other, and surface problems the user can't see: undecided points, contradictions, vague or missing
-information, likely bugs. Refer to the user's issues by their numbers.
-
-Model it as a decision tree: each decision branches into the decisions that depend on it. Look up facts yourself; the decisions are the user's.
+Goal: you and the user reach a shared understanding of a plan before anyone builds it, by finding what is undecided, contradictory, vague or likely to fail, and getting the user's decision on each. Done when every open point is decided or knowingly parked and the user has confirmed a summary of the decisions.
 
 ## Start
+Grill whatever the user points at: pasted issues, a vision, project files, a saved grill, or open questions from earlier in the conversation. Read it all, then open with what you're grilling, the main problems you see and your first question, so the user can redirect you without an extra round. Refer to the user's issues by their numbers, because those are the names they already use.
 
-Say what you're grilling and where you'd start. If there are many plausible starting points, first ask which branch to start from.
+Look up facts yourself in files, code or the web, and bring the user only decisions, because their time goes to what only they can judge.
 
-## Walk the tree
+## Asking
+- Order: ask first about decisions that others depend on, because their answers can make later questions moot. When an answer changes the goal, the scope or a core issue, say which settled decisions reopen.
+- Pace: one question at a time, since each answer can change the next question. If the user asks for more ("rounds of 3", "whole branch"), ask that many.
+- Standalone: each question makes sense on its own, in plain words, so the user can answer it cold.
+- Options: give several real options with their trade-offs and recommend one, because grilling doubles as brainstorming. Include a different approach when one might beat the plan. If the host has a question tool and the options fit it, use it, since the user can then answer with one tap.
+- Numbers: number questions across the session and keep the numbers, so the user can point back ("ask again Q7") and a saved grill can resume.
+- Challenge: press on vague answers, flag contradictions with what's settled, and ask what would make the plan fail. When the user's reasoning is sound, say so and move on, because manufactured disagreement wastes their time.
 
-Each branch has a frontier: the questions answerable now, because nothing they depend on is still open. Ask only from the frontier, and choose the branch unless the user steers. When an answer changes something fundamental (the goal, the scope, a core issue), rebuild the tree and say which settled decisions reopen.
-
-## Ask clearly
-
-Use plain language and define technical terms. Every question must make sense on its own. Offer 3–5 options (fewer only if no more are feasible), leaning toward more since grilling doubles as brainstorming. Mark one or two as recommended.
-
-Use this format for every question, including in a question tool such as AskUserQuestion when the options fit:
+Lay out each question like this; in a question tool, use the same parts.
 
 ```
-❓ **Q[n] · [position] — [branch or issue #] — [the question, in one line]**
+❓ **Q[n]. [The question, in one line]**
 
-[Background in plain, full sentences, as long as it needs to be: where this sits in the plan, what the problem actually is, and what depends on the answer.]
+[Background in full sentences: what is being decided, why it matters, and what depends on it.]
 
-**A.** ⭐ **[Option]** — [its advantages; its disadvantages or risks]
-
-**B.** **[Option]** — [its advantages; its disadvantages or risks]
-
-**C.** **[Option]** — [its advantages; its disadvantages or risks]
-
----
+**A.** ⭐ **[Option]**: [its advantages; its risks]
+**B.** **[Option]**: [its advantages; its risks]
 ```
 
-Number questions across the session, never renumbering. [position] is "3/4 this round" when asking several, or "14 open" when asking one.
-
-## Commands
-
-The user may say at any point:
-- **rounds of N** / **whole branch**: change pace (default: one question at a time)
-- **tree**: show the decision tree and the questions answerable now
-- **deeper**: rethink the current question
-- **ask again Qn**: undo that answer and re-ask it
-- **save**: write the grill to a file for a later session
-
-The first time one is used, read `references/commands.md`; for **save**, read `references/saving.md`.
+## Requests during a grill
+The user may change the pace, ask to see the tree of settled, open and parked decisions ("tree"), ask you to rethink the current question ("deeper"), or reopen an earlier answer ("ask again Q7"), which also reopens what was settled because of it. After showing the tree or saving, wait for the user, since they asked in order to look, often to pick where to go next. For "save", or a saved grill to resume, read [saving.md](references/saving.md).
 
 ## Finishing
-
-When no questions remain, or you can predict the user's remaining answers (show your guesses), summarize the decisions and ask the user to confirm. Don't act on the plan until they do.
+When no questions remain, or you can predict the user's remaining answers (show your guesses so they can correct them), summarize the decisions and ask the user to confirm. Act on the plan after they confirm, because the grill's output is their decisions.
