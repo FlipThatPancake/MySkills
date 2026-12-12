@@ -95,6 +95,7 @@ Browse skills by folder. Select a skill to open its files.
 ### [Interaction](skills/design/interaction)
 
 - [apple-design](skills/design/interaction/apple-design) — Apply Apple’s interaction principles to the web
+- [dropdown-menu-triangle](skills/design/interaction/dropdown-menu-triangle) — Keep a hover submenu open while the cursor aims at it
 - [gestures](skills/design/interaction/gestures) — Build direct-manipulation drag and swipe interactions
 
 ### [Layout](skills/design/layout)
@@ -608,6 +609,7 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/interaction/
 - apple-design skills/design/interaction/apple-design
+- dropdown-menu-triangle skills/design/interaction/dropdown-menu-triangle
 - gestures skills/design/interaction/gestures
 
 ## skills/design/layout/

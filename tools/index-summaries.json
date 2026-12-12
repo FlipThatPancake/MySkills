@@ -42,6 +42,7 @@
   "frame-capture": "Record frame-exact 60 fps browser video",
   "framed-grid-layout": "Build structured grids with thin visible frames",
   "gestures": "Build direct-manipulation drag and swipe interactions",
+  "dropdown-menu-triangle": "Keep a hover submenu open while the cursor aims at it",
   "glsl-studies": "Create procedural GLSL materials and effects",
   "gooey-blob-system": "Merge moving blobs with SVG filters",
   "graph-memory-manager": "Organize project knowledge in a memory graph",
