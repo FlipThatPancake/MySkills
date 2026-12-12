@@ -692,6 +692,8 @@ Folder: copy it. Command: run it.
 
 ## skills/software-development
 
+- **security-audit** · folder: `skills/software-development/security-audit`
+  Use when asked to audit an app for security before launch, check a vibe-coded app for vulnerabilities, or review its security risks.
 - **write-swift** · folder: `skills/software-development/write-swift`
   How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.
 
