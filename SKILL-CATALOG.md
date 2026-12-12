@@ -125,6 +125,8 @@ Folder: copy it. Command: run it.
 
 - **apple-design** · folder: `skills/design/interaction/apple-design`
   Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.
+- **dropdown-menu-triangle** · folder: `skills/design/interaction/dropdown-menu-triangle`
+  Use when building a dropdown, context menu or nested menu whose submenu opens on hover, or when a submenu closes or switches while the cursor moves diagonally toward it.
 - **gestures** · folder: `skills/design/interaction/gestures`
   Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, "doesn't follow my finger", "jumps when I let go", "can't grab it mid-animation".
 
