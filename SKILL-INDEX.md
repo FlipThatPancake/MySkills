@@ -432,6 +432,10 @@ Browse skills by folder. Select a skill to open its files.
 - [design-taste-frontend](skills/design/website-planning/design-taste-frontend) — Design polished websites around real photography
 - [lapa-ninja](skills/design/website-planning/lapa-ninja) — Find real landing-page examples
 
+## [Hermes](skills/hermes)
+
+- [assignment-tiers](skills/hermes/assignment-tiers) — Use when a Hermes agent hands work to another Hermes profile or…
+
 ## [Learning](skills/learning)
 
 - [teach-electrical-engineering](skills/learning/teach-electrical-engineering) — Tutor electrical engineering with diagrams and practice
@@ -832,6 +836,9 @@ Browse skills by folder. Select a skill to open its files.
 
 ## skills/design/website-planning/
 - build-awwwards-quality-sites skills/design/website-planning/build-awwwards-quality-sites
+
+## skills/hermes/
+- assignment-tiers skills/hermes/assignment-tiers
 
 ## skills/learning/
 - teach-electrical-engineering skills/learning/teach-electrical-engineering

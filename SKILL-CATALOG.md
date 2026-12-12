@@ -667,6 +667,11 @@ Folder: copy it. Command: run it.
 - **lapa-ninja** · folder: `skills/design/website-planning/lapa-ninja`
   Use when planning a landing page and real examples of its sections, hero and page flow would help, or when the user names Lapa Ninja.
 
+## skills/hermes
+
+- **assignment-tiers** · folder: `skills/hermes/assignment-tiers`
+  Use when a Hermes agent hands work to another Hermes profile or subagent, and when reviewing what one handed back.
+
 ## skills/learning
 
 - **teach-electrical-engineering** · folder: `skills/learning/teach-electrical-engineering`
