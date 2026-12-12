@@ -544,6 +544,8 @@ Folder: copy it. Command: run it.
   Use when building styled React application controls on Base UI and Tailwind, or when the user names coss ui.
 - **craftwork-components** · folder: `skills/design/ui/component-libraries/craftwork-components`
   Use when searching across multiple React component libraries for a visual or interaction, or when the user names Craftwork components.
+- **designbookmark-motion** · folder: `skills/design/ui/component-libraries/designbookmark-motion`
+  Use when a project needs an animated UI component (text effect, save or delete interaction, slider, card, dock, tab bar, input), or when the user names Design Bookmark Motion.
 - **dice-ui** · folder: `skills/design/ui/component-libraries/dice-ui`
   Use when a React app needs a data grid, file upload, color picker, stepper or other composable shadcn/ui control, or when the user names Dice UI.
 - **fancy-components** · folder: `skills/design/ui/component-libraries/fancy-components`
