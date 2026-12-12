@@ -8,7 +8,7 @@ description: "Use when the user says \"find a skill\" or asks which skills could
 Catalog: `https://raw.githubusercontent.com/FlipThatPancake/MySkills/main/SKILL-CATALOG.md`. Every MySkills skill outside core, with its full description and how it arrives.
 
 ## Look up
-Run each lookup as a subagent (Sonnet, high effort), so the catalog stays out of this context. Brief it with:
+Run each lookup as a subagent (Sonnet or the host's equivalent mid-tier model, high effort), so the catalog stays out of this context. Brief it with:
 - the task or problem, in the user's words;
 - the skills this project already has;
 - its job: read the catalog's descriptions and return the skills that fit the task, each with its catalog description, why it fits and how it arrives; for skills that work together, the order to use them. When nothing fits, say so.
