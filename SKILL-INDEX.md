@@ -354,15 +354,24 @@ Browse skills by folder. Select a skill to open its files.
 
 - [21st-components](skills/design/ui/component-libraries/21st-components) — Ready-made React sections and components
 - [aceternity](skills/design/ui/component-libraries/aceternity) — Animated React components and layout effects
+- [base-ui](skills/design/ui/component-libraries/base-ui) — Use when building accessible, unstyled React controls or a custom design system…
+- [coss-ui](skills/design/ui/component-libraries/coss-ui) — Use when building styled React application controls on Base UI and Tailwind…
+- [craftwork-components](skills/design/ui/component-libraries/craftwork-components) — Use when searching across multiple React component libraries for a visual or…
+- [dice-ui](skills/design/ui/component-libraries/dice-ui) — Use when a React app needs a data grid, file upload, color…
 - [fancy-components](skills/design/ui/component-libraries/fancy-components) — Use when a React page needs cursor-reactive typography, physics effects, image trails…
+- [kokonut-ui](skills/design/ui/component-libraries/kokonut-ui) — Use when building a React AI chat, agent interface or surrounding app…
 - [magicui](skills/design/ui/component-libraries/magicui) — Find animated Magic UI components
+- [motion-brew](skills/design/ui/component-libraries/motion-brew) — Use when a React app needs animated cards, forms, charts, menus or…
 - [motion-primitives](skills/design/ui/component-libraries/motion-primitives) — Find animated React text, surface, and interaction primitives
 - [orev-kit](skills/design/ui/component-libraries/orev-kit) — Find interactive React widgets in Orev Kit
 - [pick-ui-library](skills/design/ui/component-libraries/pick-ui-library) — Choose a frontend library for the task
 - [prompt-kit](skills/design/ui/component-libraries/prompt-kit) — Build chat and agent UI with React components
 - [react-bits](skills/design/ui/component-libraries/react-bits) — Find animated React components and effects
+- [skiper-ui](skills/design/ui/component-libraries/skiper-ui) — Use when a React page needs an unusual animated interaction such as…
+- [tailark](skills/design/ui/component-libraries/tailark) — Use when building a marketing site from React sections or pages with…
 - [thinking-orbs](skills/design/ui/component-libraries/thinking-orbs) — Add accessible animated AI loading and agent-status indicators with the React thinking-orbs…
 - [uiverse](skills/design/ui/component-libraries/uiverse) — Find animated UI controls and microinteractions
+- [velora-ui](skills/design/ui/component-libraries/velora-ui) — Use when a React landing page needs animated components or complete marketing…
 
 #### [Glass](skills/design/ui/glass)
 
@@ -515,14 +524,20 @@ Browse skills by folder. Select a skill to open its files.
 - aceternity skills/design/ui/component-libraries/aceternity
 - anatomy npx skills add wheresryan22/anatomy -a claude-code -a codex -y
 - awwwards skills/design/website-planning/awwwards
+- base-ui skills/design/ui/component-libraries/base-ui
 - canvas-ui skills/design/visual-effects/canvas-ui
+- coss-ui skills/design/ui/component-libraries/coss-ui
+- craftwork-components skills/design/ui/component-libraries/craftwork-components
+- dice-ui skills/design/ui/component-libraries/dice-ui
 - displacement-map-transition skills/design/visual-effects/image-effects-and-reveals/displacement-map-transition
 - fonts skills/design/ui/fonts
 - heritage-blueprint npx skills add tanglele110-hash/heritage-blueprint-skill -a claude-code -a codex -y
 - impeccable skills/design/design-review/impeccable (pbakaus/impeccable)
 - jury skills/design/design-review/jury
+- kokonut-ui skills/design/ui/component-libraries/kokonut-ui
 - lapa-ninja skills/design/website-planning/lapa-ninja
 - magicui skills/design/ui/component-libraries/magicui
+- motion-brew skills/design/ui/component-libraries/motion-brew
 - motion-primitives skills/design/ui/component-libraries/motion-primitives
 - motion-prompt skills/design/motion/animation-guides/motion-prompt
 - octahedral-impostors skills/design/threejs/materials-and-rendering/octahedral-impostors
@@ -530,12 +545,15 @@ Browse skills by folder. Select a skill to open its files.
 - orev-kit skills/design/ui/component-libraries/orev-kit
 - prompt-kit skills/design/ui/component-libraries/prompt-kit
 - react-bits skills/design/ui/component-libraries/react-bits
+- skiper-ui skills/design/ui/component-libraries/skiper-ui
 - space-type skills/design/motion/text-and-marquees/space-type
 - stageshow skills/design/delivery/demos-and-walkthroughs/stageshow
+- tailark skills/design/ui/component-libraries/tailark
 - threeui skills/design/threejs/examples-and-techniques/threeui
 - transitions-dev skills/design/motion/animation-guides/transitions-dev
 - ui-sdk-setup skills/design/ui/buttons-and-menus/ui-sdk-setup
 - uiverse skills/design/ui/component-libraries/uiverse
+- velora-ui skills/design/ui/component-libraries/velora-ui
 
 ## skills/design/audio/
 - elevenlabs-tts skills/design/audio/elevenlabs-tts
